@@ -40,15 +40,19 @@
         <section class="results" aria-labelledby="list-title">
           <div class="list-header">
             <div><h2 id="list-title" tabindex="-1">ライブ一覧</h2><p id="result-count" role="status"></p></div>
-            <label class="sort">並び順
-              <select id="sort"><option value="new">新しい順</option><option value="old">古い順</option></select>
-            </label>
+            <div class="list-controls">
+              <label class="sort">開催年
+                <select id="year"><option value="">すべての年</option></select>
+              </label>
+              <label class="sort">並び順
+                <select id="sort"><option value="new">新しい順</option><option value="old">古い順</option></select>
+              </label>
+            </div>
           </div>
           <div id="shows" class="shows"></div>
         </section>
       </div>
     </div>
-    <article id="detail" class="detail" hidden></article>
     <noscript>セットリストを表示するには、ブラウザーのJavaScriptを有効にしてください。</noscript>
   </main>
   <footer class="container footer"><span>スタダ セトリ検索</span><span>試作版 · 登録済み公演が検索対象です</span></footer>
