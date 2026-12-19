@@ -76,7 +76,7 @@
 @media (max-width: 720px) {
   .shell.timeline-page { width: calc(100% - 24px); }
   .history-viewport { container-type: inline-size; }
-  .history-chart { --axis-width: 44px; --group-width: clamp(108px, calc((100cqi - var(--axis-width)) / 2), 170px); }
+  .history-chart { --axis-width: 44px; --group-width: clamp(104px, calc((var(--scrollport-width, 100cqi) - var(--axis-width)) / 2), 170px); }
   .history-heading { padding-inline: .42rem; }
   .history-heading h2 { font-size: .87rem; }
   .history-summary { font-size: .82rem; padding-inline: .27rem; }

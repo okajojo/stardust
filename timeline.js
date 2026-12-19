@@ -196,6 +196,11 @@ future.append(element("h2", "", "2027年以降の予定"), futureList);
 const note = element("p", "history-guide", "確認できた主な出来事を掲載しています。活動期間の起点が結成と異なる場合や、終了日が未確認の場合はグループ名の下に補足を表示しています。");
 timeline.append(toolbar, guide, legend, viewport, future, note);
 
+const viewportSize = new ResizeObserver(() => {
+  chart.style.setProperty("--scrollport-width", viewport.clientWidth + "px");
+});
+viewportSize.observe(viewport);
+
 function selectedGroups() {
   return orderedGroups.filter(group => checkboxes.get(group.id).checked);
 }
