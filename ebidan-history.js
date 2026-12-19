@@ -30,6 +30,18 @@ const timelineGroups = [
     ["2016年11月", "event", "「Pendulum Beat!」でCDデビュー。", "公式バイオグラフィー", "https://super-dragon.jp/biography/"],
     ["2024年3月", "event", "「New Rise」でポニーキャニオンからメジャーデビュー。", "スターダスト公式プロフィール", "https://www.stardust.co.jp/talent/sdr/superdragon/"]
   ] },
+  { id: "ebissh", name: "EBiSSH", through: 2019, periodNote: "確認範囲・初披露から", events: [
+    ["2016年7月", "start", "EBiSSHとして初パフォーマンスを披露。", "ホミニス", "https://hominis.media/category/musician/post1631/"],
+    ["2017年9月", "event", "「恋はタイミング」でCDデビュー。", "ホミニス", "https://hominis.media/category/musician/post1631/"],
+    ["2018年4月", "event", "さとり少年団との合同プロジェクト、ONE N’ ONLYが始動。", "ぴあ音楽", "https://lp.p.pia.jp/article/news/12775/index.html"],
+    ["2019年12月", "member", "KOHKIがEBiSSHとONE N’ ONLYの両グループを卒業。", "ぴあ音楽", "https://lp.p.pia.jp/article/news/82899/index.html"]
+  ] },
+  { id: "satori", name: "さとり少年団", through: 2018, periodNote: "掲載資料での確認範囲", events: [
+    ["2015年7月", "start", "永玖、颯斗、謙信の3人で結成。", "Real Sound", "https://realsound.jp/2017/11/post-129831.html/amp"],
+    ["2017年11月", "event", "「ヘルプ ユー」でCDデビュー。", "Real Sound", "https://realsound.jp/2017/11/post-129831.html/amp"],
+    ["2018年4月", "event", "EBiSSHとの合同プロジェクト、ONE N’ ONLYが始動。", "ぴあ音楽", "https://lp.p.pia.jp/article/news/12775/index.html"],
+    ["2018年5月", "event", "さとり少年団名義で「WE/GO」を発売。", "ONE N’ ONLY公式ディスコグラフィ", "https://one-n-only.jp/discography/page/3"]
+  ] },
   { id: "one-n-only", name: "ONE N’ ONLY", setlist: "one-n-only", events: [
     ["2018年4月", "start", "EBiSSHとさとり少年団のメンバーによる合同プロジェクトとして始動。", "公式プロフィール", "https://one-n-only.jp/profiles"],
     ["2019年12月", "member", "KOHKIが卒業。", "ぴあ音楽", "https://lp.p.pia.jp/article/news/82899/index.html"],
@@ -64,13 +76,13 @@ const timelineGroups = [
     ["2026年", "start", "「EBiDAN THE AUDITION 2026」を経て、8人組として結成。", "スターダストレコーズ", "https://stardustrecords.jp/artist/iiondo/"],
     ["2026年8月7日", "event", "デビュー曲「はつ恋ONDO」を配信。", "公式リリース情報", "https://iiondo.com/news/detail/41"]
   ] },
-  { id: "dish", name: "DISH//", status: "EBiDAN卒業", events: [
+  { id: "dish", name: "DISH//", through: 2022, periodNote: "EBiDAN在籍期間", status: "EBiDAN卒業", events: [
     ["2011年", "start", "EBiDANからDISH//を結成。", "WEBザテレビジョン", "https://thetv.jp/person/1000087782/"],
     ["2017年1月1日", "member", "日本武道館公演で、ドラムの泉大智が加入。", "公式加入発表", "https://dish-web.com/news/detail/262"],
     ["2018年3月13日", "member", "小林龍二が脱退。", "DISH//公式発表", "https://dish-web.com/news/detail/449"],
     ["2022年8月", "event", "「EBiDAN THE LIVE 2022」をもってEBiDANを卒業。", "DISH//公式発表", "https://dish-web.com/news/detail/22271"]
   ] },
-  { id: "prizmax", name: "PRIZMAX（PrizmaX）", status: "解散", events: [
+  { id: "prizmax", name: "PRIZMAX（PrizmaX）", status: "解散", periodNote: "CDデビューから", events: [
     ["2013年3月", "event", "PrizmaXとしてシングルデビュー。", "CDJournal", "https://artist.cdjournal.com/a/prizmax/204571"],
     ["2019年3月", "member", "新メンバー3人が加入し、表記をPRIZMAXに変更。", "ぴあ音楽", "https://lp.p.pia.jp/article/news/91717/index.html"],
     ["2020年3月27日", "end", "グループ活動を終了。最終公演は有観客開催を中止し、無観客配信に変更。", "公演主催者の告知", "https://www.red-hot.ne.jp/play/detail.php?pid=py19795"]
@@ -80,4 +92,15 @@ const timelineGroups = [
     ["2016年", "member", "フウトとユウトが卒業。DJのジョー、ミロが参加。", "JOYSOUND 音楽ニュース", "https://news.joysound.com/article/284820"],
     ["2018年7月", "end", "全員卒業ライブをもってグループ活動を終了。", "ぴあ音楽", "https://lp.p.pia.jp/article/news/3869/index.html"]
   ] }
+];
+
+const timelineOrder = [
+  "bullettrain", "milk", "ebissh", "satori", "one-n-only"
+];
+
+const timelineRelations = [
+  { from: "ebissh", to: "one-n-only", year: 2018,
+    label: "EBiSSHのメンバーが合同プロジェクトに参加。", source: "https://lp.p.pia.jp/article/news/12775/index.html" },
+  { from: "satori", to: "one-n-only", year: 2018,
+    label: "さとり少年団のメンバーが合同プロジェクトに参加。", source: "https://lp.p.pia.jp/article/news/12775/index.html" }
 ];

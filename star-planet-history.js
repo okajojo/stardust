@@ -20,7 +20,7 @@ const timelineGroups = [
     ["2024年11月25日", "member", "星名美怜のグループ活動が終了。", "グループ公式発表", "https://www.shiritsuebichu.jp/news/14269/"],
     ["2025年6月28日", "member", "小林歌穂が卒業。", "グループ公式発表", "https://www.shiritsuebichu.jp/news/14669/"]
   ] },
-  { id: "team-shachi", name: "TEAM SHACHI（チームしゃちほこ）", status: "解散", setlist: "shachi", events: [
+  { id: "team-shachi", name: "TEAM SHACHI（チームしゃちほこ）", status: "解散", periodNote: "路上デビューから", setlist: "shachi", events: [
     ["2012年4月7日", "start", "チームしゃちほことして名古屋城で路上デビュー。", "ラスト公演の公式企画", "https://wefan.jp/crowdfunding/projects/teamshachiharebare2025"],
     ["2016年9月29日", "member", "安藤ゆずが卒業。", "公式ドキュメンタリー", "https://www.youtube.com/watch?v=ZLEVh1tP9EQ"],
     ["2016年11月", "event", "初の横浜アリーナ単独公演を開催。", "オリコン", "https://www.oricon.co.jp/news/2081417/full/"],
@@ -110,4 +110,19 @@ const timelineGroups = [
     ["2026年6月3日", "event", "「0秒前」でメジャーデビュー。", "スターダスト公式発表", "https://www.stardust.co.jp/news/item-52698/"],
     ["2027年1月23日", "plan", "「スタプラFuture Culture Festival」に出演予定。", "STAR PLANET公式告知", "https://blog.stardust.co.jp/stardustplanet/archives/23000"]
   ] }
+];
+
+const timelineOrder = [
+  "momoclo", "three-b-junior", "rock-a-japonica", "bolt", "amefurasshi", "hachimitsu-rocket"
+];
+
+const timelineRelations = [
+  { from: "three-b-junior", to: "hachimitsu-rocket", year: 2014,
+    label: "3B junior内で結成。", source: "https://ameblo.jp/hachimitsu-rocket/entry-12583253935.html" },
+  { from: "three-b-junior", to: "rock-a-japonica", year: 2015,
+    label: "3B juniorの選抜ユニットから派生。", source: "https://deview.co.jp/News?am_article_id=2063103" },
+  { from: "three-b-junior", to: "amefurasshi", year: 2018,
+    label: "3B juniorで活動していたメンバーが参加。", source: "https://news.joysound.com/article/306592" },
+  { from: "rock-a-japonica", to: "bolt", year: 2019,
+    label: "ロッカジャポニカの内藤るな、高井千帆、平瀬美里が始動時に参加。", source: "https://lp.p.pia.jp/article/news/61105/index.html" }
 ];
