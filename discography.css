@@ -1,0 +1,47 @@
+.discography .page-heading { --tint: #eceef9; --accent: #303963; }
+.release-filters { display: grid; grid-template-columns: 1.35fr 1.45fr repeat(3, minmax(6rem, .72fr)) auto; gap: .7rem; align-items: end; border: 1px solid var(--line); border-radius: .85rem; background: white; padding: .85rem; }
+.release-filters label { display: grid; gap: .2rem; min-width: 0; color: var(--muted); font-size: .84rem; font-weight: 750; }
+.release-filters input, .release-filters select, .release-filters button { min-width: 0; padding: .45rem .5rem; min-height: 2.6rem; border-radius: .4rem; border: 1px solid #cbd2e2; background: #fff; color: var(--ink); font: inherit; }
+.release-filters button { color: var(--accent); font-weight: 750; cursor: pointer; font-size: .83rem; }
+.release-filters :focus-visible, .release-player summary:focus-visible { outline: 3px solid #2c63c4; outline-offset: 2px; }
+.release-guide { color: var(--muted); font-size: .86rem; margin: .65rem 0; }
+.catalog-summary, .release-group-heading { display: flex; align-items: baseline; gap: .4rem .9rem; flex-wrap: wrap; }
+.catalog-summary { margin: 1.25rem 0 .7rem; }
+.catalog-summary h2 { font-size: 1.25rem; margin: 0; }
+#release-count { margin: 0; color: var(--muted); font-size: .91rem; }
+.release-group { margin: 0 0 1rem; border: 1px solid var(--line); border-radius: .75rem; background: white; overflow: hidden; }
+.release-group-heading { padding: .66rem .95rem; background: #eef1fa; border-bottom: 1px solid var(--line); }
+.release-group.planet .release-group-heading { background: var(--tint); }
+.release-group-heading h3 { margin: 0; font-size: 1.06rem; color: var(--accent); }
+.release-group-info { font-size: .82rem; color: var(--muted); }
+.release-items, .release-sales, .release-links { margin: 0; padding: 0; list-style: none; }
+.release-item { display: grid; grid-template-columns: 7.2rem minmax(0, 1fr) minmax(9rem, 12rem); column-gap: .8rem; padding: .75rem .95rem; }
+.release-item + .release-item { border-top: 1px solid #e8ebf1; }
+.release-date { display: grid; align-content: start; gap: .15rem; font-size: .88rem; font-variant-numeric: tabular-nums; color: #43526e; }
+.release-date time { font-weight: 760; }
+.release-kind { justify-self: start; border-radius: .32rem; padding: .06rem .38rem; background: #edf1fc; color: #344e81; font-size: .76rem; font-weight: 750; }
+.release-kind.video { background: #f5edf8; color: #754881; }
+.release-kind.other { background: #eaf5ee; color: #355f49; }
+.release-title { margin: 0; font-size: 1rem; line-height: 1.45; overflow-wrap: anywhere; }
+.release-meta, .release-comment { margin: .18rem 0 0; font-size: .85rem; color: var(--muted); overflow-wrap: anywhere; }
+.release-links { display: flex; flex-wrap: wrap; gap: .12rem .8rem; margin-top: .28rem; }
+.release-links a, .release-sales a, .release-player summary { color: #2c4c81; font-size: .82rem; }
+.release-sales { line-height: 1.36; font-size: .82rem; color: var(--muted); }
+.release-sales li + li { margin-top: .4rem; }
+.release-sales strong { display: block; font-size: .98rem; color: var(--ink); }
+.release-sales-label { display: block; }
+.release-player { grid-column: 2 / -1; margin-top: .4rem; }
+.release-player summary { cursor: pointer; font-weight: 700; }
+.release-player iframe { display: block; margin-top: .4rem; max-width: 640px; width: 100%; height: 175px; border: 0; border-radius: .65rem; }
+.release-empty { padding: 1rem; background: white; border: 1px solid var(--line); border-radius: .6rem; }
+@media (max-width: 860px) {
+  .release-filters { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 580px) {
+  .release-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .release-item { grid-template-columns: minmax(0, 1fr); gap: .28rem; }
+  .release-date { display: flex; align-items: baseline; flex-wrap: wrap; gap: .2rem .5rem; }
+  .release-player { grid-column: 1; margin-top: 0; }
+  .release-sales { display: flex; flex-wrap: wrap; gap: .35rem .9rem; }
+  .release-sales li + li { margin-top: 0; }
+}
