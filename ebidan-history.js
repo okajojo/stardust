@@ -95,7 +95,11 @@ const timelineGroups = [
 ];
 
 const timelineOrder = [
-  "bullettrain", "milk", "ebissh", "satori", "one-n-only"
+  // Current EBiDAN groups, oldest formation first.
+  "bullettrain", "sakurashimeji", "milk", "super-dragon", "one-n-only",
+  "genjibu", "buddiis", "icex", "lienel", "iiondo",
+  // Former groups. PrizmaX is ordered by its predecessor's formation, before its CD debut.
+  "prizmax", "dish", "magic-boyz", "satori", "ebissh"
 ];
 
 const timelineRelations = [
