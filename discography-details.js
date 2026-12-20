@@ -3,6 +3,12 @@
 // Verified release details, keyed by group and by release date and title.
 const discographyDetails = {
   "momoclo": {
+    "2022-05-17|祝典": {
+      tracks: [
+        ["CD",["Opening Ceremony -阿-","PLAY!","ダンシングタンク♡","MYSTERION","満漢全席","BUTTOBI!","ショービズ","HAND","Intermission -闍-","momo","なんとなく最低な日々","stay gold","月色Chainon ももいろクローバーZ ver.","孤独の中で鳴るBeatっ！","手紙","また逢う日まで","Closing Session -梨-"]],
+      ],
+      trackSource: "https://www.momoclo.net/archives/discography/%E7%A5%9D%E5%85%B8",
+    },
     "2010-05-05|行くぜっ！怪盗少女": { tracks: [["通常盤",["行くぜっ！怪盗少女","走れ！","行くぜっ！怪盗少女 (Off Vocal ver.)","走れ！ (Off Vocal ver.)"]]] },
     "2014-10-08|ももクロ春の一大事2014 国立競技場大会 ～NEVER ENDING ADVENTURE 夢の向こうへ～": {
       tracks: [
@@ -78,6 +84,7 @@ const discographyDetails = {
     },
   },
   "milk": {
+    "2025-03-05|M!Ⅹ": { tracks: [["CD",["On your mark","エビバディグッジョブ！","LUCKY CALL","イイじゃん","Buffalo Shuffle","Kiss Plan","Diary","ブンブンブン","ハピダン","ブルーシャワー","I CAN DRINK"]]], trackSource: "https://sd-milk.com/musics/19792" },
     "2023-06-14|Jewel": { tracks: [["通常盤",["Aiシャンデリア","topaz","Ribbon","奇跡が空に恋を響かせた","ジブンエール","labyrinth","Break it down","HIKARI","STARS","コトノハ","Milestone"]]], trackSource: "https://victor-store.jp/item/36909" },
     "2025-12-03|M!LK CONCERT TOUR 2025「M!Ⅹ」": {
       tracks: [
@@ -91,6 +98,7 @@ const discographyDetails = {
     },
   },
   "one-n-only": {
+    "2025-06-18|BLAST": { tracks: [["通常盤",["BLAST","Bittersweet","BOOM BASH"]]], trackSource: "https://one-n-only.jp/musics/18812" },
     "2026-02-04|LIVE TOUR 2025 ||:ONE N' ONLY:|| at 日本武道館": {
       tracks: [
         ["ライブ本編",["Overture","BOOM BASH","YOUNG BLOOD","DOMINO","Set a Fire","Fiesta","DEJAVU","The Light","Hunt","Only One For Me","Video Chat","LUCKY","Map of The Mind","Good Day","Nice Guy","YOU???","HOLIDAY","Freaking Happy","Step Up","Fight or Die","OPEN","Burn it Out","EVOL"]],
@@ -134,6 +142,7 @@ const discographyDetails = {
     },
   },
   "dish": {
+    "2021-02-24|X": { tracks: [["通常盤",["ルーザー","QQ","ニューノーマル","猫 ～THE FIRST TAKE ver.～","あたりまえ","Seagull","rock‘n’roller","NOT FLUNKY","君の家しか知らない街で","僕らが強く。","未完成なドラマ","バースデー"]]], trackSource: "https://www.sonymusic.co.jp/artist/DISH/discography/SRCL-11708" },
     "2016-04-06|DISH// 日本武道館単独公演 ’16 2DAYS『4 MONKEY MAGIC』": {
       tracks: [
         ["ライブ本編",["VTR①　オープニング","Shall We Dance????","サイショの恋～モテたくて～","KLAP","＜ＭＣ＞","THE PHANTOM","ピーターパンシンドローム","デート＠ショッピングモール","ギブミーチョコレート！","VTR② 4MONKEY MAGIC SHOW","こんな僕に舞い降りた魔法","俺のアモール","言えやしないよ・・・","Pa　Pa　Pa　パンティー！","Dr. Please!!","HipPopCorn","VTR③　お年玉チャレンジ","皿に走れ!!!!","I Can Hear","＜ＭＣ＞","好きになってくれてありがとう","VTR④　万年皿組","＜学校コント＞","クイズ！恋するキンコンカン！","VTR⑤　チャレンジコーナー","RYUJI ポールダンス","MASAKI ラテンダンス","To-i タップダンス","TAKUMI バレエダンス","GRAND HAPPY","＜ＭＣ＞","FREAK SHOW","ザ・ディッシュ～とまらない青春 食欲編～","晴れるYA！","FLAME","＜ＭＣ＞","俺たちルーキーズ","VTR⑥　エンディング","＜ＭＣ＞","変顔でバイバイ!!"]],
@@ -292,6 +301,7 @@ const discographyDetails = {
     },
   },
   "buddiis": {
+    "2021-05-19|CLICK ME": { tracks: [["配信",["CLICK ME"]]], trackSource: "https://buddiis.com/contents/644504" },
     "2023-10-11|BRiLLiANT": {
       tracks: [
         ["CD・配信",["Koi to me","Glow Gold","Brightness","Mr.Freak Out","Magic","Lack","P.A.R.T.Y","WE HIGH","BUD","SUNSHINE"]],
@@ -351,10 +361,24 @@ const discographyDetails = {
     "2020-07-15|POP": { tracks: [["通常盤",["星が降る街（ALBUM ver.）","足音","BON-NO BORN","宙に浮くぐらい","SLEEPY BUSTERS","わたし色のトビラ","axis","スーパースター","夜更けのプロローグ（ALBUM ver.）","寝具でSING A SONG","ここから（ALBUM ver.）"]]], trackSource: "https://www.billboard-japan.com/goods/detail/643157" },
   },
   "tokisen": {
+    "2024-05-29|最上級にかわいいの！": { tracks: [["CD（全8曲収録の形態）",["最上級にかわいいの！","ししし！","ときめきパーティ","リトライ、青春！","最上級にかわいいの！（instrumental）","ししし！（instrumental）","ときめきパーティ（instrumental）","リトライ、青春！（instrumental）"]]], trackSource: "https://toki-sen.com/musics/14972" },
     "2024-01-24|ときめく恋と青春": { tracks: [["CD DISC 1",["ハピラブルー！","かわいいメモリアル","最上級にかわいいの！","君と過ごす日々","STAR","Sora","大、大、大すきっ！","夢がとまらない！","LOVE イヤイヤ期","ハピラブルー！（instrumental）","最上級にかわいいの！（instrumental）","君と過ごす日々（instrumental）","大、大、大すきっ！（instrumental）","夢がとまらない！（instrumental）"]]] },
     "2025-08-27|ハートな胸の内♡／超最強": { tracks: [["CD（公式告知掲載の形態）",["ハートな胸の内♡","超最強","シンデレラのラララ♡","ハートな胸の内♡（instrumental）","超最強（instrumental）","シンデレラのラララ♡（instrumental）"]]], trackSource: "https://toki-sen.com/contents/957404" },
   },
   "prizmax": {
     "2017-03-29|Gradually": { tracks: [["通常盤",["Gradually","Pleasure","Sing it!","Angel","REBORN","my girl","UP＜UPBEAT","Never","Someday","Just Revolution","Mysterious Eyes (New Version)","It’s Love","FANTASISTA","Three Things"]]], trackSource: "https://www.suruga-ya.jp/product/detail/220222732" },
+  },
+  "rock-a-japonica": {
+    "2017-11-15|Magical View": { tracks: [["CD本編",["OVERTURE","ワールドピース","WEE FIGHT OH!!!!!","ぶっちぎりデイズ！！","Chillっ子同盟","ASTRO GIRL","教歌SHOCK!","放課後アフタースクール","BUSY","だけどユメ見る","わたしの地図","タンバリン、凛々","歌いたいのうた"]]], trackSource: "https://www.youtube.com/watch?v=EKAB_NZCAQE" },
+  },
+  "crown-pop": {
+    "2023-11-07|LOVE": { tracks: [["CD",["一途回路","青春Bicycle","恋は月曜日","初めての終わり","君にThank you!!","キミリプホリック (LOVE ver.)"]]], trackSource: "https://www.youtube.com/watch?v=SvtViPhQ5O4" },
+  },
+  "satori": {
+    "2017-11-15|ヘルプ ユー": { tracks: [["A盤",["ヘルプ ユー","gomenne"]]], trackSource: "https://one-n-only.jp/musics/18901" },
+    "2018-05-09|WE/GO": { tracks: [["A盤",["WE/GO","Stay Alive"]]], trackSource: "https://www.youtube.com/watch?v=PvxRkKD-Iko" },
+  },
+  "magic-boyz": {
+    "2017-08-30|第一次成長期 ～Baby to Boy～": { tracks: [["純マジボ盤",["マジボのテーマ〜Baby to Boy〜","Do The D-D-T!!","ハミダス","illson feat.NIPPS、オカモトレイジ(OKAMOTO'S)","MOTE☆MAGiC 2017","俺の髪は黒","MAGiC SPELL〜かけちゃうぞ！ぴっぴっぴっ〜","オレでしょ？？","DK GO!!!","調子のってる⤴","MAGiC RiDE 2017","ドンマイ〜The Shock Doctorine Mix〜","Oh!!!受験☆Night Fever","でも、ダメ、ゼッタイ","ありのままでマジボ","3.141592"]]], trackSource: "https://www.youtube.com/watch?v=YWa-wHi5SD8" },
   },
 };

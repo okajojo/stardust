@@ -6,10 +6,11 @@
   <meta name="description" content="スタープラネット・EBiDAN各グループの作品を、発売日、種別、グループ名から探す。">
   <title>ディスコグラフィ | STARDUST SUPPORT</title>
   <link rel="stylesheet" href="support.css">
-  <link rel="stylesheet" href="discography.css?v=20261220b">
+  <link rel="stylesheet" href="discography.css?v=20261220c">
   <script defer src="discography-data.js?v=20261220b"></script>
-  <script defer src="discography-details.js?v=20261220b"></script>
-  <script defer src="discography.js?v=20261220b"></script>
+  <script defer src="discography-details.js?v=20261220c"></script>
+  <script defer src="discography-credits.js?v=20261220c"></script>
+  <script defer src="discography.js?v=20261220c"></script>
 </head>
 <body class="support">
   <a class="skip" href="#main">本文へ移動</a>
@@ -27,11 +28,15 @@
   <main id="main" class="shell discography">
     <header class="page-heading">
       <h1>ディスコグラフィ</h1>
-      <p>スタープラネット・EBiDANの作品を、グループ、発売年、種別から探せます。</p>
+      <p>スタープラネット・EBiDANの作品と曲を探せます。</p>
     </header>
+    <nav class="catalog-views" aria-label="ディスコグラフィの表示">
+      <a id="catalog-works" href="discography.html" aria-current="page">作品一覧</a>
+      <a id="catalog-songs" href="discography.html?view=songs">曲一覧</a>
+    </nav>
     <form id="release-filters" class="release-filters" role="search" aria-label="作品の絞り込み">
       <label>グループ<select id="release-group" name="group"><option value="">すべて</option></select></label>
-      <label>作品名・収録曲<input id="release-query" name="q" type="search" autocomplete="off" placeholder="例　TEAM、HORIZON"></label>
+      <label><span id="release-query-label">作品名・収録曲</span><input id="release-query" name="q" type="search" autocomplete="off" placeholder="例　TEAM、HORIZON"></label>
       <label>種別<select id="release-kind" name="kind">
         <option value="">すべて</option>
         <option value="single">シングル</option>
@@ -49,7 +54,7 @@
     </form>
     <p id="release-guide" class="release-guide">確認できた作品・収録曲から掲載しています。曲順や収録内容は盤によって異なります。販売枚数は、出典と集計期間を確認できた場合に表示します。</p>
     <div class="catalog-summary">
-      <h2>作品一覧</h2>
+      <h2 id="catalog-heading">作品一覧</h2>
       <p id="release-count" role="status"></p>
     </div>
     <div id="release-list"></div>

@@ -17,6 +17,11 @@ const selectSort = document.getElementById("release-sort");
 const list = document.getElementById("release-list");
 const count = document.getElementById("release-count");
 const totalRecords = discography.reduce((total, group) => total + group.releases.length, 0);
+const params = new URLSearchParams(location.search);
+const songView = params.get("view") === "songs";
+const workLink = document.getElementById("catalog-works");
+const songLink = document.getElementById("catalog-songs");
+let selectedRelease = songView ? null : params.get("release");
 
 function element(tag, className, text) {
   const node = document.createElement(tag);
@@ -35,6 +40,27 @@ function sourceLink(label, href) {
 
 function normalize(text) {
   return text.normalize("NFKC").toLowerCase().replace(/[\p{P}\p{Z}\s]/gu, "");
+}
+
+function releaseKey([date, , title]) {
+  return date + "|" + title;
+}
+
+function creditFor(group, title) {
+  return discographyCredits.get(group)?.get(title);
+}
+
+function appendCredits(container, credit) {
+  const line = element("div", "track-credits");
+  if (!credit) {
+    line.textContent = "作詞・作曲・編曲 未確認";
+  } else {
+    const [names, source] = credit;
+    const parts = ["作詞", "作曲", "編曲"];
+    for (const [i, part] of parts.entries()) line.append(element("span", "", part + " " + (names[i] || "未確認")));
+    line.append(sourceLink("クレジット出典", source));
+  }
+  container.append(line);
 }
 
 function renderPlayer(title, provider, albumId, edition = "") {
@@ -57,13 +83,17 @@ function renderPlayer(title, provider, albumId, edition = "") {
   return player;
 }
 
-function renderTracks(sections, video, source) {
+function renderTracks(group, sections, video, source) {
   const panel = element("details", "release-tracks");
   panel.append(element("summary", "", video ? "収録内容・曲順" : "収録曲"));
   for (const [label, tracks] of sections) {
     panel.append(element("h5", "", label));
     const trackList = element("ol");
-    for (const track of tracks) trackList.append(element("li", "", track));
+    for (const track of tracks) {
+      const item = element("li", "", track);
+      if (!video) appendCredits(item, creditFor(group, track));
+      trackList.append(item);
+    }
     panel.append(trackList);
   }
   panel.append(sourceLink("収録内容の出典", source));
@@ -86,8 +116,8 @@ function renderPerformances(performances) {
   return dates;
 }
 
-function releaseExtra(group, [date, , title]) {
-  return discographyDetails[group]?.[date + "|" + title] ?? {};
+function releaseExtra(group, release) {
+  return discographyDetails[group]?.[releaseKey(release)] ?? {};
 }
 
 function renderRelease(group, release) {
@@ -114,8 +144,11 @@ function renderRelease(group, release) {
     links.append(jacket);
   }
   work.append(links);
-  if (extra.tracks) work.append(renderTracks(extra.tracks, kind === "video" || Boolean(extra.performances), extra.trackSource || source));
-  else if (kind !== "other") work.append(element("p", "release-meta", "収録曲 未掲載"));
+  if (extra.tracks) {
+    const tracks = renderTracks(group, extra.tracks, kind === "video" || Boolean(extra.performances), extra.trackSource || source);
+    tracks.open = selectedRelease === releaseKey(release);
+    work.append(tracks);
+  } else if (kind !== "other") work.append(element("p", "release-meta", "収録曲 未掲載"));
 
   const sales = element("ul", "release-sales");
   for (const [amount, basis, sourceUrl] of detail.sales ?? []) {
@@ -147,9 +180,11 @@ function renderGroups() {
       const [date, type, title, format, , , detail] = release;
       const extra = releaseExtra(group.id, release);
       const tracks = extra.tracks?.flatMap(([, titles]) => titles) ?? [];
-      return (!kind || kind === type || (kind === "video" && extra.performances)) &&
+      const creators = type === "video" || extra.performances ? [] : tracks.flatMap(track => creditFor(group.id, track)?.[0] ?? []);
+      return (!selectedRelease || selectedRelease === releaseKey(release)) &&
+        (!kind || kind === type || (kind === "video" && extra.performances)) &&
         (!year || date.startsWith(year)) &&
-        (!query || [title, format, detail?.catalog ?? "", ...tracks].some(value => normalize(value).includes(query)));
+        (!query || [title, format, detail?.catalog ?? "", ...tracks, ...creators].some(value => normalize(value ?? "").includes(query)));
     });
     if (!matches.length) continue;
     matches.sort((a, b) => oldest ? a[0].localeCompare(b[0]) : b[0].localeCompare(a[0]));
@@ -171,6 +206,86 @@ function renderGroups() {
   count.textContent = visibleGroups + "グループ・" + visibleCount + "件 ／ 登録" + totalRecords + "件";
 }
 
+function songCatalog(group) {
+  const songs = new Map();
+  for (const release of group.releases) {
+    const [, kind] = release;
+    const extra = releaseExtra(group.id, release);
+    if (!extra.tracks || kind === "video" || extra.performances) continue;
+    for (const [, tracks] of extra.tracks) {
+      for (const title of tracks) {
+        const normalizedTitle = title.normalize("NFKC");
+        if (/^(?:overture\b|interlude\b)|[（(]\s*(?:instrumental|off\s*vocal|less\s*vocal)\b/i.test(normalizedTitle)) continue;
+        if (!songs.has(normalizedTitle)) songs.set(normalizedTitle, {title, releases: new Set()});
+        songs.get(normalizedTitle).releases.add(release);
+      }
+    }
+  }
+  return [...songs.values()].map(song => ({
+    title: song.title,
+    releases: [...song.releases].sort((a, b) => a[0].localeCompare(b[0]))
+  }));
+}
+
+const songsByGroup = songView ? new Map(discography.map(group => [group.id, songCatalog(group)])) : null;
+
+function catalogHref(view, fields = {}) {
+  const state = new URLSearchParams();
+  if (view === "songs") state.set("view", view);
+  for (const [key, value] of Object.entries(fields)) {
+    if (value) state.set(key, value);
+  }
+  const query = state.toString();
+  return location.pathname + (query ? "?" + query : "");
+}
+
+function renderSongs() {
+  const query = normalize(search.value);
+  const oldest = selectSort.value === "old";
+  const fragment = document.createDocumentFragment();
+  let visibleCount = 0;
+  let visibleGroups = 0;
+  for (const group of discography) {
+    if (selectGroup.value && selectGroup.value !== group.id) continue;
+    const matches = songsByGroup.get(group.id).filter(({title, releases}) => {
+      const names = creditFor(group.id, title)?.[0] ?? [];
+      return !query || [title, ...names, ...releases.map(release => release[2])].some(value => normalize(value ?? "").includes(query));
+    });
+    if (!matches.length) continue;
+    matches.sort((a, b) => (oldest ? 1 : -1) * a.releases[0][0].localeCompare(b.releases[0][0]));
+    visibleGroups++;
+    visibleCount += matches.length;
+    const section = element("section", "release-group " + (group.family ?? "planet"));
+    const header = element("header", "release-group-heading");
+    header.append(element("h3", "", group.name), element("span", "release-group-info", matches.length + "曲"));
+    const items = element("ul", "song-items");
+    for (const {title, releases} of matches) {
+      const row = element("li", "song-item");
+      const date = releases[0][0];
+      const time = element("time", "release-date", date.replaceAll("-", "/"));
+      time.dateTime = date;
+      const song = element("div");
+      song.append(element("h4", "release-title", title));
+      appendCredits(song, creditFor(group.id, title));
+      const works = element("ul", "release-links");
+      for (const release of releases) {
+        const item = element("li");
+        const link = element("a", "", release[2]);
+        link.href = catalogHref("works", {group: group.id, release: releaseKey(release)});
+        item.append(link);
+        works.append(item);
+      }
+      row.append(time, song, works);
+      items.append(row);
+    }
+    section.append(header, items);
+    fragment.append(section);
+  }
+  if (!visibleCount) fragment.append(element("p", "release-empty", "条件に一致する曲はありません。収録曲が未掲載のグループもあります。"));
+  list.replaceChildren(fragment);
+  count.textContent = visibleGroups + "グループ・" + visibleCount + "曲";
+}
+
 for (const [family, label] of [["planet", "スタープラネット"], ["ebidan", "EBiDAN"]]) {
   const optionGroup = element("optgroup");
   optionGroup.label = label;
@@ -190,24 +305,46 @@ for (const year of [...years].sort().reverse()) {
   selectYear.append(option);
 }
 
-const params = new URLSearchParams(location.search);
 for (const field of [selectGroup, selectKind, selectYear, selectSort]) {
+  if (songView && (field === selectKind || field === selectYear)) continue;
   const value = params.get(field.name);
   if (value !== null && [...field.options].some(option => option.value === value)) field.value = value;
 }
 search.value = params.get(search.name) ?? "";
 
+if (songView) {
+  workLink.removeAttribute("aria-current");
+  songLink.setAttribute("aria-current", "page");
+  form.classList.add("song-filters");
+  form.setAttribute("aria-label", "曲の絞り込み");
+  selectKind.closest("label").hidden = true;
+  selectYear.closest("label").hidden = true;
+  document.getElementById("release-query-label").textContent = "曲名・作家名・作品名";
+  search.placeholder = "例　HORIZON、浅野尚志";
+  document.getElementById("catalog-heading").textContent = "曲一覧";
+  document.getElementById("release-guide").textContent = "登録済みの音楽作品の収録曲を掲載しています。日付は掲載作品の中で最も早い発売日です。";
+}
+
+function renderCatalog() {
+  const switchFields = {group: selectGroup.value, q: search.value, sort: selectSort.value === "old" ? "old" : ""};
+  workLink.href = catalogHref("works", switchFields);
+  songLink.href = catalogHref("songs", switchFields);
+  if (songView) renderSongs();
+  else renderGroups();
+}
+
 function update() {
-  const state = new URLSearchParams();
-  for (const field of [selectGroup, search, selectKind, selectYear, selectSort]) {
-    if (field.value && !(field === selectSort && field.value === "new")) state.set(field.name, field.value);
+  selectedRelease = null;
+  const fields = {group: selectGroup.value, q: search.value, sort: selectSort.value === "old" ? "old" : ""};
+  if (!songView) {
+    fields.kind = selectKind.value;
+    fields.year = selectYear.value;
   }
-  const query = state.toString();
-  history.replaceState(null, "", location.pathname + (query ? "?" + query : ""));
-  renderGroups();
+  history.replaceState(null, "", catalogHref(songView ? "songs" : "works", fields));
+  renderCatalog();
 }
 
 form.addEventListener("input", update);
 form.addEventListener("submit", event => event.preventDefault());
 form.addEventListener("reset", () => setTimeout(update, 0));
-renderGroups();
+renderCatalog();
