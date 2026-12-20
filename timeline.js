@@ -27,7 +27,7 @@ function eventYear([date]) {
   return Number(date.slice(0, 4));
 }
 
-function eventCard([date, category, description, sourceLabel, sourceUrl, lineup], related) {
+function eventCard([date, category, description, sourceLabel, sourceUrl, lineup, lineupSource], related) {
   const card = element("details", "history-card history-card--" + category);
   const summary = element("summary", "history-summary");
   summary.append(element("span", "history-text", description));
@@ -40,6 +40,11 @@ function eventCard([date, category, description, sourceLabel, sourceUrl, lineup]
     detail.append(roster);
   }
   detail.append(link(sourceLabel, sourceUrl, "history-source"));
+  if (lineupSource) {
+    const reference = element("p", "history-meta");
+    reference.append(link(...lineupSource, "history-source"));
+    detail.append(reference);
+  }
   if (related.length) {
     const list = element("ul", "history-relations");
     for (const relation of related) {

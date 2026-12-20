@@ -21,7 +21,7 @@ const timelineGroups = [
     ["2025年6月28日", "member", "小林歌穂が卒業。", "グループ公式発表", "https://www.shiritsuebichu.jp/news/14669/"]
   ] },
   { id: "team-shachi", name: "TEAM SHACHI（チームしゃちほこ）", status: "解散", periodNote: "路上デビューから", setlist: "shachi", events: [
-    ["2012年4月7日", "start", "チームしゃちほことして名古屋城で路上デビュー。", "ORICON NEWSの2012年記事", "https://www.oricon.co.jp/news/2017836/full/", ["路上デビュー時のメンバー（6人）", "秋本帆華、咲良菜緒、安藤ゆず、大黒柚姫、伊藤千由李、坂本遥奈"]],
+    ["2012年4月7日", "start", "前年に結成したチームしゃちほこが名古屋城で路上デビュー。", "ORICON NEWSの2012年記事", "https://www.oricon.co.jp/news/2017836/full/", ["2011年の初披露時（5人）", "秋本帆華、咲良菜緒、安藤ゆず、大黒柚姫、坂本遥奈。伊藤千由李は同年11月に加入し、路上デビュー時は6人。"], ["初披露と加入の記録（ファン資料）", "https://mixi.jp/view_community.pl?id=5748214"]],
     ["2016年9月29日", "member", "安藤ゆずが卒業。", "公式ドキュメンタリー", "https://www.youtube.com/watch?v=ZLEVh1tP9EQ"],
     ["2016年11月", "event", "初の横浜アリーナ単独公演を開催。", "オリコン", "https://www.oricon.co.jp/news/2081417/full/"],
     ["2018年10月22日", "member", "伊藤千由李が卒業。秋本帆華、咲良菜緒、坂本遥奈、大黒柚姫の4人体制へ。", "ロッキング・オン", "https://rockinon.com/news/detail/181057"],

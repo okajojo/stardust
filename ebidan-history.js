@@ -83,7 +83,7 @@ const timelineGroups = [
     ["2022年8月", "event", "「EBiDAN THE LIVE 2022」をもってEBiDANを卒業。", "DISH//公式発表", "https://dish-web.com/news/detail/22271"]
   ] },
   { id: "prizmax", name: "PRIZMAX（PrizmaX）", status: "解散", periodNote: "CDデビューから", events: [
-    ["2013年3月", "event", "PrizmaXとしてシングルデビュー。", "デビュー当時のインタビュー", "https://deview.co.jp/Interview?am_interview_id=350&am_ko=jp&set_cookie=2", ["CDデビュー時のメンバー（5人）", "黒川ティム、森崎ウィン、清水大樹、福本有希、島田翼。2002年の結成時点の全員の氏名は未確認。"]],
+    ["2013年3月", "event", "2002年に前身が結成され、2013年にPrizmaXとしてシングルデビュー。", "デビュー当時のインタビュー", "https://deview.co.jp/Interview?am_interview_id=350&am_ko=jp&set_cookie=2", ["前身Wonder☆Wownの結成時（4人・資料に基づく）", "ティム・レビット（後の黒川ティム）、杉山仁、オリベット・テイラー、Hickling Adam。CDデビュー時は黒川ティム、森崎ウィン、清水大樹、福本有希、島田翼の5人。"], ["前身のメンバー資料（英語版Wikipedia）", "https://en.wikipedia.org/wiki/PrizmaX"]],
     ["2019年3月", "member", "新メンバー3人が加入し、表記をPRIZMAXに変更。", "ぴあ音楽", "https://lp.p.pia.jp/article/news/91717/index.html"],
     ["2020年3月27日", "end", "グループ活動を終了。最終公演は有観客開催を中止し、無観客配信に変更。", "公演主催者の告知", "https://www.red-hot.ne.jp/play/detail.php?pid=py19795"]
   ] },
