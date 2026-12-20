@@ -1205,6 +1205,77 @@ const creditSources = [
     ["MAGiC SPELL〜かけちゃうぞ!ぴっぴっぴっ〜","NIPPS、VIKN","nabepro",""],
     ["MAGiC SPELL〜かけちゃうぞ！ぴっぴっぴっ〜","NIPPS、VIKN","nabepro",""],
   ]],
+  ["momoclo", "https://www.momoclo.net/archives/discography/240508_idola", [
+    ["序章 -revelation-","","辻村有記、伊藤 賢","辻村有記、伊藤 賢"],
+    ["Heroes","辻村有記","辻村有記、伊藤 賢","辻村有記、伊藤 賢"],
+    ["Brand New Day","ヤマザキタイキ、RIKI（Jam Fuzz Kid）","ヤマザキタイキ（Jam Fuzz Kid）","日比野裕史（Blue Bird’s Nest）"],
+    ["Re:volution","田邊駿一","田邊駿一","BLUE ENCOUNT"],
+    ["MEKIMEKI","サトダユーリ（SUPA LOVE）","サトダユーリ（SUPA LOVE）","木下龍平（SUPA LOVE）"],
+    ["MONONOFU NIPPON feat. 布袋寅泰","前山田健一","前山田健一","辻村有記、Naoki Itai"],
+    ["一味同心","百田夏菜子","百田夏菜子","永澤和真"],
+    ["桃照桃神","ポチョムキン（餓鬼レンジャー）","及川千春（鋭児）、ポチョムキン（餓鬼レンジャー）","及川千春（鋭児）"],
+    ["Majoram Therapie","只野菜摘","invisible manners（平山大介・福山 整）","invisible manners（平山大介・福山 整）"],
+    ["追憶のファンファーレ","yonkey","yonkey","yonkey"],
+    ["いちごいちえ","CLIEVY（C&K）","CLIEVY（C&K）","小松一也"],
+    ["L.O.V.E","栗原 暁（Jazzin’park）、久保田真悟（Jazzin’park）","久保田真悟（Jazzin’park）","久保田真悟（Jazzin’park）"],
+    ["Friends Friends Friends","清 竜人","清 竜人","清 竜人"],
+    ["誓い未来","北川悠仁","北川悠仁、岡田実音","PRIMAGIC"],
+    ["idola","只野菜摘","NARASAKI","NARASAKI"],
+  ]],
+  ["momoclo", "https://mcz-release.com/sound/mcz_zzs3/", [
+    ["ピンキージョーンズ -ZZ ver.-","村野直球","NARASAKI","NARASAKI"],
+    ["CONTRADICTION -ZZ ver.-","前田たかひろ","大隅知宇","ゆよゆっぺ"],
+    ["Z女戦争 -ZZ ver.-","ティカ・α","ティカ・α","近藤研二"],
+    ["黒い週末 -ZZ ver.-","只野菜摘","NARASAKI","NARASAKI"],
+    ["空のカーテン -ZZ ver.-","高橋久美子","横山克","宗本康兵"],
+    ["仮想ディストピア -ZZ ver.-","只野菜摘","AKIRASTAR","R・O・N"],
+    ["Link Link -ZZ ver.-","只野菜摘","小川コータ","生田真心"],
+    ["WE ARE BORN -ZZ ver.-","藤林聖子","tatsuo","tatsuo"],
+    ["白金の夜明け -ZZ ver.-","前田たかひろ","横山 克","横山 克"],
+    ["BLAST！ -ZZ ver.-","invisible manners（平山大介・福山 整）","invisible manners（平山大介・福山 整）","invisible manners（平山大介・福山 整）"],
+  ]],
+  ["momoclo", "https://www.momoclo.net/archives/discography/hikarimichi", [
+    ["ヒカリミチ","ももいろクローバーZ","多田慎也","佐々木博史"],
+  ]],
+  ["momoclo", "https://mcz-release.com/sound/matsukensamba2/", [
+    ["マツケンサンバⅡ×行くぜっ！怪盗少女 -TeddyLoid ULTRA MASHUP ver.-","吉峯暁子、前山田健一","菊池俊輔、宮川彬良、前山田健一","TeddyLoid"],
+  ]],
+  ["momoclo", "https://www.youtube.com/watch?v=_S_5hlNRTe0", [
+    ["Cross Dimension","invisible manners（平山大介・福山 整）","invisible manners（平山大介・福山 整）","invisible manners（平山大介・福山 整）"],
+  ]],
+  ["momoclo", "https://www.momoclo.net/archives/news/240627_02", [
+    ["レナセールセレナーデ","大森元貴","大森元貴","山下洋介"],
+  ]],
+  ["momoclo", "https://www.momoclo.net/archives/news/240816_01", [
+    ["Burn your Beat","只野菜摘","R・O・N","R・O・N"],
+  ]],
+  ["momoclo", "https://www.momoclo.net/archives/discography/241004_%E3%80%8C%E3%82%84%E3%82%8F%E3%81%8F%E6%81%8B%E3%81%97%E3%81%A6-%E3%80%9C%E3%81%9A%E3%81%A3%E3%81%A8%E5%83%95%E3%82%89%E3%81%A7%E3%81%84%E3%82%89%E3%82%8C%E3%81%BE%E3%81%99%E3%82%88%E3%81%86", [
+    ["やわく恋して 〜ずっと僕らでいられますように〜","大槻ケンヂ","NARASAKI","特撮、神村紗希（弦編曲）"],
+  ]],
+  ["momoclo", "https://www.momoclo.net/archives/discography/250430_%E3%80%8Cacceleration%E3%80%8D", [
+    ["Acceleration","神田ジョン（PENGUIN RESEARCH）","神田ジョン（PENGUIN RESEARCH）","神田ジョン（PENGUIN RESEARCH）"],
+  ]],
+  ["momoclo", "https://mcz-release.com/sound/event-horizon/", [
+    ["Event Horizon","藤林聖子","haruka、齋藤大輝","DJ Mass MAD Izm* & B36（LEONAIR）"],
+  ]],
+  ["momoclo", "https://www.momoclo.net/archives/discography/250716_%E3%80%8Ccosmic-commotion%E3%80%8D", [
+    ["Cosmic Commotion","ウ山あまね","PAS TASTA","PAS TASTA"],
+  ]],
+  ["momoclo", "https://contents.oricon.co.jp/prof/484876/lyrics/261050/", [
+    ["可視光線","小林私","小林私","村山☆潤"],
+  ]],
+  ["momoclo", "https://www.momoclo.net/archives/discography/260501_%E3%80%8C%E3%83%A0%E3%83%8D%E3%83%A2%E3%82%B7%E3%83%A5%E3%83%8D%E3%80%8D", [
+    ["ムネモシュネ","invisible manners（平山大介・福山 整）","invisible manners（平山大介・福山 整）","平田祥一郎（SUPA LOVE）"],
+  ]],
+  ["momoclo", "https://www.momoclo.net/archives/discography/260617_%E3%80%8Csecond-route%E3%80%8D", [
+    ["SECOND ROUTE","K2DN.","K2DN.","K2DN.、corin."],
+  ]],
+  ["momoclo", "https://www.momoclo.net/archives/discography/260703_%E3%80%8C%E4%BC%9A%E5%BF%83%E3%81%AE%E4%B8%80%E5%8A%87%E3%80%8D", [
+    ["会心の一劇","zopp、Maho Hamaguchi","豊森裕介、マサ","田中タリラ、マサ"],
+  ]],
+  ["momoclo", "https://www.momoclo.net/archives/discography/260826_%E3%80%8C%E7%84%A1-%E6%88%91-%E5%A4%A2-%E4%B8%AD%E3%80%8D", [
+    ["無 我 夢 中","OCHAN","OCHAN","OCHAN"],
+  ]],
 ];
 
 const discographyCredits = new Map();

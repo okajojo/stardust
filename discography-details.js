@@ -3,6 +3,278 @@
 // Verified release details, keyed by group and by release date and title.
 const discographyDetails = {
   "momoclo": {
+    "2023-03-08|祝典（LP盤）": {
+      tracks: [
+        ["LP",["Opening Ceremony -阿-","PLAY!","ダンシングタンク♡","MYSTERION","満漢全席","BUTTOBI!","ショービズ","HAND","Intermission -闍-","momo","なんとなく最低な日々","stay gold","月色Chainon ももいろクローバーZ ver.","孤独の中で鳴るBeatっ！","手紙","また逢う日まで","Closing Session -梨-"]],
+      ],
+      jacket: "https://www.momoclo.net/archives/discography/%E7%A5%9D%E5%85%B8%E3%80%90lp%E7%9B%A4%E3%80%91%EF%BC%88%E5%88%9D%E5%9B%9E%E9%99%90%E5%AE%9A%E7%94%9F%E7%94%A3%E7%9B%A4%EF%BC%89",
+    },
+    "2023-04-07|ZZ’s Ⅲ": {
+      tracks: [
+        ["配信",["ピンキージョーンズ -ZZ ver.-","CONTRADICTION -ZZ ver.-","Z女戦争 -ZZ ver.-","黒い週末 -ZZ ver.-","空のカーテン -ZZ ver.-","仮想ディストピア -ZZ ver.-","Link Link -ZZ ver.-","WE ARE BORN -ZZ ver.-","白金の夜明け -ZZ ver.-","BLAST！ -ZZ ver.-"]],
+      ],
+      jacket: "https://www.momoclo.net/archives/discography/zzs-%E2%85%B2",
+    },
+    "2023-04-21|いちごいちえ": {
+      tracks: [
+        ["配信",["いちごいちえ"]],
+      ],
+      jacket: "https://www.momoclo.net/archives/discography/%E7%B5%90%E6%88%9015%E5%91%A8%E5%B9%B4%E8%A8%98%E5%BF%B5%E3%82%BD%E3%83%B3%E3%82%B0%E3%80%8C%E3%81%84%E3%81%A1%E3%81%94%E3%81%84%E3%81%A1%E3%81%88%E3%80%8D",
+    },
+    "2023-05-17|ヒカリミチ": {
+      tracks: [
+        ["配信",["ヒカリミチ"]],
+      ],
+      jacket: "https://www.momoclo.net/archives/discography/hikarimichi",
+    },
+    "2023-05-17|ももいろクローバーZ MUSIC VIDEO CLIPS Ⅱ": {
+      tracks: [
+        ["ミュージックビデオ",["ザ・ゴールデン・ヒストリー","DECORATION","BLAST！","境界のペンデュラム","笑一笑 ～シャオイーシャオ！～","クローバーとダイヤモンド","Re:Story","あんた飛ばしすぎ!!","天国のでたらめ","GODSPEED","Sweet Wanderer","The Diamond Four","おどるポンポコリン","stay gold","PLAY!","月色Chainon Animation Music Video","モノクロデッサン -ZZ ver.-","ニッポン笑顔百景 -ZZ ver.-","BUTTOBI!","HAND","MYSTERION","ショービズ","なんとなく最低な日々","一味同心","Majoram Therapie","いちごいちえ","ヒカリミチ"]],
+      ],
+      jacket: "https://www.momoclo.net/archives/discography/music-video-clips-%E2%85%B1",
+    },
+    "2023-06-02|ももいろクローバーZ 〜アイドルの向こう側〜 特別上映版": {
+      tracks: [
+        ["本編 Blu-ray",["ドキュメンタリー映画 特別上映版"]],
+        ["特典 DVD",["メンバー自撮りトーク・ディレクターズカット版","初日舞台挨拶","大ヒット御礼舞台挨拶"]],
+      ],
+      jacket: "https://www.momoclo.net/archives/discography/%E3%80%8C%E3%82%82%E3%82%82%E3%81%84%E3%82%8D%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%90%E3%83%BCz-%E3%80%9C%E3%82%A2%E3%82%A4%E3%83%89%E3%83%AB%E3%81%AE%E5%90%91%E3%81%93%E3%81%86%E5%81%B4%E3%80%9C%E3%80%88",
+    },
+    "2023-07-21|Re:volution": {
+      tracks: [
+        ["配信",["Re:volution"]],
+      ],
+      jacket: "https://www.momoclo.net/archives/discography/230721_%E3%80%8Crevolution%E3%80%8D",
+    },
+    "2023-08-02|ももいろクリスマス2022 LOVE": {
+      tracks: [
+        ["DAY1",["ミライボウル","SECRET LOVE STORY","一味同心","stay gold","Majoram Therapie","真冬のサンサンサマータイム","白金の夜明け","GOUNN","JUMP!!!!!","手紙","サンタさん -ZZ ver.-","走れ！ -ZZ ver.-","行くぜっ！怪盗少女 -ZZ ver.-","猛烈宇宙交響曲・第七楽章「無限の愛」","レディ・メイ","L.O.V.E","愛を継ぐもの","仏桑花","一粒の笑顔で…","白い風","今宵、ライブの下で","僕等のセンチュリー"]],
+        ["DAY2",["愛を継ぐもの","SECRET LOVE STORY","MOON PRIDE","stay gold","Majoram Therapie","真冬のサンサンサマータイム","白金の夜明け","境界のペンデュラム","JUMP!!!!!","手紙","サンタさん -ZZ ver.-","ザ・ゴールデン・ヒストリー","行くぜっ！怪盗少女 -ZZ ver.-","猛烈宇宙交響曲・第七楽章「無限の愛」","レディ・メイ","L.O.V.E","ミライボウル","仏桑花","一粒の笑顔で…","空のカーテン","今宵、ライブの下で","白い風"]],
+      ],
+      performances: [
+        ["2022/12/24（DAY1）","さいたまスーパーアリーナ","https://www.momoclo.net/archives/discography/230802-2","momoclo","momoclo-history-20221224"],
+        ["2022/12/25（DAY2）","さいたまスーパーアリーナ","https://www.momoclo.net/archives/discography/230802-2","momoclo","momoclo-history-20221225"],
+      ],
+      jacket: "https://www.momoclo.net/archives/discography/230802-2",
+    },
+    "2023-08-04|MONONOFU NIPPON feat. 布袋寅泰": {
+      tracks: [
+        ["配信",["MONONOFU NIPPON feat. 布袋寅泰"]],
+      ],
+      jacket: "https://www.momoclo.net/archives/discography/230804_mononofu-nippon",
+    },
+    "2023-08-25|代々木無限大記念日 (Live at 国立代々木競技場 第一体育館 2023.5.17)": {
+      tracks: [
+        ["DAY2",["overture 〜ももいろクローバーZ参上！！〜","行くぜっ！怪盗少女 -ZZ ver.-","ダンシングタンク♡","ピンキージョーンズ -ZZ ver.-","サラバ、愛しき悲しみたちよ","Z伝説 〜ファンファーレは止まらない〜","吼えろ","stay gold","労働讃歌","Z女戦争","笑一笑 〜シャオイーシャオ！〜","Nightmare Before Catharsis","CONTRADICTION","ゴリラパンチ","MYSTERION","BIONIC CHERRY","コノウタ","ツヨクツヨク","クローバーとダイヤモンド","スターダストセレナーデ","Downtown Momoclo Band紹介","走れ！ -ZZ ver.-","ヒカリミチ","いちごいちえ","あの空へ向かって"]],
+      ],
+      performances: [
+        ["2023/05/17（DAY2）","国立代々木競技場 第一体育館","https://www.momoclo.net/archives/discography/%E4%BB%A3%E3%80%85%E6%9C%A8%E7%84%A1%E9%99%90%E5%A4%A7%E8%A8%98%E5%BF%B5%E6%97%A5-live-at-%E5%9B%BD%E7%AB%8B%E4%BB%A3%E3%80%85%E6%9C%A8%E7%AB%B6%E6%8A%80%E5%A0%B4-%E7%AC%AC%E4%B8%80%E4%BD%93%E8%82%B2","momoclo","momoclo-history-20230517"],
+      ],
+      jacket: "https://www.momoclo.net/archives/discography/%E4%BB%A3%E3%80%85%E6%9C%A8%E7%84%A1%E9%99%90%E5%A4%A7%E8%A8%98%E5%BF%B5%E6%97%A5-live-at-%E5%9B%BD%E7%AB%8B%E4%BB%A3%E3%80%85%E6%9C%A8%E7%AB%B6%E6%8A%80%E5%A0%B4-%E7%AC%AC%E4%B8%80%E4%BD%93%E8%82%B2",
+    },
+    "2023-10-04|代々木無限大記念日 ももいろクローバーZ 15th Anniversary": {
+      tracks: [
+        ["DAY1",["行くぜっ！怪盗少女 -ZZ ver.-","ダンシングタンク♡","ピンキージョーンズ -ZZ ver.-","サラバ、愛しき悲しみたちよ","Z伝説 〜ファンファーレは止まらない〜","吼えろ","stay gold","労働讃歌","Z女戦争","笑一笑 〜シャオイーシャオ！〜","Nightmare Before Catharsis","CONTRADICTION","ワニとシャンプー","MYSTERION","キミとセカイ","コノウタ","ツヨクツヨク","クローバーとダイヤモンド","スターダストセレナーデ","走れ！ -ZZ ver.-","ヒカリミチ","いちごいちえ","あの空へ向かって"]],
+        ["DAY2",["行くぜっ！怪盗少女 -ZZ ver.-","ダンシングタンク♡","ピンキージョーンズ -ZZ ver.-","サラバ、愛しき悲しみたちよ","Z伝説 〜ファンファーレは止まらない〜","吼えろ","stay gold","労働讃歌","Z女戦争","笑一笑 〜シャオイーシャオ！〜","Nightmare Before Catharsis","CONTRADICTION","ゴリラパンチ","MYSTERION","BIONIC CHERRY","コノウタ","ツヨクツヨク","クローバーとダイヤモンド","スターダストセレナーデ","走れ！ -ZZ ver.-","ヒカリミチ","いちごいちえ","あの空へ向かって"]],
+      ],
+      performances: [
+        ["2023/05/16（DAY1）","国立代々木競技場 第一体育館","https://www.momoclo.net/archives/discography/mugendai_15th-anniversary","momoclo","momoclo-history-20230516"],
+        ["2023/05/17（DAY2）","国立代々木競技場 第一体育館","https://www.momoclo.net/archives/discography/mugendai_15th-anniversary","momoclo","momoclo-history-20230517"],
+      ],
+      jacket: "https://www.momoclo.net/archives/discography/mugendai_15th-anniversary",
+    },
+    "2023-10-27|誓い未来": {
+      tracks: [
+        ["配信",["誓い未来"]],
+      ],
+      jacket: "https://www.momoclo.net/archives/discography/231027_%E8%AA%93%E3%81%84%E6%9C%AA%E6%9D%A5",
+    },
+    "2023-12-24|マツケンサンバⅡ×行くぜっ！怪盗少女 -TeddyLoid ULTRA MASHUP ver.-": {
+      tracks: [
+        ["配信",["マツケンサンバⅡ×行くぜっ！怪盗少女 -TeddyLoid ULTRA MASHUP ver.-"]],
+      ],
+      jacket: "https://www.momoclo.net/archives/discography/231223_%E3%80%8C%E3%83%9E%E3%83%84%E3%82%B1%E3%83%B3%E3%82%B5%E3%83%B3%E3%83%90%E2%85%B1x%E8%A1%8C%E3%81%8F%E3%81%9C%E3%81%A3%EF%BC%81%E6%80%AA%E7%9B%97%E5%B0%91%E5%A5%B3-teddyloid-ultra-mashup",
+    },
+    "2024-02-09|Brand New Day": {
+      tracks: [
+        ["配信",["Brand New Day"]],
+      ],
+      jacket: "https://www.momoclo.net/archives/discography/240209_brand-new-day",
+    },
+    "2024-04-12|Heroes": {
+      tracks: [
+        ["配信",["Heroes"]],
+      ],
+      jacket: "https://www.momoclo.net/archives/discography/240412_%E3%80%8Cheroes%E3%80%8D",
+    },
+    "2024-04-26|Cross Dimension": {
+      tracks: [
+        ["配信",["Cross Dimension"]],
+      ],
+      jacket: "https://www.momoclo.net/archives/discography/240426_%E3%80%8Ccross-dimension%E3%80%8D",
+    },
+    "2024-05-08|イドラ": {
+      tracks: [
+        ["アルバム本編",["序章 -revelation-","Heroes","Brand New Day","Re:volution","MEKIMEKI","MONONOFU NIPPON feat. 布袋寅泰","一味同心","桃照桃神","Majoram Therapie","追憶のファンファーレ","いちごいちえ","L.O.V.E","Friends Friends Friends","誓い未来","idola"]],
+      ],
+      jacket: "https://www.momoclo.net/archives/discography/240508_idola",
+    },
+    "2024-06-28|レナセールセレナーデ": {
+      tracks: [
+        ["配信",["レナセールセレナーデ"]],
+      ],
+      jacket: "https://www.momoclo.net/archives/news/240627_02",
+    },
+    "2024-08-28|レナセールセレナーデ": {
+      tracks: [
+        ["ももクロ盤 CD",["レナセールセレナーデ","Burn your Beat","レナセールセレナーデ（off vocal ver.）","Burn your Beat（off vocal ver.）"]],
+        ["転スラ盤の追加曲",["レナセールセレナーデ（TV size）"]],
+      ],
+      jacket: "https://www.momoclo.net/archives/discography/240628_%E3%83%AC%E3%83%8A%E3%82%BB%E3%83%BC%E3%83%AB%E3%82%BB%E3%83%AC%E3%83%8A%E3%83%BC%E3%83%87",
+    },
+    "2024-10-04|やわく恋して 〜ずっと僕らでいられますように〜": {
+      tracks: [
+        ["配信",["やわく恋して 〜ずっと僕らでいられますように〜"]],
+      ],
+      jacket: "https://www.momoclo.net/archives/discography/241004_%E3%80%8C%E3%82%84%E3%82%8F%E3%81%8F%E6%81%8B%E3%81%97%E3%81%A6-%E3%80%9C%E3%81%9A%E3%81%A3%E3%81%A8%E5%83%95%E3%82%89%E3%81%A7%E3%81%84%E3%82%89%E3%82%8C%E3%81%BE%E3%81%99%E3%82%88%E3%81%86",
+    },
+    "2024-11-15|ももいろクリスマス2023 PLAYERS（ライブアルバム）": {
+      tracks: [
+        ["DAY2",["ももクリ2023 OPENING","momo","LOST CHILD","Re:volution","L.O.V.E","PLAY!","誓い未来","ゲッダーン!","ショービズ","BLAST！","HAND","加藤いづみとゴスペルシンガーズによる聖なる夜の合唱会","真冬のサンサンサマータイム","サンタさん -ZZ ver.-","泣いちゃいそう冬","走れ！ -ZZ ver.-","空のカーテン","黒い週末","今宵、ライブの下で","桃色空","ロードショー","overture 〜ももいろクローバーZ参上！！〜","MONONOFU NIPPON feat. 布袋寅泰","白い風","また逢う日まで"]],
+      ],
+      performances: [
+        ["2023/12/24（DAY2）","さいたまスーパーアリーナ","https://www.momoclo.net/archives/discography/241115_%E3%80%8C%E3%82%82%E3%82%82%E3%81%84%E3%82%8D%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B92023-players-live-at-%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%82%A2","momoclo","momoclo-history-20231224"],
+      ],
+      jacket: "https://www.momoclo.net/archives/discography/241115_%E3%80%8C%E3%82%82%E3%82%82%E3%81%84%E3%82%8D%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B92023-players-live-at-%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%82%A2",
+    },
+    "2024-12-18|ももいろクリスマス2023 PLAYERS": {
+      tracks: [
+        ["DAY1",["momo","LOST CHILD","Re:volution","L.O.V.E","PLAY!","誓い未来","ゲッダーン!","カントリーローズ -時の旅人-","BLAST！","HAND","真夏のサンサンサマータイム","サンタさん -ZZ ver.-","泣いちゃいそう冬","走れ！ -ZZ ver.-","きみゆき","黒い週末","今宵、ライブの下で","桃色空","ショービス","MONONOFU NIPPON feat. 布袋寅泰","白い風","また逢う日まで"]],
+        ["DAY2",["momo","LOST CHILD","Re:volution","L.O.V.E","PLAY!","誓い未来","ゲッダーン!","ショービズ","BLAST！","HAND","真夏のサンサンサマータイム","サンタさん -ZZ ver.-","泣いちゃいそう冬","走れ！ -ZZ ver.-","空のカーテン","黒い週末","今宵、ライブの下で","桃色空","ロードショー","MONONOFU NIPPON feat. 布袋寅泰","白い風","また逢う日まで"]],
+      ],
+      performances: [
+        ["2023/12/23（DAY1）","さいたまスーパーアリーナ","https://www.momoclo.net/momochri2023/","momoclo","momoclo-history-20231223"],
+        ["2023/12/24（DAY2）","さいたまスーパーアリーナ","https://www.momoclo.net/momochri2023/","momoclo","momoclo-history-20231224"],
+      ],
+      jacket: "https://www.momoclo.net/archives/discography/20241218_%E3%80%8E%E3%82%82%E3%82%82%E3%81%84%E3%82%8D%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B92023-players%E3%80%8Flive-blu-ray-dvd",
+    },
+    "2025-03-14|第2回ももクロ一座特別公演「CHANGE THE FUTURE！～未来を変えろ～」": {
+      tracks: [
+        ["第一部",["大江戸ミュージカル「CHANGE THE FUTURE！ ～未来を変えろ～」"]],
+        ["第二部",["overture 〜ももいろクローバーZ参上！！〜","MONONOFU NIPPON feat. 布袋寅泰","CONTRADICTION","孤独の中で鳴るBeatっ！","モノクロデッサン -ZZ ver.-","誓い未来","走れ！ -ZZ ver.-"]],
+      ],
+      performances: [
+        ["2023/11/25〜12/03（上演期間）","明治座","https://www.momoclo.net/archives/discography/241226_%E7%AC%AC2%E5%9B%9E%E3%82%82%E3%82%82%E3%82%AF%E3%83%AD%E4%B8%80%E5%BA%A7%E7%89%B9%E5%88%A5%E5%85%AC%E6%BC%94%E3%80%8Cchange-the-future%EF%BC%81%EF%BD%9E%E6%9C%AA%E6%9D%A5%E3%82%92%E5%A4%89"],
+      ],
+      jacket: "https://www.momoclo.net/archives/discography/241226_%E7%AC%AC2%E5%9B%9E%E3%82%82%E3%82%82%E3%82%AF%E3%83%AD%E4%B8%80%E5%BA%A7%E7%89%B9%E5%88%A5%E5%85%AC%E6%BC%94%E3%80%8Cchange-the-future%EF%BC%81%EF%BD%9E%E6%9C%AA%E6%9D%A5%E3%82%92%E5%A4%89",
+    },
+    "2025-03-19|ももクロ春の一大事2024 in 亀岡市 〜笑顔のチカラ つなげるオモイ〜": {
+      tracks: [
+        ["DAY1",["MONONOFU NIPPON feat. 布袋寅泰","GODSPEED","孤独の中で鳴るBeatっ！","行く春来る春","ザ・ゴールデン・ヒストリー","MORE WE DO!","HERO","ニッポン笑顔百景 -ZZ ver.-","なんとなく最低な日々","労働讃歌","BIONIC CHERRY","ももクロの令和ニッポン万歳！","走れ！ -ZZ ver.-","桃色空（ルビ：ピンクゾラ）","スターダストセレナーデ","いつか君が","キミノアト","Brand New Day","Re:volution","Heroes","吼えろ"]],
+        ["DAY2",["夢の浮世に咲いてみな","Re:volution","仮想ディストピア","行く春来る春","ツヨクツヨク","PUSH","HERO","笑一笑 ～シャオイーシャオ！～","誓い未来","キミノアト","宙飛ぶ！お座敷列車","ももクロの令和ニッポン万歳！","走れ！ -ZZ ver.-","スターダストセレナーデ","ロマンティックこんがらがってる","青春賦","Brand New Day","Chai Maxx","上球物語 -Carpe diem-","Heroes","バイバイでさようなら"]],
+        ["特典映像・2023年福山市公演 DAY2",["WE ARE BORN","行く春来る春","走れ！ -ZZ ver.-","CONTRADICTION","カントリーローズ -時の旅人-","笑ー笑 ～シャオイーシャオ！～","MOON PRIDE","月色Chainon","Majoram Therapie","オレンジノート","Chai Maxx","ロマンティックこんがらがってる","勝手に君に","行くぜっ！怪盗少女 -ZZ ver.-","クローバーとダイヤモンド","仮想ディストピア","L.O.V.E","HERO","いちごいちえ","白金の夜明け","また逢う日まで"]],
+      ],
+      performances: [
+        ["2024/04/13（DAY1）","亀岡運動公園","https://www.momoclo.net/archives/discography/%E3%80%8E%E3%82%82%E3%82%82%E3%82%AF%E3%83%AD%E6%98%A5%E3%81%AE%E4%B8%80%E5%A4%A7%E4%BA%8B2024-in-%E4%BA%80%E5%B2%A1%E5%B8%82-%E3%80%9C%E7%AC%91%E9%A1%94%E3%81%AE%E3%83%81%E3%82%AB%E3%83%A9-%E3%81%A4","momoclo","momoclo-history-20240413"],
+        ["2024/04/14（DAY2）","亀岡運動公園","https://www.momoclo.net/archives/discography/%E3%80%8E%E3%82%82%E3%82%82%E3%82%AF%E3%83%AD%E6%98%A5%E3%81%AE%E4%B8%80%E5%A4%A7%E4%BA%8B2024-in-%E4%BA%80%E5%B2%A1%E5%B8%82-%E3%80%9C%E7%AC%91%E9%A1%94%E3%81%AE%E3%83%81%E3%82%AB%E3%83%A9-%E3%81%A4","momoclo","momoclo-history-20240414"],
+        ["2023/04/23（特典映像）","福山通運ローズスタジアム","https://www.momoclo.net/archives/discography/%E3%80%8E%E3%82%82%E3%82%82%E3%82%AF%E3%83%AD%E6%98%A5%E3%81%AE%E4%B8%80%E5%A4%A7%E4%BA%8B2024-in-%E4%BA%80%E5%B2%A1%E5%B8%82-%E3%80%9C%E7%AC%91%E9%A1%94%E3%81%AE%E3%83%81%E3%82%AB%E3%83%A9-%E3%81%A4","momoclo","momoclo-history-20230423"],
+      ],
+      jacket: "https://www.momoclo.net/archives/discography/%E3%80%8E%E3%82%82%E3%82%82%E3%82%AF%E3%83%AD%E6%98%A5%E3%81%AE%E4%B8%80%E5%A4%A7%E4%BA%8B2024-in-%E4%BA%80%E5%B2%A1%E5%B8%82-%E3%80%9C%E7%AC%91%E9%A1%94%E3%81%AE%E3%83%81%E3%82%AB%E3%83%A9-%E3%81%A4",
+    },
+    "2025-04-30|Acceleration": {
+      tracks: [
+        ["配信",["Acceleration"]],
+      ],
+      jacket: "https://www.momoclo.net/archives/discography/250430_%E3%80%8Cacceleration%E3%80%8D",
+    },
+    "2025-05-28|Event Horizon": {
+      tracks: [
+        ["先行配信",["Event Horizon"]],
+      ],
+      jacket: "https://www.momoclo.net/archives/news/250527_01",
+    },
+    "2025-07-16|Cosmic Commotion": {
+      tracks: [
+        ["配信",["Cosmic Commotion"]],
+      ],
+      jacket: "https://www.momoclo.net/archives/discography/250716_%E3%80%8Ccosmic-commotion%E3%80%8D",
+    },
+    "2025-07-23|Event Horizon": {
+      tracks: [
+        ["通常盤 CD",["Event Horizon","Cosmic Commotion","可視光線","Event Horizon (off vocal ver.)","Cosmic Commotion (off vocal ver.)","可視光線 (off vocal ver.)"]],
+        ["初回限定盤 CD",["Event Horizon","Cosmic Commotion","Event Horizon (GAB edition)","Event Horizon (off vocal ver.)","Cosmic Commotion (off vocal ver.)"]],
+        ["配信",["Event Horizon","Cosmic Commotion","可視光線","Event Horizon (GAB edition)","Cosmic Commotion（Sped Up ver.）"]],
+      ],
+      jacket: "https://www.momoclo.net/archives/discography/250702_%E3%80%8Cevent-horizon%E3%80%8D",
+    },
+    "2025-12-10|ももいろクリスマス2024 -HOLY 4D NIGHT-": {
+      tracks: [
+        ["DAY1",["真冬のサンサンサマータイム","CONTRADICTION","桃照桃神","マリンブルー","JUMP!!!!!","笑一笑 ～シャオイーシャオ！～","ニッポン笑顔百景 -ZZ ver.-","ポジティブ・アテンションプリーズ！","ハッピー♡スイート♡バースデー！","HOLIDAY","Friends Friends Friends","SECRET LOVE STORY","今宵、ライブの下で","きみゆき","空のカーテン","ukiukihuman!","デモンストレーション","BIRTH Ø BIRTH","追憶のファンファーレ","灰とダイヤモンド","レナセールセレナーデ","やわく恋して 〜ずっと僕らでいられますように〜","Chai Maxx ZERO","サンタさん -ZZ ver.-"]],
+        ["DAY2",["WE ARE BORN","MONONOFU NIPPON feat. 布袋寅泰","桃照桃神","Spicy Girl","JUMP!!!!!","ザ・ゴールデン・ヒストリー","みてみて☆こっちっち","Sing! Swing! X’mas!","My Hamburger Boy（浮気なハンバーガーボーイ）","HOLIDAY","Friends Friends Friends","ヘンな期待しちゃ駄目だよ…?♡","今宵、ライブの下で","Hanabi","空のカーテン","クリスマスしよ♡","BLAST！","momo","Heroes","白い風","レナセールセレナーデ","やわく恋して 〜ずっと僕らでいられますように〜","僕等のセンチュリー","サンタさん -ZZ ver.-"]],
+      ],
+      performances: [
+        ["2024/12/21（DAY1）","さいたまスーパーアリーナ","https://www.momoclo.net/momochri2024/index.html","momoclo","momoclo-history-20241221"],
+        ["2024/12/22（DAY2）","さいたまスーパーアリーナ","https://www.momoclo.net/momochri2024/index.html","momoclo","momoclo-history-20241222"],
+      ],
+      jacket: "https://www.momoclo.net/archives/discography/20251210_%E3%80%8C%E3%82%82%E3%82%82%E3%81%84%E3%82%8D%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B92024%E3%80%8D",
+    },
+    "2026-03-04|ももクロ夏のバカ騒ぎ2025（ライブアルバム）": {
+      tracks: [
+        ["DAY1",["OPENING","overture ～ももいろクローバーＺ参上！！～","Re:volution","DNA狂詩曲","ワニとシャンプー","CONTRADICTION","BIONIC CHERRY","Acceleration","ココ☆ナツ","ROCK THE BOAT","ももいろ太鼓どどんが節","stay gold","行くぜっ！怪盗少女 ｰZZ ver.-","孤独の中で鳴るBeatっ！","走れ！ -ZZ ver.-","Hanabi","BLAST！","GODSPEED","ツヨクツヨク","Event Horizon","Re:Story","ENCORE","天手力男","ニッポン笑顔百景 -ZZ ver.-","Downtown Momoclo Band紹介","コノウタ","やわく恋して ～ずっと僕らでいられますように～"]],
+        ["DAY2",["OPENING","overture ～ももいろクローバーＺ参上！！～","天手力男","ロードショー","ワニとシャンプー","泣いてもいいんだよ","MONONOFU NIPPON feat. 布袋寅泰","Nightmare Before Catharsis","ココ☆ナツ","堂々平和宣言","ももいろ太鼓どどんが節","Re:volution","行くぜっ！怪盗少女 ｰZZ ver.-","Chai Maxx","走れ！ -ZZ ver.-","Re:Story","一味同心 feat. 新発田はるいち合唱団","BLAST！","On Your Mark","ツヨクツヨク","Acceleration","Hanabi","ENCORE","Event Horizon","レナセールセレナーデ","Downtown Momoclo Band紹介","愛を継ぐもの","キミノアト"]],
+      ],
+      performances: [
+        ["2025/08/02（DAY1）","横浜スタジアム","https://www.momoclo.net/archives/discography/260304_%E3%80%8E%E3%82%82%E3%82%82%E3%82%AF%E3%83%AD%E5%A4%8F%E3%81%AE%E3%83%90%E3%82%AB%E9%A8%92%E3%81%8E2025%E3%80%8F%E3%83%A9%E3%82%A4%E3%83%96%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0","momoclo","momoclo-history-20250802"],
+        ["2025/08/03（DAY2）","横浜スタジアム","https://www.momoclo.net/archives/discography/260304_%E3%80%8E%E3%82%82%E3%82%82%E3%82%AF%E3%83%AD%E5%A4%8F%E3%81%AE%E3%83%90%E3%82%AB%E9%A8%92%E3%81%8E2025%E3%80%8F%E3%83%A9%E3%82%A4%E3%83%96%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0","momoclo","momoclo-history-20250803"],
+      ],
+      jacket: "https://www.momoclo.net/archives/discography/260304_%E3%80%8E%E3%82%82%E3%82%82%E3%82%AF%E3%83%AD%E5%A4%8F%E3%81%AE%E3%83%90%E3%82%AB%E9%A8%92%E3%81%8E2025%E3%80%8F%E3%83%A9%E3%82%A4%E3%83%96%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0",
+    },
+    "2026-03-04|ハマの夜祭り番長襲名記念ももクロ夏のバカ騒ぎ2025 in 横浜スタジアム": {
+      tracks: [
+        ["DAY1",["Re:volution","DNA狂詩曲(ルビ：ラプソディ)","ワニとシャンプー","CONTRADICTION","BIONIC CHERRY","Acceleration","ココ☆ナツ","ROCK THE BOAT","ももいろ太鼓どどんが節","stay gold","行くぜっ！怪盗少女 -ZZ ver.-","孤独の中で鳴るBeatっ！","走れ！ -ZZ ver.-","Hanabi","BLAST！","GODSPEED","ツヨクツヨク","Event Horizon","Re:Story","天手力男","ニッポン笑顔百景 -ZZ ver.-","コノウタ","やわく恋して ～ずっと僕らでいられますように～"]],
+        ["DAY2",["天手力男","ロードショー","ワニとシャンプー","泣いてもいいんだよ","MONONOFU NIPPON feat. 布袋寅泰","Nightmare Before Catharsis","ココ☆ナツ","堂々平和宣言","ももいろ太鼓どどんが節","Re:volution","行くぜっ！怪盗少女 -ZZ ver.-","Chai Maxx","走れ！ -ZZ ver.-","Re:Story","一味同心 feat. 新発田はるいち合唱団","BLAST！","On Your Mark","ツヨクツヨク","Acceleration","Hanabi","Event Horizon","レナセールセレナーデ","愛を継ぐもの","キミノアト"]],
+      ],
+      performances: [
+        ["2025/08/02（DAY1）","横浜スタジアム","https://www.momoclo.net/archives/discography/260304_%E3%80%8E%E3%83%8F%E3%83%9E%E3%81%AE%E5%A4%9C%E7%A5%AD%E3%82%8A%E7%95%AA%E9%95%B7%E8%A5%B2%E5%90%8D%E8%A8%98%E5%BF%B5%E3%82%82%E3%82%82%E3%82%AF%E3%83%AD%E5%A4%8F%E3%81%AE%E3%83%90%E3%82%AB","momoclo","momoclo-history-20250802"],
+        ["2025/08/03（DAY2）","横浜スタジアム","https://www.momoclo.net/archives/discography/260304_%E3%80%8E%E3%83%8F%E3%83%9E%E3%81%AE%E5%A4%9C%E7%A5%AD%E3%82%8A%E7%95%AA%E9%95%B7%E8%A5%B2%E5%90%8D%E8%A8%98%E5%BF%B5%E3%82%82%E3%82%82%E3%82%AF%E3%83%AD%E5%A4%8F%E3%81%AE%E3%83%90%E3%82%AB","momoclo","momoclo-history-20250803"],
+      ],
+      jacket: "https://www.momoclo.net/archives/discography/260304_%E3%80%8E%E3%83%8F%E3%83%9E%E3%81%AE%E5%A4%9C%E7%A5%AD%E3%82%8A%E7%95%AA%E9%95%B7%E8%A5%B2%E5%90%8D%E8%A8%98%E5%BF%B5%E3%82%82%E3%82%82%E3%82%AF%E3%83%AD%E5%A4%8F%E3%81%AE%E3%83%90%E3%82%AB",
+    },
+    "2026-05-01|ムネモシュネ": {
+      tracks: [
+        ["配信",["ムネモシュネ"]],
+      ],
+      jacket: "https://www.momoclo.net/archives/discography/260501_%E3%80%8C%E3%83%A0%E3%83%8D%E3%83%A2%E3%82%B7%E3%83%A5%E3%83%8D%E3%80%8D",
+    },
+    "2026-06-17|SECOND ROUTE": {
+      tracks: [
+        ["配信",["SECOND ROUTE"]],
+      ],
+      jacket: "https://www.momoclo.net/archives/discography/260617_%E3%80%8Csecond-route%E3%80%8D",
+    },
+    "2026-07-03|会心の一劇": {
+      tracks: [
+        ["配信",["会心の一劇"]],
+      ],
+      jacket: "https://www.momoclo.net/archives/discography/260703_%E3%80%8C%E4%BC%9A%E5%BF%83%E3%81%AE%E4%B8%80%E5%8A%87%E3%80%8D",
+    },
+    "2026-08-19|Momoiro Christmas 2025 ODYSSEY": {
+      tracks: [
+        ["DAY1",["今宵、ライブの下で","Wee-Tee-Wee-Tee","MOON PRIDE","猛烈宇宙交響曲・第七楽章「無限の愛」","Cosmic Commotion","サンタさん -ZZ ver.-","夢の浮世に咲いてみな","MYSTERION","サラバ、愛しき悲しみたちよ","Heroes","月色Chainon","一粒の笑顔で…","白い風","idola","行くぜっ！怪盗少女 -ZZ ver.-","CONTRADICTION","僕らのセンチュリー","レナセールセレナーデ","可視光線","月と銀紙飛行船","L.O.V.E.","HOLIDAY","いちごいちえ","モノクロデッサン -ZZ ver.-"]],
+        ["DAY2",["今宵、ライブの下で","Wee-Tee-Wee-Tee","MOON PRIDE","Event Horizon","Cosmic Commotion","サンタさん -ZZ ver.-","夢の浮世に咲いてみな","MYSTERION","サラバ、愛しき悲しみたちよ","Heroes","月色Chainon","きみゆき","白い風","idola","行くぜっ！怪盗少女 -ZZ ver.-","CONTRADICTION","SECRET LOVE STORY","レナセールセレナーデ","可視光線","月と銀紙飛行船","L.O.V.E.","泣いちゃいそう冬","いちごいちえ","モノクロデッサン -ZZ ver.-"]],
+      ],
+      performances: [
+        ["2025/12/20（DAY1）","さいたまスーパーアリーナ","https://www.momoclo.net/momochri2025/","momoclo","momoclo-history-20251220"],
+        ["2025/12/21（DAY2）","さいたまスーパーアリーナ","https://www.momoclo.net/momochri2025/","momoclo","momoclo-history-20251221"],
+      ],
+      jacket: "https://www.momoclo.net/archives/discography/20260819_%E3%80%8Emomoiro-christmas-2025-odyssey%E3%80%8F",
+    },
+    "2026-08-26|無 我 夢 中": {
+      tracks: [
+        ["配信",["無 我 夢 中"]],
+      ],
+      jacket: "https://www.momoclo.net/archives/discography/260826_%E3%80%8C%E7%84%A1-%E6%88%91-%E5%A4%A2-%E4%B8%AD%E3%80%8D",
+    },
     "2022-05-17|祝典": {
       tracks: [
         ["CD",["Opening Ceremony -阿-","PLAY!","ダンシングタンク♡","MYSTERION","満漢全席","BUTTOBI!","ショービズ","HAND","Intermission -闍-","momo","なんとなく最低な日々","stay gold","月色Chainon ももいろクローバーZ ver.","孤独の中で鳴るBeatっ！","手紙","また逢う日まで","Closing Session -梨-"]],

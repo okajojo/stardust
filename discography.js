@@ -182,7 +182,7 @@ function renderGroups() {
       const tracks = extra.tracks?.flatMap(([, titles]) => titles) ?? [];
       const creators = type === "video" || extra.performances ? [] : tracks.flatMap(track => creditFor(group.id, track)?.[0] ?? []);
       return (!selectedRelease || selectedRelease === releaseKey(release)) &&
-        (!kind || kind === type || (kind === "video" && extra.performances)) &&
+        (!kind || kind === type || (kind === "video" && extra.performances && /Blu-ray|DVD/.test(format))) &&
         (!year || date.startsWith(year)) &&
         (!query || [title, format, detail?.catalog ?? "", ...tracks, ...creators].some(value => normalize(value ?? "").includes(query)));
     });
