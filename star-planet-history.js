@@ -113,7 +113,9 @@ const timelineGroups = [
 ];
 
 const timelineOrder = [
-  "momoclo", "three-b-junior", "rock-a-japonica", "bolt", "amefurasshi", "hachimitsu-rocket"
+  "momoclo", "ebichu", "team-shachi", "tacoyaki-rainbow", "tokisen",
+  "batten-girls", "tohoku", "ukka", "crown-pop", "bolt",
+  "three-b-junior", "rock-a-japonica", "amefurasshi", "hachimitsu-rocket", "lumiunion", "re-ge"
 ];
 
 const timelineRelations = [
