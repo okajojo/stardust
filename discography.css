@@ -3,7 +3,7 @@
 .release-filters label { display: grid; gap: .2rem; min-width: 0; color: var(--muted); font-size: .84rem; font-weight: 750; }
 .release-filters input, .release-filters select, .release-filters button { min-width: 0; padding: .45rem .5rem; min-height: 2.6rem; border-radius: .4rem; border: 1px solid #cbd2e2; background: #fff; color: var(--ink); font: inherit; }
 .release-filters button { color: var(--accent); font-weight: 750; cursor: pointer; font-size: .83rem; }
-.release-filters :focus-visible, .release-player summary:focus-visible { outline: 3px solid #2c63c4; outline-offset: 2px; }
+.release-filters :focus-visible, .release-player summary:focus-visible, .release-tracks summary:focus-visible { outline: 3px solid #2c63c4; outline-offset: 2px; }
 .release-guide { color: var(--muted); font-size: .86rem; margin: .65rem 0; }
 .catalog-summary, .release-group-heading { display: flex; align-items: baseline; gap: .4rem .9rem; flex-wrap: wrap; }
 .catalog-summary { margin: 1.25rem 0 .7rem; }
@@ -25,13 +25,19 @@
 .release-title { margin: 0; font-size: 1rem; line-height: 1.45; overflow-wrap: anywhere; }
 .release-meta, .release-comment { margin: .18rem 0 0; font-size: .85rem; color: var(--muted); overflow-wrap: anywhere; }
 .release-links { display: flex; flex-wrap: wrap; gap: .12rem .8rem; margin-top: .28rem; }
-.release-links a, .release-sales a, .release-player summary { color: #2c4c81; font-size: .82rem; }
+.release-links a, .release-sales a, .release-performances a, .release-tracks a, .release-player summary, .release-tracks summary { color: #2c4c81; font-size: .82rem; }
+.release-performances { display: grid; gap: .3rem; margin: .45rem 0; padding: .38rem .55rem; background: #f3f5fb; border-radius: .35rem; list-style: none; font-size: .85rem; }
+.release-performances li { display: flex; flex-wrap: wrap; gap: .1rem .6rem; align-items: baseline; }
+.release-tracks { margin-top: .35rem; font-size: .86rem; }
+.release-tracks[open] { padding: .45rem .6rem; border-radius: .35rem; background: #f3f5fb; }
+.release-tracks h5 { margin: .55rem 0 .1rem; font-size: .86rem; }
+.release-tracks ol { margin: 0 0 .45rem; padding-left: 1.55rem; overflow-wrap: anywhere; }
 .release-sales { line-height: 1.36; font-size: .82rem; color: var(--muted); }
 .release-sales li + li { margin-top: .4rem; }
 .release-sales strong { display: block; font-size: .98rem; color: var(--ink); }
 .release-sales-label { display: block; }
 .release-player { grid-column: 2 / -1; margin-top: .4rem; }
-.release-player summary { cursor: pointer; font-weight: 700; }
+.release-player summary, .release-tracks summary { cursor: pointer; font-weight: 700; }
 .release-player iframe { display: block; margin-top: .4rem; max-width: 640px; width: 100%; height: 175px; border: 0; border-radius: .65rem; }
 .release-empty { padding: 1rem; background: white; border: 1px solid var(--line); border-radius: .6rem; }
 @media (max-width: 860px) {

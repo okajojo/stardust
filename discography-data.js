@@ -28,7 +28,7 @@ const discography = [
     ["2016-04-13", "single", "ナナイロダンス", "CD", "https://page.line.me/393jnecq/showcase/77910561070125/item/77911064385246", "メジャーデビューシングル。"],
     ["2016-12-21", "album", "まいど！おおきに！", "CD", "https://avexnet.jp/contents/TACOR-XXXX-XXXX/discography/1014550", "1stアルバム。"],
     ["2018-02-21", "album", "ダブルレインボー", "CD", "https://avex.jp/tacoyaki-rainbow/index.html", "2ndアルバム。"],
-    ["2018-02-21", "video", "なにわンダーランド2017～OH! CIRCUS～", "Blu-ray", "https://avexnet.jp/contents/TACOR-XXXX-XXXX/discography/1015664", "2017年の公演を収録した映像作品。"],
+    ["2018-02-21", "album", "なにわンダーランド2017～OH! CIRCUS～", "2CD／2CD＋DVD／2CD＋Blu-ray", "https://avex.jp/tacoyaki-rainbow/index.html", "ライブアルバム。映像付きの形態には同公演を収録。"],
     ["2018-06-20", "other", "虹色進化論", "ミュージックカード", "https://www.idolfes.com/2018/lineup/", "アルバム収録曲のリパッケージ版。"],
     ["2019-02-27", "album", "軟体的なボヤージュ", "CD", "https://avexnet.jp/contents/TACOR-XXXX-XXXX/discography/1016415", "3rdアルバム。"]
   ] },
@@ -49,8 +49,9 @@ const discography = [
     ["2022-10-19", "album", "九祭", "CD", "https://battengirls.com/musics/13617", "「祭」「和」「ダンスミュージック」をテーマにした4thアルバム。"]
   ] },
   { id: "tohoku", name: "いぎなり東北産", source: "https://madeintohoku.com/discography/album", releases: [
-    ["2020-04-12", "album", "東北産万博", "CD", "https://madeintohoku.com/discography/album", "1stアルバム。"],
+    ["2020-04", "album", "東北インバウンド", "CD", "https://tower.jp/article/feature_item/2020/04/23/0701", "1stアルバム。"],
     ["2021-06-06", "album", "東京インベーダー", "CD", "https://madeintohoku.com/musics/11056", "2ndアルバム。豪華限定盤には「いぎなり県民2days」の映像が付属。"],
+    ["2024-04-06", "album", "東北産万博", "CD・配信", "https://madeintohoku.com/contents/729971", "3rdアルバム。"],
     ["2026-08-05", "album", "いぎなりベスト", "CD", "https://madeintohoku.com/musics/21606", "既発曲の別バージョンなどを収録したベストアルバム。"]
   ] },
   { id: "crown-pop", name: "CROWN POP", releases: [

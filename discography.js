@@ -37,25 +37,62 @@ function normalize(text) {
   return text.normalize("NFKC").toLowerCase().replace(/[\p{P}\p{Z}\s]/gu, "");
 }
 
-function renderPlayer(title, appleId) {
+function renderPlayer(title, provider, albumId, edition = "") {
   const player = element("details", "release-player");
-  const url = "https://music.apple.com/us/album/" + appleId;
-  player.append(element("summary", "", "ジャケット・試聴（Apple Music）"));
+  const spotify = provider === "Spotify";
+  const url = (spotify ? "https://open.spotify.com/album/" : "https://music.apple.com/us/album/") + albumId;
+  const embedUrl = (spotify ? "https://open.spotify.com/embed/album/" : "https://embed.music.apple.com/us/album/") + albumId;
+  player.append(element("summary", "", "ジャケット・試聴（" + [provider, edition].filter(Boolean).join("・") + "）"));
   player.addEventListener("toggle", () => {
     if (!player.open || player.querySelector("iframe")) return;
     const frame = element("iframe");
-    frame.src = "https://embed.music.apple.com/us/album/" + appleId;
-    frame.title = title + "のApple Musicプレーヤー";
+    frame.src = embedUrl;
+    frame.title = title + "の" + provider + "プレーヤー";
     frame.allow = "autoplay; encrypted-media";
     frame.loading = "lazy";
     const fallback = element("p", "release-meta");
-    fallback.append(sourceLink("Apple Musicで開く", url));
+    fallback.append(sourceLink(provider + "で開く", url));
     player.append(frame, fallback);
   });
   return player;
 }
 
-function renderRelease([date, kind, title, format, source, comment, detail = {}]) {
+function renderTracks(sections, video, source) {
+  const panel = element("details", "release-tracks");
+  panel.append(element("summary", "", video ? "収録内容・曲順" : "収録曲"));
+  for (const [label, tracks] of sections) {
+    panel.append(element("h5", "", label));
+    const trackList = element("ol");
+    for (const track of tracks) trackList.append(element("li", "", track));
+    panel.append(trackList);
+  }
+  panel.append(sourceLink("収録内容の出典", source));
+  return panel;
+}
+
+function renderPerformances(performances) {
+  const dates = element("ul", "release-performances");
+  for (const [date, venue, source, group, live] of performances) {
+    const item = element("li");
+    item.append(element("strong", "", date + "｜" + venue));
+    if (live) {
+      const link = element("a", "", "セットリスト");
+      link.href = "setlists.html#group=" + group + "&live=" + live;
+      item.append(link);
+    }
+    item.append(sourceLink("公演情報の出典", source));
+    dates.append(item);
+  }
+  return dates;
+}
+
+function releaseExtra(group, [date, , title]) {
+  return discographyDetails[group]?.[date + "|" + title] ?? {};
+}
+
+function renderRelease(group, release) {
+  const [date, kind, title, format, source, comment, detail = {}] = release;
+  const extra = releaseExtra(group, release);
   const row = element("li", "release-item");
   const dateColumn = element("div", "release-date");
   const dateLabel = element("time", "", date.replaceAll("-", "/"));
@@ -66,11 +103,19 @@ function renderRelease([date, kind, title, format, source, comment, detail = {}]
   work.append(element("h4", "release-title", title));
   work.append(element("p", "release-meta", [format, detail.catalog].filter(Boolean).join(" · ")));
   if (comment) work.append(element("p", "release-comment", comment));
+  if (extra.performances) work.append(renderPerformances(extra.performances));
   const links = element("ul", "release-links");
   const sourceItem = element("li");
   sourceItem.append(sourceLink("作品情報・出典", source));
   links.append(sourceItem);
+  if (extra.jacket) {
+    const jacket = element("li");
+    jacket.append(sourceLink("ジャケット・商品情報", extra.jacket));
+    links.append(jacket);
+  }
   work.append(links);
+  if (extra.tracks) work.append(renderTracks(extra.tracks, kind === "video" || Boolean(extra.performances), extra.trackSource || source));
+  else if (kind !== "other") work.append(element("p", "release-meta", "収録曲 未掲載"));
 
   const sales = element("ul", "release-sales");
   for (const [amount, basis, sourceUrl] of detail.sales ?? []) {
@@ -81,7 +126,8 @@ function renderRelease([date, kind, title, format, source, comment, detail = {}]
   }
   if (!sales.children.length) sales.append(element("li", "", "販売枚数 未掲載"));
   row.append(dateColumn, work, sales);
-  if (detail.apple) row.append(renderPlayer(title, detail.apple));
+  if (detail.apple) row.append(renderPlayer(title, "Apple Music", detail.apple));
+  if (extra.spotify) row.append(renderPlayer(title, "Spotify", ...extra.spotify));
   return row;
 }
 
@@ -97,11 +143,14 @@ function renderGroups() {
 
   for (const group of discography) {
     if (groupId && groupId !== group.id) continue;
-    const matches = group.releases.filter(([date, type, title, format, , , detail]) =>
-      (!kind || kind === type) &&
-      (!year || date.startsWith(year)) &&
-      (!query || normalize([title, format, detail?.catalog ?? ""].join(" ")).includes(query))
-    );
+    const matches = group.releases.filter(release => {
+      const [date, type, title, format, , , detail] = release;
+      const extra = releaseExtra(group.id, release);
+      const tracks = extra.tracks?.flatMap(([, titles]) => titles) ?? [];
+      return (!kind || kind === type || (kind === "video" && extra.performances)) &&
+        (!year || date.startsWith(year)) &&
+        (!query || [title, format, detail?.catalog ?? "", ...tracks].some(value => normalize(value).includes(query)));
+    });
     if (!matches.length) continue;
     matches.sort((a, b) => oldest ? a[0].localeCompare(b[0]) : b[0].localeCompare(a[0]));
     visibleCount += matches.length;
@@ -112,7 +161,7 @@ function renderGroups() {
     header.append(element("span", "release-group-info", (group.family ? "EBiDAN" : "スタープラネット") + " · " + matches.length + "件"));
     if (group.source) header.append(sourceLink("作品一覧の出典", group.source));
     const items = element("ol", "release-items");
-    for (const release of matches) items.append(renderRelease(release));
+    for (const release of matches) items.append(renderRelease(group.id, release));
     section.append(header, items);
     fragment.append(section);
   }
