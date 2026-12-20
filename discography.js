@@ -215,7 +215,7 @@ function songCatalog(group) {
     for (const [, tracks] of extra.tracks) {
       for (const title of tracks) {
         const normalizedTitle = title.normalize("NFKC");
-        if (/^(?:overture\b|interlude\b)|[（(]\s*(?:instrumental|off\s*vocal|less\s*vocal)\b/i.test(normalizedTitle)) continue;
+        if (/^(?:overture\b|interlude\b|TEAM SHACHI RADIO\b)|\b(?:instrumental|off\s*vocal|less\s*vocal)\b|\(\s*inst\b|ダイジェストトラック/i.test(normalizedTitle)) continue;
         if (!songs.has(normalizedTitle)) songs.set(normalizedTitle, {title, releases: new Set()});
         songs.get(normalizedTitle).releases.add(release);
       }

@@ -157,6 +157,1054 @@ const creditSources = [
   ["buddiis", "https://www.uta-net.com/song/302417/", [
     ["CLICK ME","JUNE","JUNE、Ethan Augustin",""],
   ]],
+  ["momoclo", "https://api.uta-net.com/song/116660/?target=arranger", [
+    ["ももクロのニッポン万歳！","前山田健一","前山田健一","前山田健一"],
+  ]],
+  ["momoclo", "https://tower.jp/item/2891268", [
+    ["Z伝説 ～終わりなき革命～","前山田健一","前山田健一","前山田健一"],
+    ["CONTRADICTION","前田たかひろ","大隅知宇","大隅知宇"],
+    ["ミライボウル","村野直球","前山田健一、大隅知宇","NARASAKI"],
+    ["ワニとシャンプー","前山田健一","前山田健一","前山田健一"],
+    ["ピンキージョーンズ","村野直球","NARASAKI","NARASAKI"],
+    ["キミノアト","多田慎也","多田慎也","生田真心"],
+    ["D'の純情","只野菜摘","横山克","横山克"],
+    ["天手力男","中村彼方","NARASAKI","NARASAKI"],
+    ["オレンジノート","ツキダタダシ","ツキダタダシ","ツキダタダシ"],
+    ["スターダストセレナーデ","さちひろ","磯崎健史","磯崎健史"],
+    ["コノウタ","ツキダタダシ","ツキダタダシ","ツキダタダシ"],
+  ]],
+  ["ebichu", "https://www.uta-net.com/song/398621/?Aselect=2", [
+    ["スーパーブルー","千歳美那(カネヨリマサル)","千歳美那(カネヨリマサル)","akkin・カネヨリマサル"],
+  ]],
+  ["ebichu", "https://www.shiritsuebichu.jp/discography/music/", [
+    ["Family Complex","岡崎体育","岡崎体育","岡崎体育、野村陽一郎"],
+    ["イート・ザ・大目玉","いしわたり淳治","溝口和紀","溝口和紀"],
+    ["明日もきっと70点 feat.東雲めぐ","さつき が てんこもり","さつき が てんこもり、四市田雲豹","さつき が てんこもり、四市田雲豹"],
+    ["踊るロクデナシ","Mega Shinnosuke","Mega Shinnosuke","Mega Shinnosuke"],
+    ["曇天","吉澤嘉代子","吉澤嘉代子","野村陽一郎"],
+    ["でかどんでん","U-re:x","U-re:x","U-re:x"],
+    ["BUZZER BEATER","渡辺潤平","久保田真悟（Jazzin’park）、栗原暁（Jazzin’park）","久保田真悟（Jazzin’park）"],
+    ["日進月歩","河村佳希","河村佳希","河村佳希"],
+    ["星の数え方","invisible manners","invisible manners","関口シンゴ"],
+    ["COLOR feat.ももいろクローバーZ","田村歩美（たむらぱん）","田村歩美（たむらぱん）","田村歩美（たむらぱん）"],
+    ["シンガロン・シンガソン（MUSiC ver.）","大森元貴","大森元貴","大森元貴、下洋介"],
+    ["元気しかない！","宮藤官九郎","KATARU","ニューロティカ"],
+  ]],
+  ["team-shachi", "https://www.cdjournal.com/news/team-shachi/61209", [
+    ["SPACEひつまぶし supported by ZEN-LA-ROCK","ZEN-LA-ROCK","ANNE Beats","ANNE Beats"],
+    ["んだって！！","千原ジュニア","蔦谷好位置","蔦谷好位置"],
+    ["愛の地球祭","宮下浩司","コモリタミノル","コモリタミノル"],
+    ["いいくらし","もちいしりり","吉田哲人","吉田哲人"],
+    ["アイドンケア","岡崎宙史、北川 暁","岡崎宙史、北川 暁","岡崎宙史、北川 暁"],
+    ["首都移転計画","Naoki Takada","Naoki Takada、Shintaro “Growth” Izutsu","Shintaro “Growth” Izutsu"],
+    ["抱きしめてアンセム","浅野尚志","浅野尚志","浅野尚志"],
+    ["赤味噌Blood","しほり","しほり","Daichi"],
+    ["colors","小出祐介（Base Ball Bear）","小出祐介（Base Ball Bear）","釣 俊輔"],
+    ["明け星","北村岳士","北村岳士、田上陽一","松本淳一"],
+    ["よろしく人類","youth case","youth case","youth case"],
+    ["カントリーガール","浅野尚志","浅野尚志","浅野尚志"],
+    ["乙女受験戦争","浅野尚志","浅野尚志","浅野尚志"],
+  ]],
+  ["team-shachi", "https://www.uta-net.com/song/261594/?target=kashi", [
+    ["ROSE FIGHTERS","秋本帆華・岡田マリア・ラップ詞：山森大輔","山森大輔","山森大輔"],
+  ]],
+  ["team-shachi", "https://www.uta-net.com/song/262899/", [
+    ["Hello, TEAM SHACHI","TEAM SHACHI・浅野尚志","山森大輔・浅野尚志","山森大輔"],
+  ]],
+  ["team-shachi", "https://api.uta-net.com/song/262898/", [
+    ["グラブジャムン","坂本遥奈・岡田マリア","山森大輔","山森大輔"],
+  ]],
+  ["team-shachi", "https://www.uta-net.com/song/262897/", [
+    ["You!","小川貴史","youth case","山森大輔"],
+  ]],
+  ["team-shachi", "https://www.uta-net.com/song/257842/?target=kashi", [
+    ["DREAMER","岡田マリア","浅野尚志","浅野尚志・山森大輔"],
+  ]],
+  ["team-shachi", "https://www.uta-net.com/song/339690/?target=art", [
+    ["君にぴったりな歌","松隈ケンタ・四元壯(SCRAMBLES)","松隈ケンタ","SCRAMBLES"],
+  ]],
+  ["team-shachi", "https://www.uta-net.com/song/339689/", [
+    ["アサガオ","松隈ケンタ・四元壯(SCRAMBLES)","松隈ケンタ","SCRAMBLES"],
+  ]],
+  ["team-shachi", "https://api.uta-net.com/song/339688/", [
+    ["勲章","松隈ケンタ・永井葉子(SCRAMBLES)","松隈ケンタ","SCRAMBLES"],
+  ]],
+  ["team-shachi", "https://tower.jp/item/4407332", [
+    ["プロフェッショナル思春期","小川貴史","浅野尚志、SAKRA","シライシ紗トリ"],
+    ["START","田邊駿一","田邊駿一","BLUE ENCOUNT"],
+    ["完全満足NGY","浅野尚志","浅野尚志","浅野尚志"],
+    ["シャンプーハット（おわりとはじまり ver.）","川谷絵音","川谷絵音","CMJK"],
+    ["ロードムービー","浅野尚志","浅野尚志","浅野尚志"],
+    ["Cherie","SAKRA","SAKRA","CMJK"],
+    ["天才バカボン（おわりとはじまり ver.）","東京ムービー企画部","渡辺岳夫","CMJK"],
+    ["Kissy-麺","大内正徳","大内正徳","大内正徳"],
+    ["夢でもいいの","SAKRA","SAKRA","CMJK"],
+    ["ワタシノユウキ","MICRO","藤本和則、MICRO","藤本和則"],
+    ["パレードは夜空を翔ける","youth case、小川貴史","youth case","youth case"],
+    ["ULTRA 超 MIRACLE SUPER VERY POWER BALL","浅野尚志","浅野尚志","浅野尚志"],
+    ["なくしもの","高橋優","高橋優","池窪浩一、高橋優"],
+  ]],
+  ["team-shachi", "https://api.uta-net.com/song/338524/", [
+    ["あなたのトリコ〜究極の愛〜","松隈ケンタ","松隈ケンタ","SCRAMBLES"],
+  ]],
+  ["tacoyaki-rainbow", "https://www.kinokuniya.co.jp/f/dsg-10-4988064835317", [
+    ["ナナイロダンス","松隈ケンタ","松隈ケンタ","SCRAMBLES"],
+    ["にじースターダスト","田仲圭太","田仲圭太","SCRAMBLES"],
+    ["桜色ストライプ","伊東大和","伊東大和","伊東大和"],
+  ]],
+  ["tacoyaki-rainbow", "https://www.kinokuniya.co.jp/f/dsg-10-4988064935345", [
+    ["ちちんぷいぷいぷい","前山田健一","前山田健一、大熊猫酸太夫","大熊猫酸太夫"],
+    ["めっちゃDISCO","浅利進吾","浅利進吾","浅利進吾"],
+    ["尼崎テクノ","前山田健一","前山田健一","CMJK"],
+    ["恋するビリケンさん","前山田健一","前山田健一","CMJK"],
+    ["どっとjpジャパーン!","前山田健一","前山田健一","ワイルドアニマルズ"],
+    ["ありがとう たこやきレインボーです","前山田健一","キダ・タロー","小春"],
+    ["怒るでしかし！","浅利進吾","富樫明生","富樫明生"],
+    ["ええねん","トータス松本","トータス松本","福富幸宏"],
+    ["overture～tacoture～","","前山田健一",""],
+    ["ナンバサンバイジャー","前山田健一","前山田健一","前山田健一"],
+    ["オーバー・ザ・たこやきレインボー (2016 Remaster)","浅利進吾","浅利進吾","浅利進吾"],
+    ["なにわのはにわ (2016 Remaster)","前山田健一","前山田健一","前山田健一"],
+    ["絶唱!なにわで生まれた少女たち (2016 Remaster)","前山田健一","前山田健一","前山田健一"],
+    ["元気売りの少女 ～浪花名歌五十選～ (2016 Remaster)","前山田健一","前山田健一","前山田健一"],
+    ["クリぼっちONE DAY!! (2016 Remaster)","Jam9","Jam9、ArmySlick","ArmySlick"],
+    ["六甲たこおろし (2016 Remaster)","佐藤惣之助","古関裕而","浅利進吾"],
+  ]],
+  ["tacoyaki-rainbow", "https://ftp.uta-net.com/song/244446/", [
+    ["Double Rainbow -Introduction-","前山田健一","前山田健一","KiWi"],
+  ]],
+  ["tacoyaki-rainbow", "https://avex.jp/tacoyaki-rainbow/index.html", [
+    ["レインボーロード ～駆け出した靴～","KiWi","KiWi","KiWi"],
+    ["Pa Pa Pa Party","MINMI","MINMI、XLII","XLII"],
+    ["Whoop It Up!","前山田健一、吉野晃一","前山田健一、吉野晃一","ワイルドアニマルズ"],
+    ["輝け！おっサンシャイン！","前山田健一","津田紀昭","會田茂一、CMJK"],
+    ["卒業ラブテイスティ","aio","aio","aio×cap"],
+    ["RAINBOW ～私は私やねんから～","前山田健一","前山田健一","CMJK"],
+    ["ネンジルノ","藤井隆","藤井隆","冨田謙"],
+    ["じゆう！そう！フリーダム！","前山田健一","前山田健一","CMJK"],
+    ["まねー!!マネー!?Money!!","前山田健一、ばんぼび","前山田健一","CMJK"],
+    ["虹色進化論","Sara Sakurai","Jeff Miyahara","Jeff Miyahara & U"],
+    ["Double Rainbow -Reprise-","前山田健一","前山田健一","KiWi"],
+  ]],
+  ["tacoyaki-rainbow", "https://avex.jp/tacoyaki-rainbow/", [
+    ["Rainbow Plane","invisible manners","invisible manners","invisible manners"],
+    ["ウエッサイ・ストーリー","綾小路翔","西園寺瞳","西園寺瞳"],
+    ["私、ただ恋をしている","前山田健一","前山田健一","井上薫"],
+    ["アゲたこノーティーFunk","今井了介","今井了介","今井了介"],
+    ["SuperSpark","彩木咲良、CMJK","CMJK","CMJK"],
+    ["疾風","浅利進吾","Tak Miyazawa","Tak Miyazawa"],
+    ["あなたとの約束","塚地武雅","Jeff Miyahara、Kuraaki Hori","Jeff Miyahara、Kuraaki Hori"],
+    ["踊れ!命尽きるまで","ユイ（バクバクドキン）","ユイ（バクバクドキン）","Daman"],
+    ["Rise and Shine!","MioFRANKY","イワツボコーダイ、山下健吾","イワツボコーダイ"],
+    ["Boules de poulpes S’il vous plait","Reina Kitada","AKIRA","CMJK"],
+  ]],
+  ["tokisen", "https://utaten.com/artist/lyric/37946", [
+    ["ときめきパーティ","tepe(OTOIRO)","tepe(OTOIRO)","tepe(OTOIRO)"],
+  ]],
+  ["tokisen", "https://tower.jp/item/6229059", [
+    ["ハピラブルー！","Tomoki Tamatani、youth case","youth case","佐々木博史"],
+    ["かわいいメモリアル","MUTEKI DEAD SNAKE","MUTEKI DEAD SNAKE","MUTEKI DEAD SNAKE"],
+    ["君と過ごす日々","松隈ケンタ","松隈ケンタ","SCRAMBLES"],
+    ["STAR","MUTEKI DEAD SNAKE","MUTEKI DEAD SNAKE","MUTEKI DEAD SNAKE"],
+    ["Sora","Takaki Nakadai","Masa Takumi (宅見将典)","Masa Takumi (宅見将典)"],
+    ["大、大、大すきっ！","の子","の子","ha-j"],
+    ["夢がとまらない！","MUTEKI DEAD SNAKE","MUTEKI DEAD SNAKE、Ryosuke Saito","Ryosuke Saito"],
+    ["LOVE イヤイヤ期","MUTEKI DEAD SNAKE","MUTEKI DEAD SNAKE","MUTEKI DEAD SNAKE"],
+    ["ハピラブルー！（instrumental）","Tomoki Tamatani、youth case","youth case","佐々木博史"],
+    ["大、大、大すきっ！（instrumental）","の子","の子","ha-j"],
+    ["夢がとまらない！（instrumental）","MUTEKI DEAD SNAKE","MUTEKI DEAD SNAKE、Ryosuke Saito","Ryosuke Saito"],
+  ]],
+  ["tokisen", "https://tower.jp/item/7154114", [
+    ["世界でいちばんアイドル","MUTEKI DEAD SNAKE","MUTEKI DEAD SNAKE","ha-j"],
+    ["笑顔で超感謝","MUTEKI DEAD SNAKE、スノヒロ","めんま、MUTEKI DEAD SNAKE","ha-j"],
+    ["キラキラミライ","MUTEKI DEAD SNAKE","MUTEKI DEAD SNAKE","MUTEKI DEAD SNAKE"],
+    ["画面越しのエンジェル","乃紫","乃紫","佐々木侑太"],
+    ["あっち向いてキュン","安部大希","安部大希、宮崎諒","宮崎諒"],
+    ["JIRI JIRI","常楽寺澪","辻村有記、伊藤賢","辻村有記"],
+    ["ひみつのふふふ","なみぐる","なみぐる","なみぐる"],
+    ["すきすきすきっぷ！","谷口鮪","谷口鮪","久下真音"],
+    ["開花宣言！","ケリー","Hayato Yamamoto、YUUKI","Hayato Yamamoto"],
+    ["Born To Be Smile","栗原暁","久保田真悟、栗原暁","久保田真悟"],
+  ]],
+  ["tokisen", "https://www.tokisen-shibu.com/songs/watashi-ga-choco-desu", [
+    ["私がチョコです♡","カワナミキョウタロウ、ひろせひろせ","ひろせひろせ","ひろせひろせ"],
+  ]],
+  ["tokisen", "https://www.uta-net.com/song/354961/", [
+    ["ししし！","yuba寝","yuba寝","竹内聖"],
+  ]],
+  ["tokisen", "https://ftp.uta-net.com/song/351918/", [
+    ["リトライ、青春！","真崎エリカ","本多友紀（Arte Refact）","脇眞富（Arte Refact）"],
+  ]],
+  ["tokisen", "https://www.uta-net.com/song/364571/", [
+    ["超最強","安部大希-amazuti-","安部大希-amazuti-、宮崎諒-amazuti-","宮崎諒-amazuti-"],
+  ]],
+  ["tokisen", "https://www.uta-net.com/song/383848/", [
+    ["シンデレラのラララ♡","nobara kaede","宮崎諒-amazuti-","宮崎諒-amazuti-"],
+  ]],
+  ["batten-girls", "https://battengirls.com/musics/13598", [
+    ["おっしょい！","渡邊 忍","渡邊 忍","渡邊 忍"],
+    ["知っとっちゃん","中谷信行","中谷信行","中谷信行"],
+    ["さよならDESTINY","AKIRASTAR","AKIRASTAR","AKIRASTAR"],
+  ]],
+  ["batten-girls", "https://www.uta-net.com/song/292972/", [
+    ["スウィンギタイ","AKIRASTAR","AKIRASTAR",""],
+  ]],
+  ["batten-girls", "https://www.uta-net.com/song/288411/?Aselect=2", [
+    ["MILLION SUMMERS","小野武正","小野武正",""],
+  ]],
+  ["batten-girls", "https://www.uta-net.com/song/292971/?target=composer", [
+    ["OTOMEdeshite","久下真音","久下真音",""],
+  ]],
+  ["batten-girls", "https://www.uta-net.com/song/287275/?target=art", [
+    ["でぃすたんす","久下真音","久下真音",""],
+  ]],
+  ["batten-girls", "https://www.uta-net.com/song/288412/?target=composer", [
+    ["Dancer in the night","KAKUWA","KAKUWA",""],
+  ]],
+  ["batten-girls", "https://www.uta-net.com/song/292969/?target=lyricist", [
+    ["ジャン！ジャン！ジャン！","フジノタカフミ","フジノタカフミ",""],
+  ]],
+  ["batten-girls", "https://www.uta-net.com/song/287274/?target=kashi", [
+    ["ありがとーと","ヤマモトショウ","Yocke",""],
+  ]],
+  ["batten-girls", "https://www.uta-net.com/song/292968/?target=lyricist", [
+    ["Dear My Blues","ANDW","ANDW",""],
+  ]],
+  ["batten-girls", "https://api.uta-net.com/song/292967/", [
+    ["Just mean it!","久下真音","久下真音",""],
+  ]],
+  ["batten-girls", "https://ftp.uta-net.com/song/287714/", [
+    ["Over","金子麻友美","金子麻友美",""],
+  ]],
+  ["batten-girls", "https://api.uta-net.com/song/326465/", [
+    ["和・華・蘭","Daoko","GuruConnect・Daoko","GuruConnect"],
+  ]],
+  ["batten-girls", "https://www.uta-net.com/song/326463/?Aselect=2", [
+    ["Bright & Breezy","YonYon","YonYon・DE DE MOUSE","YonYon・DE DE MOUSE"],
+  ]],
+  ["batten-girls", "https://www.uta-net.com/song/326462/", [
+    ["南風音頭","村里杏・サトウショウゴ","サトウショウゴ","サトウショウゴ"],
+  ]],
+  ["batten-girls", "https://www.uta-net.com/song/320851/", [
+    ["虹ノ湊","Rin音","Rin音・Taro Ishida","Taro Ishida"],
+  ]],
+  ["tohoku", "https://www.youtube.com/watch?v=h2gHt7IlyoM", [
+    ["伊達サンバ","パンダライオン","パンダライオン","パンダライオン"],
+  ]],
+  ["tohoku", "https://www.uta-net.com/song/296650/?target=composer", [
+    ["天下一品 ～みちのく革命～ 2020ver.","パンダライオン","パンダライオン",""],
+  ]],
+  ["tohoku", "https://www.youtube.com/watch?v=t1higorMT9I", [
+    ["Trophy Girl","Wisteria","ジントシオ","ジントシオ"],
+  ]],
+  ["tohoku", "https://utaten.com/artist/lyric/24696", [
+    ["ハイテンションサマー！ 2020ver.","パンダライオン","パンダライオン",""],
+  ]],
+  ["tohoku", "https://www.uta-net.com/song/296625/?target=art", [
+    ["トラベル","NA.ZU.NA","NA.ZU.NA",""],
+  ]],
+  ["tohoku", "https://www.uta-net.com/song/296648/?target=lyricist", [
+    ["ウィンターのアゲアゲバッコーン！","渡邊孝博","渡邊孝博",""],
+  ]],
+  ["tohoku", "https://www.uta-net.com/song/296628/", [
+    ["いただきランチャー","芥田貴弘","芥田貴弘",""],
+  ]],
+  ["tohoku", "https://www.uta-net.com/song/296632/?Aselect=2", [
+    ["おのぼりガール","渡辺和紀","渡辺和紀",""],
+  ]],
+  ["tohoku", "https://www.uta-net.com/song/296647/?Aselect=2", [
+    ["sister","まじかる☆ひもり","まじかる☆ひもり",""],
+  ]],
+  ["tohoku", "https://www.uta-net.com/song/296636/?Aselect=2", [
+    ["百花繚乱物語","パンダライオン","パンダライオン",""],
+  ]],
+  ["tohoku", "https://www.uta-net.com/song/296644/?target=tieup", [
+    ["No Make","深川琴美","田中俊亮",""],
+  ]],
+  ["tohoku", "https://www.uta-net.com/song/296646/", [
+    ["桜プロミス","Masaki Iehara・常楽寺澪","Masaki Iehara・常楽寺澪",""],
+  ]],
+  ["tohoku", "https://api.uta-net.com/song/296655/", [
+    ["re;star","Wisteria","猟平・めんま","猟平・めんま"],
+  ]],
+  ["tohoku", "https://api.uta-net.com/song/373721/?target=lyricist", [
+    ["HANA","パンダライオン","パンダライオン","パンダライオン"],
+  ]],
+  ["tohoku", "https://ftp.uta-net.com/song/373720/", [
+    ["うぢらとおめだづ！","磯崎健史","磯崎健史","磯崎健史"],
+  ]],
+  ["tohoku", "https://www.uta-net.com/song/373718/", [
+    ["深夜特急","カヌマアユミ","藤田卓也","藤田卓也"],
+  ]],
+  ["tohoku", "https://www.uta-net.com/song/373717/?target=kashi", [
+    ["Whatever","山田智和","山田智和","住谷翔平"],
+  ]],
+  ["tohoku", "https://www.uta-net.com/song/373716/", [
+    ["Action！","マジカル☆ひもり","マジカル☆ひもり","マジカル☆ひもり"],
+  ]],
+  ["tohoku", "https://www.uta-net.com/song/373715/?target=art", [
+    ["未成年","浅利進吾","浅利進吾","浅利進吾"],
+  ]],
+  ["tohoku", "https://www.uta-net.com/song/373714/", [
+    ["Fly Out","MOMIKEN","守尾崇","守尾崇"],
+  ]],
+  ["tohoku", "https://www.uta-net.com/song/373713/?target=art", [
+    ["Being","矢吹香那","矢吹香那","前口ワタル"],
+  ]],
+  ["tohoku", "https://api.uta-net.com/song/373712/?target=art", [
+    ["ワンダフル東北 ～New ver.～","パンダライオン","パンダライオン","パンダライオン"],
+  ]],
+  ["tohoku", "https://www.uta-net.com/song/373985/?target=kashi", [
+    ["大勝利宣言","浅利進吾","浅利進吾","浅利進吾"],
+  ]],
+  ["tohoku", "https://www.uta-net.com/song/373937/?Aselect=2", [
+    ["ゾンビソサエティー","坂本龍","坂本龍","坂本龍"],
+  ]],
+  ["tohoku", "https://ftp.uta-net.com/song/373938/", [
+    ["恋愛フィルター","遠坂めぐ","遠坂めぐ","太田貴之"],
+  ]],
+  ["tohoku", "https://api.uta-net.com/song/373984/", [
+    ["TOHOKUちゃんぷるー","パンダライオン","パンダライオン","パンダライオン"],
+  ]],
+  ["tohoku", "https://www.uta-net.com/song/373983/?target=tieup", [
+    ["トーホク・ラブ・ストーリー ～恋はいつも突然に～","浅利進吾","守尾崇","守尾崇"],
+  ]],
+  ["tohoku", "https://ftp.uta-net.com/song/373942/", [
+    ["轟","園田健太郎","園田健太郎","園田健太郎"],
+  ]],
+  ["tohoku", "https://api.uta-net.com/song/373982/", [
+    ["イヤギハジャ","渡辺未来","渡辺未来","渡辺未来"],
+  ]],
+  ["tohoku", "https://www.uta-net.com/song/373981/?target=tieup", [
+    ["ぱんださん","大鹿大輝","大鹿大輝","大鹿大輝"],
+  ]],
+  ["tohoku", "https://ftp.uta-net.com/song/373939/", [
+    ["旅の途中","浅利進吾","浅利進吾","山下洋介"],
+  ]],
+  ["tohoku", "https://api.uta-net.com/song/373980/", [
+    ["東京アレルギー","the仙台ズブロッカ","the仙台ズブロッカ","川崎智哉"],
+  ]],
+  ["tohoku", "https://www.uta-net.com/song/296640/", [
+    ["Burnin'Heart","Yu-ki Kokubo","Kohei Yokono・Yu-ki Kokubo",""],
+  ]],
+  ["tohoku", "https://www.uta-net.com/song/397243/", [
+    ["永遠に∞","パンダライオン","パンダライオン","パンダライオン"],
+  ]],
+  ["tohoku", "https://madeintohoku.com/musics/14287", [
+    ["狂くるどっかーん♡","律月ひかる","大森靖子","大久保薫"],
+  ]],
+  ["tohoku", "https://madeintohoku.com/musics/19392", [
+    ["らゔ♡戦セーション","つむぎしゃち","久下真音","久下真音"],
+  ]],
+  ["tohoku", "https://news.joysound.com/article/659672", [
+    ["デコ！","corin.","corin.","corin."],
+  ]],
+  ["crown-pop", "https://www.youtube.com/watch?v=cjUqokFMpM4", [
+    ["午後四時ごろの好きです","児玉雨子","イイジマケン","イイジマケン"],
+    ["alright！","IMAKISASA","IMAKISASA","AWOKI（Wee's）"],
+    ["Boot!!!","NOBE","イイジマケン","イイジマケン"],
+    ["真っ白片思い","NOBE","イイジマケン","イイジマケン"],
+    ["手のひらに青空","NOBE","IMAKISASA","イイジマケン"],
+    ["サマータイムルール","イイジマケン","イイジマケン","イイジマケン"],
+    ["青天コンパス","こまつみえ","YAMA-Boo","伊藤ヒロシ"],
+    ["光るラムネ","NOBE","イイジマケン","イイジマケン"],
+    ["ホログラフィック・デート","児玉雨子","SHiNTA","SHiNTA"],
+    ["LIFE","NOBE","山下智輝","山下智輝"],
+    ["うさみみ","こまつみえ","YAMA-Boo","伊藤ヒロシ"],
+    ["未来","mayuge","YAMA-Boo","伊藤ヒロシ"],
+    ["HARE BARE","フトメホソシ","GUCCHO","GUCCHO"],
+    ["Crossover","フトメホソシ","GUCCHO","GUCCHO"],
+    ["Make me happy","フトメホソシ","GUCCHO","GUCCHO"],
+    ["prism","mayuge","YAMA-Boo","伊藤ヒロシ"],
+  ]],
+  ["ukka", "https://www.yodobashi.com/product/100000009004152104/", [
+    ["リボンのひみつ","Yugure","Yugure","石川ゆう、Yugure"],
+    ["Aonity","JuRiCo、小川智之","JuRiCo、小川智之","JuRiCo、小川智之"],
+    ["それは月曜日の9時のように ～10th ver.～","竹内サティフォ","ONIGAWARA","ONIGAWARA"],
+    ["AM0805の交差点 ～10th ver.～","オーノカズナリ","藤田卓也","Dr.Usui"],
+    ["アフタヌーン・グラフィティ ～10th ver.～","藤原優樹","柳沢英樹","柳沢英樹"],
+    ["コズミック・フロート ～10th ver.～","藤原優樹","徳田光希、whatsme","whatsme"],
+    ["キラキラ ～10th ver.～","タケダナオキ","タケダナオキ","Hi-5"],
+    ["リンドバーグ ～10th ver.～","浅見北斗","浅見北斗","高野勲"],
+    ["WINGS ～10th ver.～","DUFF、UnpRayable、オーノカズナリ","DUFF、UnpRayable","宮本タカシ、GENNARI"],
+    ["Glow-up-Days ～10th ver.～","咲岡里奈","長谷川大介","長谷川大介"],
+    ["Rising dream ～10th ver.～","中村彼方","賀佐泰洋","賀佐泰洋"],
+    ["ラブパレード ～10th ver.～","浅見北斗","浅見北斗","高野勲"],
+    ["恋、いちばんめ ～10th ver.～","MICO、ヤマモトショウ","ヤマモトショウ","宮野弦士"],
+    ["Re:RAY","玉谷友輝","youth case","花村智志"],
+  ]],
+  ["ukka", "https://www.teichiku.co.jp/artist/ukka/discography/TECI-1747.html", [
+    ["アフタヌーン・グラフィティ","藤原優樹","柳沢英樹","柳沢英樹"],
+    ["空想トラベル","細井涼介 / 山本メーコ / Yuqui-lah","細井涼介 / 山本メーコ / Yuqui-lah","細井涼介"],
+    ["Killer Lips","Tommy february6","浅田将明","浅田将明"],
+    ["コリオリ","金子麻友美","KIMY CAT","Yocke"],
+    ["Viva La Vida","オーノカズナリ","山崎真吾","山崎真吾"],
+    ["ラブパレード","浅見北斗","浅見北斗","高野勲"],
+  ]],
+  ["ukka", "https://www.teichiku.co.jp/artist/ukka/discography/TECI-1815.html", [
+    ["We are...","","タケダナオキ / Lotus Leaves","高野勲"],
+    ["Rising dream","中村彼方","賀佐泰洋","賀佐泰洋"],
+    ["wonder little love","藤原優樹","浅田将明","浅田将明"],
+    ["TAiLWiND","ペンギンス / Yuqui-lah / 澤田達成 / オーノカズナリ","ペンギンス / Yuqui-lah / 澤田達成","澤田達成"],
+    ["カノープス","オーノカズナリ","八木篤史","賀佐泰洋"],
+    ["don't say Love","中村彼方","徳田光希","佐藤清喜 / 徳田光希"],
+    ["コズミック・フロート","藤原優樹","徳田光希 / whatsme","whatsme"],
+    ["ティーンスピリット","タカハシヒョウリ","Dr.Usu","Dr.Usu"],
+    ["スーパーガール★センセーション","縄田寿志","縄田寿志","縄田寿志"],
+    ["Glow-up-Days","咲岡里奈","長谷川大介","長谷川大介"],
+    ["つなぐ","中村彼方 / オーノカズナリ","坂部 剛","坂部 剛"],
+    ["We are...（reprise）","","タケダナオキ / Lotus Leaves","高野勲"],
+  ]],
+  ["hachimitsu-rocket", "https://www.uta-net.com/song/245383/", [
+    ["はちみつロケット ～黄金の七人～","zopp","馬飼野康二","生田真心"],
+  ]],
+  ["hachimitsu-rocket", "https://api.uta-net.com/song/245381/", [
+    ["フレンドリーム","PA-NON","睦月周平","睦月周平"],
+  ]],
+  ["hachimitsu-rocket", "https://api.uta-net.com/song/253549/", [
+    ["花火と漫画とチョコと雨","いしわたり淳治","林田健司","CHOKKAKU"],
+  ]],
+  ["hachimitsu-rocket", "https://www.uta-net.com/song/253548/", [
+    ["MOTTO MOTTO!!","児玉雨子","michitomo","michitomo"],
+  ]],
+  ["amefurasshi", "https://lp.p.pia.jp/article/news/227467/index.html", [
+    ["ARTIFICIAL GIRL","HIRO","HIRO","HIRO"],
+    ["DROP DROP","HIRO","KORANG-E、CHANCE","CHANCE、KORANG-E"],
+    ["BAD GIRL","Chica for Digz, Inc. Group","KORANG-E",""],
+    ["Lucky Number","Chica for Digz, Inc. Group","KORANG-E、CHANCE、ODD-CAT","KORANG-E、CHANCE、ODD-CAT"],
+    ["Blue","Chica for Digz, Inc. Group","ODD-CAT、CHANCE、KORANG-E","CHANCE、KORANG-E"],
+    ["SENSITIVE","Chica for Digz, Inc. Group、ODD-CAT、KORANG-E","KORANG-E、Damon Jo、ODD-CAT","KORANG-E、Damon Jo、ODD-CAT"],
+    ["MICHI","CHI-MEY","CHI-MEY",""],
+    ["DISCO-TRAIN","SHOW","Dirty Orange、Chica for Digz, Inc. Group",""],
+  ]],
+  ["amefurasshi", "https://www.uta-net.com/song/320982/", [
+    ["Drama","SHOW","KORANG-E","KORANG-E"],
+  ]],
+  ["amefurasshi", "https://www.uta-net.com/song/320981/", [
+    ["UNDER THE RAIN","HIRO","Mitsu.J","Mitsu.J"],
+  ]],
+  ["amefurasshi", "https://www.uta-net.com/song/320980/?target=kashi", [
+    ["MOI","HIRO","HIRO","HIRO"],
+  ]],
+  ["amefurasshi", "https://www.uta-net.com/song/359956/", [
+    ["Flora","sty","sty",""],
+  ]],
+  ["amefurasshi", "https://www.uta-net.com/song/359955/", [
+    ["Ready Now","HIRO","HIRO",""],
+  ]],
+  ["amefurasshi", "https://www.youtube.com/watch?v=auOBvxPtvhk", [
+    ["イニミニマニモ","MOMONADY","Waker","Tubarão"],
+  ]],
+  ["amefurasshi", "https://www.uta-net.com/song/359954/", [
+    ["HICCUP","Chica","KORANG-E・ODD-CAT",""],
+  ]],
+  ["amefurasshi", "https://www.uta-net.com/song/359953/?Aselect=2", [
+    ["Squall","MOMONADY","TokyOdds",""],
+  ]],
+  ["amefurasshi", "https://ftp.uta-net.com/song/345755/", [
+    ["ALIVE","Chica","Dirty Orange・Chica",""],
+  ]],
+  ["amefurasshi", "https://www.uta-net.com/song/359952/?target=art", [
+    ["Desire","MOMONADY","Dirty Orange・MOMONADY",""],
+  ]],
+  ["amefurasshi", "https://www.uta-net.com/song/359951/", [
+    ["Flower of love","sty","sty・Mitsu.J",""],
+  ]],
+  ["amefurasshi", "https://www.uta-net.com/song/359950/", [
+    ["CLEVER","HIRO","KORANG-E・ODD-CAT・CHANCE","KORANG-E(Digz, Inc. Group)・CHANCE"],
+  ]],
+  ["amefurasshi", "https://api.uta-net.com/song/351896/", [
+    ["Secret","MOMONADY","HIRO",""],
+  ]],
+  ["amefurasshi", "https://www.uta-net.com/song/359949/?Aselect=2", [
+    ["COOL HOT SWEET LOVE","HIRO","KORANG-E",""],
+  ]],
+  ["amefurasshi", "https://www.uta-net.com/song/345756/", [
+    ["SPIN","sty","sty",""],
+  ]],
+  ["bolt", "https://evilamag.com/news/post/1053/", [
+    ["わたし色のトビラ","さとうもか","さとうもか","谷川正憲（UNCHAIN）"],
+    ["星が降る街（ALBUM ver.）","安野勇太（HAWAIIAN6）","安野勇太（HAWAIIAN6）","安野勇太（HAWAIIAN6）"],
+    ["足音","相馬絵梨子","滝澤俊輔","IKW"],
+    ["BON-NO BORN","桑原永江","GONGON","GONGON"],
+    ["宙に浮くぐらい","桑原永江","GONGON","GONGON"],
+    ["SLEEPY BUSTERS","金城昌秀","愛はズボーン","愛はズボーン"],
+    ["axis","やぎぬまかな・前田甘露","松崎兵太","松崎兵太"],
+    ["スーパースター","長沼秀典（VELTPUNCH）","長沼秀典（VELTPUNCH）","VELTPUNCH"],
+    ["夜更けのプロローグ（ALBUM ver.）","磯部正文（HUSKING BEE）","磯部正文（HUSKING BEE）","磯部正文（HUSKING BEE）"],
+    ["寝具でSING A SONG","川さん","ダイスケ","PAN"],
+  ]],
+  ["bolt", "https://www.uta-net.com/song/287905/?target=lyricist", [
+    ["ここから（ALBUM ver.）","藤田卓也","藤田卓也",""],
+  ]],
+  ["bolt", "https://evilamag.com/news/post/2703/", [
+    ["スマイルフラワー","Misaki","Misaki","SpecialThanks"],
+    ["OUR COLOR","渡辺裕貴","渡辺裕貴","SonoSheet"],
+  ]],
+  ["lumiunion", "https://utaten.com/artist/lyric/38159", [
+    ["なみえのわ","矢吹香那","滝澤俊輔","滝澤俊輔"],
+    ["桜梅桃李夢物語","CHI-MEY","CHI-MEY","CHI-MEY"],
+    ["ミライイロの花","nozomi","板垣祐介",""],
+    ["あるけあるけ","矢野水音","APAZZI","APAZZI"],
+    ["ほれ、あいべ！","うらん","菊谷知樹","菊谷知樹"],
+    ["それぞれのハタ","里咲、CHA","TOTEM HIM'S","TOTEM HIM'S"],
+    ["Bloomy Journey","Tea、Y","YouSee","YouSee"],
+    ["桜梅桃李夢物語・弐","CHI-MEY","CHI-MEY","CHI-MEY"],
+  ]],
+  ["lumiunion", "https://news.kingrecords.co.jp/2022/02/885/", [
+    ["ハレノヒの足跡","唐沢美帆","fang","佐藤 晃、津田ケイ"],
+  ]],
+  ["lumiunion", "https://www.oricon.co.jp/prof/768481/lyrics/4901/", [
+    ["ロマンスはエチュード","eNu","川田瑠夏","川田瑠夏"],
+  ]],
+  ["re-ge", "https://www.uta-net.com/song/388529/", [
+    ["0秒前","綿引裕太","綿引裕太","綿引裕太"],
+  ]],
+  ["re-ge", "https://www.youtube.com/watch?v=GGQTy4SGd6E", [
+    ["きっと、いまが青春。","塚田耕平","塚田耕平","塚田耕平"],
+  ]],
+  ["re-ge", "https://www.youtube.com/watch?v=-PM0L--pMHg", [
+    ["イチゴソーダ","Takahashi Shiho","Masafumi Okamoto","Masafumi Okamoto"],
+  ]],
+  ["bullettrain", "https://www.youtube.com/watch?v=O60bRqO8dpw", [
+    ["TRAIN","SHIBU","SHIBU","SHIBU"],
+    ["No More Cry","DENTO CHILD","DENTO CHILD","DENTO CHILD"],
+  ]],
+  ["bullettrain", "https://www.uta-net.com/song/176545/", [
+    ["SURVIVOR","ミズノゲンキ","睦月周平",""],
+  ]],
+  ["bullettrain", "https://api.uta-net.com/song/176544/", [
+    ["Superstar","鈴木伸嘉","鈴木伸嘉",""],
+  ]],
+  ["bullettrain", "https://utaten.com/artist/lyric/9720?sort=title_kana_desc", [
+    ["ikki!!!!!i!!","MEG.ME","MEG.ME",""],
+  ]],
+  ["bullettrain", "https://www.uta-net.com/song/165356/?target=arranger", [
+    ["Believe×Believe","フジノタカフミ","フジノタカフミ","MEG.ME"],
+  ]],
+  ["bullettrain", "https://www.uta-net.com/song/176504/?target=composer", [
+    ["Star Gear","古屋真","Harry Karkland","Nick Richards"],
+  ]],
+  ["bullettrain", "https://www.uta-net.com/song/176543/?target=composer", [
+    ["Billion Beats","MEG.ME","MEG.ME",""],
+  ]],
+  ["bullettrain", "https://api.uta-net.com/song/176503/", [
+    ["EBiDAY EBiNAI","ヒロキ","ヒロキ・ツカダタカシゲ・多田慎也","生田真心"],
+  ]],
+  ["bullettrain", "https://api.uta-net.com/song/165352/", [
+    ["Bloody Night","フジノタカフミ","フジノタカフミ","立山秋航"],
+  ]],
+  ["bullettrain", "https://www.uta-net.com/song/176542/?target=composer", [
+    ["What's going on ?","渡辺未来","渡辺未来",""],
+  ]],
+  ["bullettrain", "https://www.uta-net.com/song/176541/?Aselect=2", [
+    ["Time Wave","JackPotBeats","陶山隼・JackPotBeats",""],
+  ]],
+  ["bullettrain", "https://www.uta-net.com/song/176540/", [
+    ["Kiss Me Baby","MEG.ME","MEG.ME","楊慶豪"],
+  ]],
+  ["bullettrain", "https://www.uta-net.com/song/176539/?target=composer", [
+    ["Gravitation","近藤圭一","近藤圭一",""],
+  ]],
+  ["bullettrain", "https://www.uta-net.com/song/176538/", [
+    ["Bye Bye Bye","MEG.ME","MEG.ME",""],
+  ]],
+  ["bullettrain", "https://www.uta-net.com/song/228271/", [
+    ["超ネバギバDANCE","ロマンス倶楽部","ロマンス倶楽部","ロマンス倶楽部"],
+  ]],
+  ["bullettrain", "https://www.uta-net.com/song/228270/?target=tieup", [
+    ["gr8est journey","浅利進吾","浅利進吾","h-wonder"],
+  ]],
+  ["bullettrain", "https://ftp.uta-net.com/song/228269/", [
+    ["PAPAPAPA JUMPERS","ヒゲドライバー","ヒゲドライバー","橘亮祐・ヒゲドライバー"],
+  ]],
+  ["bullettrain", "https://www.uta-net.com/song/363206/", [
+    ["クリスマス・イブ","山下達郎","山下達郎",""],
+  ]],
+  ["bullettrain", "https://www.uta-net.com/song/363205/", [
+    ["JOKER FACE","RIKE","RIKE・SILLY TEMBA","SILLY TEMBA"],
+  ]],
+  ["bullettrain", "https://www.kinokuniya.co.jp/f/dsg-10-4988031789056", [
+    ["NINE LIVES","Aimi Vader、Hiroki Arai、NoQ","pw.a、ERECA、YU-G","SILLY TEMBA"],
+    ["ウインクキラー","Aiko Takase","Takumi Karino、Yoma Higano","Yoma Higano"],
+    ["スピカ","Yui Kimura","Ryota Fukuoka","Saku"],
+  ]],
+  ["bullettrain", "https://www.youtube.com/watch?v=9g6R1qdXLWg", [
+    ["ガチ夢中！ (feat. 8号車)","新井弘毅、GAKU","新井弘毅、GAKU","新井弘毅、GAKU、Catherine"],
+  ]],
+  ["bullettrain", "https://api.uta-net.com/song/363207/", [
+    ["AwA AwA","MEG.ME、Sota Hanamura","MEG.ME、Louis、Sota Hanamura","MEG.ME、Louis"],
+  ]],
+  ["milk", "https://utaten.com/artist/lyric/12145?page=2", [
+    ["コーヒーが飲めません","岡部波音","岡部波音",""],
+    ["夜明け","柴山慧","柴山慧","川口圭太"],
+  ]],
+  ["milk", "https://www.kinokuniya.co.jp/f/dsg-10-4988002944439", [
+    ["On your mark","園田健太郎","JIN","JIN"],
+    ["エビバディグッジョブ！","松原さらり","田中俊亮","田中俊亮"],
+    ["LUCKY CALL","イワツボコーダイ","イワツボコーダイ、Kuwagata Fukino","イワツボコーダイ、Kuwagata Fukino"],
+    ["ハピダン","渡辺拓也","渡辺拓也","渡辺拓也"],
+    ["Buffalo Shuffle","YU-G","高田雅矢、YU-G","高田雅矢"],
+    ["Kiss Plan","SoichiroK","SoichiroK、Nozomu.S","Soulife"],
+    ["Diary","高田雅矢","高田雅矢","高田雅矢"],
+    ["ブンブンブン","藤原優樹","コモリタミノル","コモリタミノル"],
+    ["ブルーシャワー","渡辺拓也","渡辺拓也","渡辺拓也"],
+    ["I CAN DRINK","岡部波音","岡部波音","岡部波音"],
+  ]],
+  ["milk", "https://www.yodobashi.com/product/100000009003699078/", [
+    ["Aiシャンデリア","イワツボコーダイ、uyu","イワツボコーダイ、uno blaqlo","uno blaqlo"],
+    ["topaz","SoichiroK","SoichiroK、Nozomu.S","Soulife"],
+    ["奇跡が空に恋を響かせた","園田健太郎","江上浩太郎","江上浩太郎"],
+    ["ジブンエール","M!LK","塩原大貴","園田健太郎"],
+    ["labyrinth","Masaki Fujiwara","RUSH EYE、Masaki Tomiyama","Masaki Tomiyama"],
+    ["Break it down","Iren Miyagawa","RUSH EYE、SUNNY-PLAY","RUSH EYE"],
+    ["HIKARI","柴山慧","柳沢英樹","柳沢英樹"],
+    ["STARS","HIKARI","HIKARI","HIKARI"],
+    ["コトノハ","さくらしめじ","さくらしめじ","eimi"],
+    ["Milestone","園田健太郎","園田健太郎","園田健太郎"],
+  ]],
+  ["milk", "https://www.youtube.com/watch?v=S3ptFcm1wXE", [
+    ["Ribbon","園田健太郎","すみだしんや","eimi"],
+  ]],
+  ["milk", "https://www.yodobashi.com/product/100000009004193893/", [
+    ["爆裂愛してる","浅野尚志","浅野尚志","浅野尚志"],
+    ["好きすぎて滅！","MUTEKI DEAD SNAKE","浅野尚志","浅野尚志"],
+    ["まちあわせ","YUUKI SANO","YUUKI SANO、Kyosuke Yamanaka","Kyosuke Yamanaka"],
+  ]],
+  ["milk", "https://www.yodobashi.com/product/100000009004193894/", [
+    ["Love Drive","Sora、ZEN","ZEN、Sora","ZEN"],
+  ]],
+  ["milk", "https://api.uta-net.com/song/388160/", [
+    ["クレッシェンド","YUUKI SANO、玉谷友輝","YUUKI SANO、めんま",""],
+  ]],
+  ["sakurashimeji", "https://www.uta-net.com/song/247226/", [
+    ["いくじなし","川上真樹","矢島直樹","矢島直樹"],
+  ]],
+  ["sakurashimeji", "https://www.uta-net.com/song/247225/", [
+    ["きのうのゆめ","宮崎まゆ","宮崎まゆ","木村有希"],
+  ]],
+  ["sakurashimeji", "https://www.youtube.com/watch?v=ryBtCy_skpA", [
+    ["春が鳴った","髙田彪我","髙田彪我","Naoki Itai"],
+  ]],
+  ["sakurashimeji", "https://www.youtube.com/watch?v=h3Mx4nTLhCU", [
+    ["ガラクタ","田中雅功","田中雅功","島田昌典"],
+  ]],
+  ["sakurashimeji", "https://www.youtube.com/watch?v=T_R9OqWTBXo", [
+    ["明日を","Sakurashimeji","Sakurashimeji",""],
+  ]],
+  ["sakurashimeji", "https://www.youtube.com/watch?v=OW6r04cfsl4", [
+    ["いつかサヨナラ","Sakurashimeji","髙田彪我","オカモトコウキ(OKAMOTO'S)"],
+  ]],
+  ["sakurashimeji", "https://www.uta-net.com/song/353654/", [
+    ["生きるよ","田中雅功","高田彪我","佐々木“コジロー”貴之"],
+  ]],
+  ["sakurashimeji", "https://www.uta-net.com/song/350373/?target=composer", [
+    ["ただ君が","田中雅功","田中雅功","山下洋介"],
+  ]],
+  ["sakurashimeji", "https://www.uta-net.com/song/382036/", [
+    ["スパイス","Sakurashimeji","高田彪我","高田彪我"],
+  ]],
+  ["sakurashimeji", "https://www.uta-net.com/song/382035/", [
+    ["英雄のススメ","田中雅功・新井弘毅","高田彪我・新井弘毅","新井弘毅・キャサリン"],
+  ]],
+  ["sakurashimeji", "https://api.uta-net.com/song/382034/", [
+    ["who!","田中雅功","田中雅功","Sakurashimeji"],
+  ]],
+  ["sakurashimeji", "https://api.uta-net.com/song/382033/", [
+    ["ランドリー","田中雅功","田中雅功","柿澤秀吉"],
+  ]],
+  ["sakurashimeji", "https://www.uta-net.com/song/382032/?target=arranger", [
+    ["normal","田中雅功","田中雅功","永澤和真(agehasprings)"],
+  ]],
+  ["sakurashimeji", "https://www.uta-net.com/song/354340/", [
+    ["大好きだったあの子を嫌いになって","田中雅功","田中雅功",""],
+  ]],
+  ["super-dragon", "https://www.uta-net.com/song/218844/", [
+    ["Pendulum Beat!","Yocke","三村真也","Yocke"],
+  ]],
+  ["super-dragon", "https://utaten.com/artist/lyric/21975", [
+    ["Ooh! Ooh!","Yocke","Yocke",""],
+    ["New Rise","LOAR、ジャン海渡、松村和哉","Tiyon'TC'Mack、GIBUM","Tiyon'TC'Mack、GIBUM"],
+  ]],
+  ["super-dragon", "https://www.uta-net.com/song/351139/?target=tieup", [
+    ["Gotta Keep It Going On","CHILLCAT THE BASTET・JEAN KAYTO","Joe Lawrence・Kieran Davis",""],
+  ]],
+  ["super-dragon", "https://www.uta-net.com/song/351138/", [
+    ["Breakdown Anthem","LOAR・JEAN KAYTO","Bad Milk・Jonathan Bratthall Tideman",""],
+  ]],
+  ["super-dragon", "https://api.uta-net.com/song/360145/", [
+    ["Downforce","RIKE・JEAN ・TOMOYA","RIKE","RIKE"],
+  ]],
+  ["super-dragon", "https://www.uta-net.com/song/368759/", [
+    ["Dreamland","CHILLCAT THE BASTET・JEAN・TOMOYA","Nameless A.K.A NL","Nameless A.K.A NL"],
+  ]],
+  ["super-dragon", "https://www.uta-net.com/song/374394/", [
+    ["Hallucination of Love","CHILLCAT THE BASTET・TOMOYA・JEAN","Nameless A.K.A NL","Nameless A.K.A NL"],
+  ]],
+  ["super-dragon", "https://www.uta-net.com/song/374389/", [
+    ["Omaejanai","TSUYOSHI・JEAN・TOMOYA","TSUYOSHI・Yocke","Yocke"],
+  ]],
+  ["super-dragon", "https://ftp.uta-net.com/song/401386/", [
+    ["本能","TSUYOSHI・JEAN・TOMOYA","TSUYOSHI・JEAN・Yocke","TSUYOSHI・Yocke"],
+  ]],
+  ["super-dragon", "https://api.uta-net.com/song/403369/?target=arranger", [
+    ["So Woo (2026 Remix)","KAIKI・JEAN・TOMOYA・Chevy Legato","ES-PLANT・Taku Goto・Chevy Legato","Shinji Miyauchi"],
+  ]],
+  ["super-dragon", "https://www.uta-net.com/song/382422/?target=lyricist", [
+    ["Concealer","JEAN・TOMOYA・ALYSA","JEAN・Noli Stark・KANE・ALYSA","Noli Stark・KANE"],
+  ]],
+  ["super-dragon", "https://www.uta-net.com/song/403365/?target=arranger", [
+    ["FIT CHECK","JEAN・TOMOYA・sheidA","JEAN・HYOMA・sheidA・Yohji Igarashi","Yohji Igarashi"],
+  ]],
+  ["super-dragon", "https://www.uta-net.com/song/403364/?target=composer", [
+    ["Studio","JEAN・TOMOYA","JEAN・KANE・Noli Stark","KANE・Noli Stark"],
+  ]],
+  ["super-dragon", "https://tower.jp/item/8016925", [
+    ["Call Me Asap","Nao'ymt、TOMOYA (SUPER★DRAGON)","Nao'ymt","Nao'ymt"],
+    ["NUMBER","Shinji Miyauchi","Shinji Miyauchi","Shinji Miyauchi"],
+  ]],
+  ["super-dragon", "https://www.youtube.com/watch?v=cGzV77yCqW4", [
+    ["Good Times & Tan Lines","TSUYOSHI、JEAN","TSUYOSHI、JEAN、Miyauchi Shinji","Miyauchi Shinji"],
+  ]],
+  ["ebissh", "https://api.uta-net.com/song/241324/", [
+    ["マイ・フレンド","TANTARAS","TANTARAS","TANTARAS"],
+  ]],
+  ["ebissh", "https://www.uta-net.com/song/241323/", [
+    ["キミでいっぱい","TANTARAS","TANTARAS","TANTARAS"],
+  ]],
+  ["ebissh", "https://utaten.com/artist/lyric/23726", [
+    ["今日は家に帰らないで","JUNE、sheep","JUNE",""],
+  ]],
+  ["ebissh", "https://ameblo.jp/onenonly-blog/entry-12805684770.html", [
+    ["恋はタイミング","TANTARAS","TANTARAS",""],
+  ]],
+  ["satori", "https://www.uta-net.com/song/239090/?Aselect=2", [
+    ["ヘルプ ユー","FMY・sheep","FMY","FMY"],
+  ]],
+  ["satori", "https://ftp.uta-net.com/song/239089/", [
+    ["gomenne","FMY","FMY","FMY"],
+  ]],
+  ["satori", "https://api.uta-net.com/song/248668/?target=composer", [
+    ["WE/GO","Hisashi Kondo","Kotaro Kusuno","Kotaro Kusuno"],
+  ]],
+  ["satori", "https://www.uta-net.com/song/248667/", [
+    ["Stay Alive","Hisashi Kondo","Kotaro Kusuno","Kotaro Kusuno"],
+  ]],
+  ["one-n-only", "https://www.uta-net.com/song/259038/", [
+    ["Sexy Beach Party Yes!!","JUNE・kyo-hey","JUNE","JUNE"],
+  ]],
+  ["one-n-only", "https://www.uta-net.com/song/259037/", [
+    ["What About This?","JUNE","JUNE","JUNE"],
+  ]],
+  ["one-n-only", "https://api.uta-net.com/song/361201/", [
+    ["Fiesta","前迫潤哉","前迫潤哉・ツカダタカシゲ","ツカダタカシゲ"],
+  ]],
+  ["one-n-only", "https://www.uta-net.com/song/361200/", [
+    ["R.U.S.H","JUNE・HAYATO","JUNE・HAYATO","JUNE"],
+  ]],
+  ["one-n-only", "https://www.uta-net.com/song/361199/", [
+    ["Free Hug","JUNE","JUNE・Ethan Augustin","Ethan Augustin・JUNE"],
+  ]],
+  ["one-n-only", "https://www.uta-net.com/song/352765/", [
+    ["DOMINO","JUNE","JUNE・Ethan Augustin","Ethan Augustin・JUNE"],
+  ]],
+  ["one-n-only", "https://www.uta-net.com/song/361198/?target=composer", [
+    ["Too Much","JUNE・HAYATO","JUNE・Ethan Augustin・HAYATO","Ethan Augustin・JUNE"],
+  ]],
+  ["one-n-only", "https://www.uta-net.com/song/361197/", [
+    ["Burn it out","長谷川大介(SUPA LOVE)","長谷川大介(SUPA LOVE)","長谷川大介(SUPA LOVE)"],
+  ]],
+  ["one-n-only", "https://api.uta-net.com/song/361196/", [
+    ["ALL OUT","HAYATO・KENSHIN・NAOYA・JUNE","JUNE","JUNE"],
+  ]],
+  ["one-n-only", "https://www.youtube.com/watch?v=b_4j9lyqlpI", [
+    ["WARAiNA","JUNE、D&H","JUNE、Ryumei Odagi","Ryumei Odagi、JUNE"],
+  ]],
+  ["one-n-only", "https://www.uta-net.com/song/392332/?target=kashi", [
+    ["Samba de Night Fever","岡村洋佑","岡村洋佑","岡村洋佑"],
+  ]],
+  ["one-n-only", "https://www.uta-net.com/song/392331/?target=kashi", [
+    ["Beast Mode","小泉果奈","Uio","Uio"],
+  ]],
+  ["one-n-only", "https://www.uta-net.com/song/259039/", [
+    ["I’M SWAG","JUNE","JUNE","JUNE"],
+  ]],
+  ["one-n-only", "https://www.uta-net.com/song/259036/", [
+    ["Everything’s Changing","Keiko Imaizumi、JUNE","Jang YiJeong","Jang Yijeong"],
+  ]],
+  ["one-n-only", "https://www.uta-net.com/song/360212/", [
+    ["Fight or Die","EMI K. Lynn","Rouno","Rouno"],
+  ]],
+  ["genjibu", "https://www.uta-net.com/song/275322/", [
+    ["ラベンダー","矢野水音","朴優尊","楊慶豪"],
+  ]],
+  ["genjibu", "https://ftp.uta-net.com/song/381177/", [
+    ["パラノイドランデブー","川谷絵音","川谷絵音","川谷絵音"],
+  ]],
+  ["genjibu", "https://www.youtube.com/watch?v=3h8iVVPlc9A", [
+    ["ビネットネット","笹川真生","笹川真生","笹川真生"],
+  ]],
+  ["genjibu", "https://www.uta-net.com/song/381666/?target=lyricist", [
+    ["希望的観測の定義","久下真音","久下真音","久下真音"],
+  ]],
+  ["genjibu", "https://www.youtube.com/watch?v=5Ag702gj19w", [
+    ["火宴","Kiyoki","SARVAL","SARVAL、Orcaにゃん、真白あまね"],
+    ["ラブリーズン","syudou","syudou","渡辺壮亮"],
+    ["逃光行","Kiyoki","SARVAL","SARVAL、Orcaにゃん、KONPEKi、CS4W、Kiyoki"],
+  ]],
+  ["genjibu", "https://ftp.uta-net.com/song/400343/", [
+    ["逃光行","Kiyoki","SARVAL","SARVAL・Orcaにゃん・KONPEKi・CS4W・Kiyoki"],
+  ]],
+  ["genjibu", "https://mdb.tower.jp/release/12688422/%E5%A4%9A%E4%B8%96%E7%95%8C%E8%A7%A3%E9%87%88%EF%BC%9C%E9%80%9A%E5%B8%B8%E7%9B%A4%EF%BC%9E", [
+    ["柘榴","久下真音","久下真音","久下真音、100回嘔吐"],
+    ["嗜好に関する世論調査","久下真音","久下真音","久下真音"],
+    ["嘘から始まる自称系","AZUKI、Mayune、福原健太郎、山本メーコ","久下真音","久下真音"],
+    ["In the Nude","nqrse、久下真音","久下真音","久下真音"],
+    ["スノウダンス","Ayase","Ayase","Ayase"],
+    ["夢に唄えば","久下真音","久下真音","久下真音"],
+    ["シェイクスピアに学ぶ恋愛定理","久下真音","久下真音","久下真音"],
+    ["幽かな夜の夢","久下真音","久下真音","久下真音"],
+    ["原因は自分にある。","久下真音","久下真音","久下真音"],
+    ["ネバーエンドロール","100回嘔吐","100回嘔吐","100回嘔吐"],
+  ]],
+  ["buddiis", "https://www.youtube.com/watch?v=i0aivDzCFyw", [
+    ["CLICK ME","JUNE","JUNE、Ethan Augustin","Ethan Augustin"],
+  ]],
+  ["buddiis", "https://www.uta-net.com/song/322856/?target=composer", [
+    ["SM:)LE","渡辺拓也","渡辺拓也","渡辺拓也"],
+  ]],
+  ["buddiis", "https://www.uta-net.com/song/323451/?target=composer", [
+    ["RISE IN LOVE","Takahito Nakamura・SNARE COVER・sorano・Ryo Ito","Takahito Nakamura・SNARE COVER・sorano・Ryo Ito","Takahito Nakamura"],
+  ]],
+  ["buddiis", "https://www.uta-net.com/song/343700/", [
+    ["Koi to me","Jay Hong・gratia・Takahito Nakamura・Ryo Ito","Jay Hong・gratia・Takahito Nakamura・Ryo Ito","Takahito Nakamura"],
+  ]],
+  ["buddiis", "https://www.uta-net.com/song/341246/", [
+    ["Glow Gold","UTA・SUNNY BOY","UTA","UTA"],
+  ]],
+  ["buddiis", "https://www.uta-net.com/song/344618/", [
+    ["Brightness","ERECA","pw.a・ERECA","pw.a・MADLEMON"],
+  ]],
+  ["buddiis", "https://www.uta-net.com/song/344617/?target=composer", [
+    ["Mr.Freak Out","RIKE・Funk Uchino","RIKE・Funk Uchino","RIKE"],
+  ]],
+  ["buddiis", "https://www.uta-net.com/song/337335/", [
+    ["Magic","UTA","UTA","UTA"],
+  ]],
+  ["buddiis", "https://www.uta-net.com/song/344616/?Aselect=2", [
+    ["Lack","SARAH","Carlos Okabe・Makoto Nobumasa","Carlos Okabe"],
+  ]],
+  ["buddiis", "https://www.uta-net.com/song/344615/?target=art", [
+    ["P.A.R.T.Y","Yui Kylee・Mai Haylee・Walter Q. Jackson III・Myko ISLAND・Ryo Ito","Yui Kylee・Mai Haylee・Walter Q. Jackson III・Myko ISLAND・Ryo Ito","Myko ISLAND"],
+  ]],
+  ["buddiis", "https://www.uta-net.com/song/344614/?target=tieup", [
+    ["WE HIGH","TSINGTAO・Sorato・Ryo Ito","TSINGTAO・Sorato・Ryo Ito","Sorato"],
+  ]],
+  ["buddiis", "https://api.uta-net.com/song/344613/", [
+    ["BUD","MADLEMON","MADLEMON","MADLEMON"],
+  ]],
+  ["buddiis", "https://ftp.uta-net.com/song/344612/", [
+    ["SUNSHINE","Jay Hong・Tae Mu・Kentarou・Ryo Ito","Jay Hong・Tae Mu・Kentarou・Ryo Ito","Jay Hong"],
+  ]],
+  ["icex", "https://www.kinokuniya.co.jp/f/dsg-10-4988002932382", [
+    ["CANDY","RUSH EYE","KISSY、RUSH EYE","MADLEMON"],
+    ["Play The Music","Anna Kusakawa","SILLY TEMBA、Anna Kusakawa","SILLY TEMBA"],
+  ]],
+  ["icex", "https://www.uta-net.com/song/342016/?Aselect=2", [
+    ["Sunny Road","TSINGTAO・YAGO","TSINGTAO・YAGO","TSINGTAO・YAGO"],
+  ]],
+  ["icex", "https://api.uta-net.com/song/342014/", [
+    ["COUNT DOWN","渡辺拓也","渡辺拓也","渡辺拓也"],
+  ]],
+  ["icex", "https://www.youtube.com/watch?v=NRTKxI8VBwg", [
+    ["Retro Toy Pop","","MADLEMON",""],
+  ]],
+  ["icex", "https://www.uta-net.com/song/360824/", [
+    ["Hollywood","ロースケイ","岡村晃志","MADLEMON"],
+  ]],
+  ["icex", "https://ftp.uta-net.com/song/360823/", [
+    ["ダイ キ ライ","カイザー恵理菜","Takahito Nakamura","knoak"],
+  ]],
+  ["icex", "https://www.uta-net.com/song/347410/", [
+    ["シブヤ 午後6時","ユニ(Anddy Mule)","安部純","家原正樹"],
+  ]],
+  ["icex", "https://www.uta-net.com/song/360822/", [
+    ["CARNIVAL","喜介","渡辺拓也・喜介","渡辺拓也・喜介"],
+  ]],
+  ["icex", "https://www.uta-net.com/song/360821/?Aselect=2", [
+    ["listen to your heart","多田慎也","多田慎也","島田尚"],
+  ]],
+  ["icex", "https://www.uta-net.com/song/360820/", [
+    ["Butterfly Echo","松原さらり","高橋亮人","高橋亮人"],
+  ]],
+  ["icex", "https://www.uta-net.com/song/360819/", [
+    ["恋ソーダ","MEG.ME","金崎真士","金崎真士(SUPA LOVE)"],
+  ]],
+  ["icex", "https://www.uta-net.com/song/360818/", [
+    ["Dash and Rush","カイザー恵理菜","西沢文人","伊藤立"],
+  ]],
+  ["icex", "https://www.youtube.com/watch?v=jW8RYF8lha4", [
+    ["ビリミ","miyakei","大智, 伊橋成哉, Suzzy",""],
+  ]],
+  ["icex", "https://www.uta-net.com/song/360817/?Aselect=2", [
+    ["Destiny","RUSH EYE","Masaki Tomiyama・RUSH EYE","Masaki Tomiyama"],
+  ]],
+  ["lienel", "https://www.uta-net.com/song/356886/?Aselect=2", [
+    ["Curry on love","イイジマケン","イイジマケン・おかだともなり","イイジマケン・おかだともなり"],
+  ]],
+  ["lienel", "https://www.uta-net.com/song/359006/?Aselect=2", [
+    ["ギラサマ","山下和彰","山下和彰","山下和彰"],
+  ]],
+  ["lienel", "https://www.youtube.com/watch?v=fZAF31lip4g", [
+    ["Awesome day","Kazuaki Yamashita","Kazuaki Yamashita","Kazuaki Yamashita"],
+  ]],
+  ["lienel", "https://www.youtube.com/watch?v=0UCOhI9jTOA", [
+    ["愛のダバダ","Takashi Asano","Takashi Asano","Takashi Asano"],
+  ]],
+  ["lienel", "https://www.uta-net.com/song/401049/", [
+    ["Shake It Up","Kanata Okajima・Soma Genda","Kanata Okajima・Soma Genda","Soma Genda"],
+  ]],
+  ["lienel", "https://www.uta-net.com/song/397925/?target=tieup", [
+    ["一途な輪舞","浅野尚志・pw.a","pw.a・浅野尚志","pw.a・浅野尚志"],
+  ]],
+  ["lienel", "https://www.yodobashi.com/product/100000009003720392/", [
+    ["Love Me Madly","園田健太郎","園田健太郎","園田健太郎"],
+    ["Summer Boy!Summer Girl!","森若香織","成海カズト","YASU"],
+    ["Neo ROMANTIC","ムラマサヒロキ","ムラマサヒロキ","ムラマサヒロキ"],
+  ]],
+  ["iiondo", "https://www.uta-net.com/song/397445/?target=composer", [
+    ["はつ恋ONDO","新井弘毅","新井弘毅","キャサリン"],
+  ]],
+  ["iiondo", "https://api.uta-net.com/song/400596/", [
+    ["夢の途中で","新井弘毅・GAKU","新井弘毅・GAKU","村雲順樹"],
+  ]],
+  ["iiondo", "https://www.uta-net.com/song/400594/", [
+    ["未完成ラブソング","小久保祐希","小久保祐希・石黒剛","石黒剛"],
+  ]],
+  ["dish", "https://www.uta-net.com/song/298373/", [
+    ["ルーザー","北村匠海","DISH//","川口圭太・DISH//"],
+  ]],
+  ["dish", "https://www.uta-net.com/song/298372/", [
+    ["QQ","橘柊生","JQ(Nulbarich)",""],
+  ]],
+  ["dish", "https://www.uta-net.com/song/298371/?target=composer", [
+    ["ニューノーマル","長屋晴子(緑黄色社会)","長屋晴子(緑黄色社会)","板井直樹・山本隼人"],
+  ]],
+  ["dish", "https://api.uta-net.com/song/296514/", [
+    ["あたりまえ","北村匠海","北村匠海",""],
+  ]],
+  ["dish", "https://www.uta-net.com/song/298370/", [
+    ["Seagull","新井弘毅","新井弘毅","新井弘毅"],
+  ]],
+  ["dish", "https://www.uta-net.com/song/270661/?target=composer", [
+    ["NOT FLUNKY","新井弘毅","新井弘毅",""],
+  ]],
+  ["dish", "https://www.uta-net.com/song/298368/", [
+    ["君の家しか知らない街で","くじら","くじら","くじら"],
+  ]],
+  ["dish", "https://www.youtube.com/watch?v=nEmAjJsFeV8", [
+    ["僕らが強く。","","hattori","宗本康兵"],
+  ]],
+  ["dish", "https://www.uta-net.com/song/298367/", [
+    ["未完成なドラマ","松尾レミ(GLIM SPANKY)","GLIM SPANKY","亀本寛貴"],
+  ]],
+  ["dish", "https://www.uta-net.com/song/298366/?target=composer", [
+    ["バースデー","新井弘毅","新井弘毅","新井弘毅・村山シベリウス達彦"],
+  ]],
+  ["dish", "https://tower.jp/item/3233808", [
+    ["I Can Hear","磯崎健史","磯崎健史","川端良征"],
+    ["こくっちゃえっつーの!","小倉しんこう","小倉しんこう","小倉しんこう、梅原新"],
+    ["TENKOUSEI","岡部波音","川副克弥","川副克弥"],
+    ["I Can Hear ～Instrumental～","磯崎健史","磯崎健史","川端良征"],
+  ]],
+  ["prizmax", "https://www.youtube.com/watch?v=L3NY9iW6jbw", [
+    ["Mysterious Eyes","Kotaro Egami、DAIKI","Kotaro Egami、Justin Morets","Kotaro Egami、Justin Morets"],
+  ]],
+  ["prizmax", "https://utaten.com/artist/lyric/12474", [
+    ["Mysterious Eyes (New Version)","DAIKI、Kotaro Egami","Justin Morets、Kotaro Egami",""],
+  ]],
+  ["prizmax", "https://www.uta-net.com/song/266477/?target=art", [
+    ["Light The Night","Justin Reinstein・Jeff Miyahara","Justin Reinstein・Jeff Miyahara",""],
+  ]],
+  ["prizmax", "https://www.uta-net.com/song/266476/", [
+    ["DADADADADADA","Jeff Miyahara・U・OHGA","Jeff Miyahara・U・OHGA",""],
+  ]],
+  ["prizmax", "https://www.uta-net.com/song/266475/", [
+    ["BAD LOVE","Jeff Miyahara・U・OHGA","Jeff Miyahara・U・OHGA",""],
+  ]],
+  ["prizmax", "https://www.uta-net.com/song/266474/?target=tieup", [
+    ["WHO","Jeff Miyahara・Oliver Wood・Greg Stainer of Hollaphonic","Jeff Miyahara・Oliver Wood・Greg Stainer of Hollaphonic",""],
+  ]],
+  ["prizmax", "https://api.uta-net.com/song/266473/", [
+    ["Sweet Goodbye","Jeff Miyahara","Jeff Miyahara",""],
+  ]],
+  ["prizmax", "https://www.uta-net.com/song/255309/", [
+    ["Candy","DAIKI","S.KAY",""],
+  ]],
+  ["prizmax", "https://www.uta-net.com/song/256756/?target=tieup", [
+    ["rewind","高杉碧・DAIKI","Nick T Oxley",""],
+  ]],
+  ["prizmax", "https://www.uta-net.com/song/258522/", [
+    ["South Cross","YUUKI","S.KAY",""],
+  ]],
+  ["prizmax", "https://ftp.uta-net.com/song/259995/", [
+    ["I hate you","WIN","WIN",""],
+  ]],
+  ["prizmax", "https://tower.jp/item/4445742", [
+    ["Gradually","","BASSICK","BASSICK"],
+    ["Pleasure","wisy","S.KAY","S.KAY"],
+    ["Sing it!","田村翔、DAIKI","MORISAKI WIN (森崎ウィン)","江上浩太郎、Justin Morets"],
+    ["Angel","田村翔、DAIKI","MORISAKI WIN (森崎ウィン)","S.KAY"],
+    ["REBORN","田村翔、DAIKI","susumu-k","susumu-k"],
+    ["my girl","wisy","S.KAY","S.KAY"],
+    ["UP＜UPBEAT","wisy","S.KAY","S.KAY"],
+    ["Never","黒川ティム","MORISAKI WIN (森崎ウィン)","山内雄喜"],
+    ["Someday","wisy","S.KAY","S.KAY"],
+    ["Just Revolution","wisy","S.KAY","S.KAY"],
+    ["It’s Love","wisy","S.KAY","S.KAY"],
+    ["FANTASISTA","黒川ティム、DAIKI","susumu-k","susumu-k"],
+    ["Three Things","黒川ティム、DAIKI","MORISAKI WIN (森崎ウィン)","Kentaro Ishii"],
+  ]],
+  ["magic-boyz", "https://www.uta-net.com/song/213524/?Aselect=2", [
+    ["Do The D-D-T!!","抹 a.k.a. ナンブヒトシ","mel house","mel house"],
+  ]],
+  ["magic-boyz", "https://ftp.uta-net.com/song/235128/?target=arranger", [
+    ["ハミダス","トーマ・リュウト・マヒロ","nabepro",""],
+  ]],
+  ["magic-boyz", "https://www.uta-net.com/song/235127/?Aselect=2", [
+    ["illson feat.NIPPS、オカモトレイジ(OKAMOTO'S)","NIPPS・VIKN","nabepro",""],
+  ]],
+  ["magic-boyz", "https://www.uta-net.com/song/235126/?Aselect=2", [
+    ["MOTE☆MAGiC 2017","BOO","BOO",""],
+  ]],
+  ["magic-boyz", "https://www.uta-net.com/song/235125/", [
+    ["俺の髪は黒","オカモトレイジ(OKAMOTO'S)","",""],
+  ]],
+  ["magic-boyz", "https://api.uta-net.com/song/202475/?target=kashi", [
+    ["オレでしょ？？","先代 J horse","DJ BAKU(KAIKOO)","DJ BAKU"],
+  ]],
+  ["magic-boyz", "https://api.uta-net.com/song/235123/?target=tieup", [
+    ["DK GO!!!","抹 a.k.a. ナンブヒトシ","Yohji Igarashi",""],
+  ]],
+  ["magic-boyz", "https://api.uta-net.com/song/235121/?target=composer", [
+    ["MAGiC RiDE 2017","夏目悠一郎(High Kick Entertainment inc.)","夏目悠一郎(High Kick Entertainment inc.)",""],
+  ]],
+  ["magic-boyz", "https://www.uta-net.com/song/221402/", [
+    ["Oh!!!受験☆Night Fever","ZEN-LA-ROCK","Sam is Ohm","Sam is Ohm"],
+  ]],
+  ["magic-boyz", "https://www.uta-net.com/song/235119/", [
+    ["でも、ダメ、ゼッタイ","カワムラユキ","Taichi Master",""],
+  ]],
+  ["magic-boyz", "https://www.uta-net.com/song/202476/", [
+    ["ありのままでマジボ","acharu","nabepro","nabepro"],
+  ]],
+  ["magic-boyz", "https://www.uta-net.com/song/226922/?target=composer", [
+    ["3.141592","TOKYO HEALTH CLUB","TOKYO HEALTH CLUB","TOKYO HEALTH CLUB"],
+  ]],
+  ["magic-boyz", "https://www.uta-net.com/song/235124/", [
+    ["MAGiC SPELL〜かけちゃうぞ!ぴっぴっぴっ〜","NIPPS、VIKN","nabepro",""],
+    ["MAGiC SPELL〜かけちゃうぞ！ぴっぴっぴっ〜","NIPPS、VIKN","nabepro",""],
+  ]],
 ];
 
 const discographyCredits = new Map();
