@@ -54,9 +54,9 @@
 .history-cell { position: relative; z-index: 3; align-self: start; padding: calc(4px + var(--tracks) * 7px) 6px 5px calc(var(--bar-center) + 10px); display: grid; gap: 4px; min-width: 0; }
 .history-cell.has-connectors { padding-top: calc(10px + var(--tracks) * 7px); }
 .history-card { background: var(--tint); border: 1px solid #dce1eb; border-radius: .38rem; color: var(--ink); min-width: 0; }
-.history-card.member { background: #eaf5ef; border-color: #cfe2d7; }
-.history-card.end { background: #faeeed; border-color: #eacfd0; }
-.history-card.plan { background: #fff4de; border-color: #ebd9b3; }
+.history-card--member { background: #eaf5ef; border-color: #cfe2d7; }
+.history-card--end { background: #faeeed; border-color: #eacfd0; }
+.history-card--plan { background: #fff4de; border-color: #ebd9b3; }
 .history-summary { display: flex; justify-content: space-between; align-items: flex-start; gap: .2rem; list-style: none; padding: .27rem .36rem; cursor: pointer; font-size: .86rem; font-weight: 700; line-height: 1.38; }
 .history-summary::-webkit-details-marker { display: none; }
 .history-summary::after { content: "+"; color: var(--accent); font-weight: 750; flex: none; }

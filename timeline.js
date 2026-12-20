@@ -28,7 +28,7 @@ function eventYear([date]) {
 }
 
 function eventCard([date, category, description, sourceLabel, sourceUrl], related) {
-  const card = element("details", "history-card " + category);
+  const card = element("details", "history-card history-card--" + category);
   const summary = element("summary", "history-summary");
   summary.append(element("span", "history-text", description));
   const detail = element("div", "history-detail");
