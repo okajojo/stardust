@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="スタープラネットとEBiDANの公演セットリストやグループの歩みをまとめた非公式応援サイト。">
   <title>スタープラネット・EBiDANの応援サイト</title>
-  <link rel="stylesheet" href="support.css?v=20261220-discography">
+  <link rel="stylesheet" href="support.css?v=20261221-groups">
   <script>
     const legacySearch = new URLSearchParams(location.hash.slice(1));
     if (["group", "name", "song", "year", "sort", "live"].some(key => legacySearch.has(key))) {
@@ -23,6 +23,7 @@
         <a href="star-planet-timeline.html">スタープラネット年表</a>
         <a href="ebidan-timeline.html">EBiDAN年表</a>
         <a href="discography.html">ディスコグラフィ</a>
+        <a href="star-planet-groups.html">スタープラネット グループ紹介</a>
       </nav>
     </div>
   </header>
@@ -51,6 +52,11 @@
       <a class="destination" href="discography.html">
         <strong>ディスコグラフィ</strong>
         <span>シングル、アルバム、映像作品を探す。</span>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="destination planet" href="star-planet-groups.html">
+        <strong>スタープラネット グループ紹介</strong>
+        <span>結成時のメンバーと、グループごとの歩み。</span>
         <span class="arrow" aria-hidden="true">↗</span>
       </a>
     </nav>

@@ -33,6 +33,13 @@ h1 { margin: 0; line-height: 1.27; letter-spacing: -.035em; font-size: clamp(1.8
 .destination span:not(.arrow) { color: var(--muted); font-size: .86rem; grid-column: 1 / -1; }
 .destination .arrow { grid-column: 2; grid-row: 1; }
 .destination:hover { background: var(--tint); border-color: var(--accent); }
+.profile-directory { grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
+.profile-links { display: flex; flex-wrap: wrap; gap: .45rem 1rem; }
+.profile-links a { color: var(--accent); }
+.profile-start, .profile-milestones { margin-top: 1.6rem; }
+.profile-start p { margin: .4rem 0; }
+.profile-status { color: var(--muted); font-size: .9rem; }
+.profile-milestones h2 { margin-bottom: .6rem; }
 .planet { --accent: #71385f; --tint: #faedf6; }
 .ebidan { --accent: #284a88; --tint: #eaf0ff; }
 .footer { border-top: 1px solid var(--line); margin-top: 3rem; padding-block: 1rem 2rem; color: var(--muted); font-size: .86rem; }
