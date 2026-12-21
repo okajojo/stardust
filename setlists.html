@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="スタプラ・EBiDANのライブ公演を、グループ名や曲名で探せるセットリストアーカイブ。">
   <title>スタダ セトリ検索</title>
-  <link rel="stylesheet" href="style.css?v=20261219-1">
+  <link rel="stylesheet" href="support.css?v=20261222-theme">
+  <link rel="stylesheet" href="style.css?v=20261222-theme">
   <script defer src="data.js?v=20261219-1"></script>
   <script defer src="archive-extensions.js?v=20261219-2"></script>
   <script defer src="archive-20261219.js"></script>
@@ -13,23 +14,26 @@
   <script defer src="archive-ebidan-groups.js"></script>
   <script defer src="app.js?v=20261219-2"></script>
 </head>
-<body>
+<body class="support setlist-page">
   <a class="skip" href="#main">本文へ移動</a>
-  <header class="top">
-    <div class="container top-inner">
-      <a class="brand" href="#" aria-label="スタダ セトリ検索 トップ"><span class="brand-mark" aria-hidden="true">♫</span>スタダ セトリ検索</a>
-      <a class="site-status" href="./">応援サイト トップへ</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="wordmark" href="./">STARDUST SUPPORT</a>
+      <nav aria-label="サイトメニュー">
+        <a href="setlists.html" aria-current="page">セットリスト検索</a>
+        <a href="star-planet-timeline.html">スタープラネット年表</a>
+        <a href="ebidan-timeline.html">EBiDAN年表</a>
+        <a href="discography.html">ディスコグラフィ</a>
+        <a href="star-planet-groups.html">スタープラネット グループ紹介</a>
+        <a href="ebidan-groups.html">EBiDAN グループ紹介</a>
+      </nav>
     </div>
   </header>
   <main id="main" class="container">
     <div id="browse">
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-copy">
-          <p class="kicker">STARDUST LIVE ARCHIVE</p>
-          <h1 id="hero-title">ライブの<br class="mobile-break">セットリストを探す</h1>
-          <p>スタプラ・EBiDANの公演を、グループ名や曲名から検索。</p>
-        </div>
-        <div class="record" aria-hidden="true"></div>
+      <section class="page-heading" aria-labelledby="hero-title">
+        <h1 id="hero-title">セットリスト検索</h1>
+        <p>スタプラ・EBiDANの公演を、グループ名や曲名から検索。</p>
       </section>
       <form id="search" class="search-panel" role="search" aria-label="公演検索">
         <label>グループ名<input id="group-query" type="search" placeholder="例：ももクロ、超特急" autocomplete="off"></label>
@@ -59,6 +63,6 @@
     </div>
     <noscript>セットリストを表示するには、ブラウザーのJavaScriptを有効にしてください。</noscript>
   </main>
-  <footer class="container footer"><span>スタダ セトリ検索</span><span>試作版 · 登録済み公演が検索対象です</span></footer>
+  <footer class="container footer">スタープラネット・EBiDANの非公式ファンサイト</footer>
 </body>
 </html>
