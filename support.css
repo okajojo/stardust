@@ -22,11 +22,11 @@ a:focus-visible { outline: 3px solid #2c63c4; outline-offset: 4px; }
 .masthead nav { display: flex; flex-wrap: wrap; gap: .3rem 1.25rem; font-size: .9rem; font-weight: 700; }
 .masthead nav a { padding-block: .3rem; text-decoration: none; }
 .masthead nav a:hover, .masthead nav a[aria-current] { color: var(--accent); text-decoration: underline; }
-.welcome { position: relative; isolation: isolate; overflow: hidden; margin-top: 38px; padding: clamp(2rem, 7vw, 5.75rem) clamp(1.3rem, 6vw, 5rem); border-radius: 22px; background: linear-gradient(120deg, #142446 12%, #202852 65%, #42376d); color: #fff; }
+.welcome { position: relative; isolation: isolate; overflow: hidden; display: grid; align-content: center; min-height: clamp(21rem, 41vw, 28rem); margin-top: 38px; padding: clamp(2rem, 6vw, 4.5rem); border-radius: 22px; background: #12162d; color: #fff; }
+.welcome-image { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; object-position: center 55%; }
+.welcome::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, #0e1428f5 0%, #0e1428d9 30%, #0e14286b 57%, #0e142800 82%); }
 h1 { margin: 0; line-height: 1.27; letter-spacing: -.035em; font-size: clamp(1.85rem, 5.15vw, 3.7rem); }
 .welcome p { margin: 1.25rem 0 0; color: #e3e7fd; font-weight: 600; }
-.orbit { position: absolute; pointer-events: none; z-index: -1; right: -104px; top: 50%; translate: 0 -50%; width: min(52vw, 510px); aspect-ratio: 1; border: 1px solid #d5d9ff57; border-radius: 50%; box-shadow: 0 0 0 28px #9ea9fb18, 0 0 0 57px #d1b8ff17, 0 0 0 86px #a3bbff16; background: radial-gradient(circle, #b4a2ff32, #6f86db16 65%, transparent 66%); }
-.orbit::after { content: ""; position: absolute; top: 14%; left: 14%; width: .75rem; aspect-ratio: 1; border-radius: 50%; background: #ffe3f0; box-shadow: 0 0 18px #ffcce9; }
 .destinations { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 15px; margin-top: 20px; }
 .destination { display: grid; grid-template-columns: 1fr auto; gap: .45rem .5rem; padding: 1.45rem; border-radius: 16px; background: white; border: 1px solid var(--line); color: var(--accent); text-decoration: none; }
 .destination strong { font-size: clamp(1.04rem, 2vw, 1.22rem); }
@@ -75,8 +75,10 @@ h1 { margin: 0; line-height: 1.27; letter-spacing: -.035em; font-size: clamp(1.8
 @media (max-width: 720px) {
   .shell { width: calc(100% - 28px); }
   .destinations { grid-template-columns: 1fr; }
-  .welcome { margin-top: 22px; }
-  .orbit { width: 61vw; opacity: .7; }
+  .welcome { align-content: end; min-height: clamp(23rem, 78vw, 28rem); margin-top: 22px; padding: 1.4rem; }
+  .welcome-image { height: 80%; object-position: 85% 50%; }
+  .welcome::before { background: linear-gradient(0deg, #12162d 20%, #12162df0 30%, #12162d80 48%, transparent 70%); }
+  .welcome p { margin-top: .75rem; }
   .event { grid-template-columns: 6rem minmax(0, 1fr); gap: .42rem; }
   .show-link { margin-left: 0; }
 }
