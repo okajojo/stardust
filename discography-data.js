@@ -4,6 +4,11 @@
 // A date may have day or month precision, depending on the published source.
 const discography = [
   { id: "momoclo", name: "ももいろクローバーZ", source: "https://www.momoclo.net/discography", releases: [
+    ["2013-04-10","album","5TH DIMENSION","CD","https://www.kingrecords.co.jp/cs/g/gKICS-91899/",""],
+    ["2013-06-05","album","入口のない出口","CD","https://www.momoclo.net/archives/discography/%E5%85%A5%E5%8F%A3%E3%81%AE%E3%81%AA%E3%81%84%E5%87%BA%E5%8F%A3",""],
+    ["2016-02-17","album","AMARANTHUS","CD","https://www.kingrecords.co.jp/cs/g/gKICS-93308/",""],
+    ["2016-02-17","album","白金の夜明け","CD","https://www.kingrecords.co.jp/cs/g/gKICS-93309/",""],
+    ["2018-05-23","album","桃も十、番茶も出花","モノノフパック CD","https://www.kingrecords.co.jp/cs/g/gKICS-93700/",""],
     ["2010-05-05", "single", "行くぜっ！怪盗少女", "CD", "https://www.momoclo.net/archives/discography/行くぜっ！-怪盗少女-通常盤", "ももいろクローバー名義のメジャーデビュー作。"],
     ["2011-07-27", "album", "バトル アンド ロマンス", "CD", "https://www.cdjapan.co.jp/product/KICS-1678", "1stアルバム。", { catalog: "KICS-1678（通常盤）" }],
     ["2014-10-08", "video", "ももクロ春の一大事2014 国立競技場大会 ～NEVER ENDING ADVENTURE 夢の向こうへ～", "DVD・Blu-ray", "https://www.kingrecords.co.jp/cs/g/gKIXM-174/", "国立競技場公演。リンク先はDay1のBlu-ray通常盤。"],
@@ -47,12 +52,24 @@ const discography = [
     ["2026-08-26","single","無 我 夢 中","配信","https://www.momoclo.net/archives/discography/260826_%E3%80%8C%E7%84%A1-%E6%88%91-%E5%A4%A2-%E4%B8%AD%E3%80%8D","『機動戦士ガンダム アーセナルコマンダー ver.β』テーマソング。"],
   ] },
   { id: "ebichu", name: "私立恵比寿中学", source: "https://www.shiritsuebichu.jp/discography/", releases: [
+    ["2024-02-28","album","indigo hour","CD","https://www.shiritsuebichu.jp/discography/indigo-hour/",""],
+    ["2013-07-24","album","中人","CD","https://www.sonymusic.co.jp/Music/Info/ebichu/ebichunin/index.html",""],
+    ["2015-01-28","album","金八","CD","https://www.shiritsuebichu.jp/discography/kinpachi/",""],
+    ["2017-05-31","album","エビクラシー","CD","https://www.shiritsuebichu.jp/discography/ebicracy/",""],
+    ["2022-03-23","album","私立恵比寿中学","CD","https://www.shiritsuebichu.jp/discography/shiritsuebichu/",""],
     ["2012-05-05", "single", "仮契約のシンデレラ", "CD", "https://www.sonymusic.co.jp/artist/ebichu/discography/DFCL-1887", "メジャーデビューシングル。", { catalog: "DFCL-1887" }],
     ["2019-03-13", "album", "MUSiC", "CD・配信", "https://www.shiritsuebichu.jp/discography/music/", "初回生産限定盤には映像特典のある形態も。", { apple: "1537278398" }],
     ["2026-08-26", "single", "スーパーブルー", "配信", "https://www.shiritsuebichu.jp/discography/superblue/", "映画『つりこまち』主題歌の配信版。"],
     ["2026-12-09", "single", "スーパーブルー", "CD", "https://www.sonymusic.co.jp/artist/ebichu/discography/SECL-3382", "配信版に続いて発売されたCDシングル。", { catalog: "SECL-3382" }]
   ] },
   { id: "team-shachi", name: "TEAM SHACHI（チームしゃちほこ）", source: "https://wmg.jp/team-shachi/discography/", releases: [
+    ["2024-02-14","album","笑う門には服着る","CD","https://lp.p.pia.jp/article/news/311424/index.html",""],
+    ["2013-06-19","single","首都移転計画","ナゴヤ・エディション","https://wmg.jp/syachihoko/discography/10010",""],
+    ["2013-10-30","single","愛の地球祭","全国盤","https://wmg.jp/syachihoko/discography/10873",""],
+    ["2014-05-14","single","いいくらし","乙女盤 CD","https://wmg.jp/syachihoko/discography/11797",""],
+    ["2015-09-30","ep","いいじゃないか","通常盤 CD","https://wmg.jp/syachihoko/discography/15760",""],
+    ["2015-10-28","ep","ええじゃないか","初回限定名古屋盤 CD","https://wmg.jp/syachihoko/discography/15761",""],
+    ["2017-10-18","album","しゃちBEST 2012-2017","通常盤 2CD","https://wmg.jp/syachihoko/news/78177",""],
     ["2014-08-20", "album", "ひまつぶし", "CD", "https://wmg.jp/syachihoko/discography/12565", "チームしゃちほこ名義の1stアルバム。初回限定の見る盤にはライブDVDが付属。", { catalog: "WPCL-11955（通常盤）" }],
     ["2017-02-22", "album", "おわりとはじまり", "CD", "https://wmg.jp/syachihoko", "チームしゃちほこ名義の2ndアルバム。"],
     ["2019-02-13", "ep", "TEAM SHACHI", "CD・配信", "https://wmg.jp/team-shachi/discography/page2", "改名後のミニアルバム。2022年発売のフルアルバム『TEAM』とは別作品。", { apple: "1446288203" }],
@@ -61,6 +78,7 @@ const discography = [
     ["2023-06-28", "ep", "AWAiTiNG BEAR", "配信", "https://music.apple.com/us/album/awaiting-bear/1689984942", "松隈ケンタと制作したEP。", { apple: "1689984942" }]
   ] },
   { id: "tacoyaki-rainbow", name: "たこやきレインボー", releases: [
+    ["2020-07-08","single","恋のダンジョンUME","豪華スペシャルUFO盤 CD","https://www.avexnet.jp/release/1017643",""],
     ["2016-04-13", "single", "ナナイロダンス", "CD", "https://page.line.me/393jnecq/showcase/77910561070125/item/77911064385246", "メジャーデビューシングル。"],
     ["2016-12-21", "album", "まいど！おおきに！", "CD", "https://avexnet.jp/contents/TACOR-XXXX-XXXX/discography/1014550", "1stアルバム。"],
     ["2018-02-21", "album", "ダブルレインボー", "CD", "https://avex.jp/tacoyaki-rainbow/index.html", "2ndアルバム。"],
@@ -72,6 +90,8 @@ const discography = [
     ["2016-09-07", "album", "3B junior ファースト・アルバム 2016", "CD", "https://www.billboard-japan.com/goods/detail/588200", "グループの1stアルバム。", { catalog: "ZXRC-2012（掲載商品）" }]
   ] },
   { id: "tokisen", name: "超ときめき♡宣伝部", source: "https://toki-sen.com/discography/", releases: [
+    ["2022-06-22","ep","ハートギュッと！","CD","https://toki-sen.com/musics/11824",""],
+    ["2020-12-23","album","ときめきがすべて","たまありきくきく盤 2CD","https://toki-sen.com/musics/11306",""],
     ["2024-01-24", "album", "ときめく恋と青春", "CD・配信", "https://toki-sen.com/musics/14156", "形態により特典映像や収録曲が異なる。", { apple: "1722220688", sales: [
       ["29,580枚", "オリコン・初週アルバム", "https://www.oricon.co.jp/news/2312435/"]
     ] }],
@@ -80,11 +100,13 @@ const discography = [
     ["2026-03-04", "album", "ときめきえがお", "CD", "https://toki-sen.com/musics/20343", "「ハートな胸の内♡」などを収録。"]
   ] },
   { id: "batten-girls", name: "ばってん少女隊", source: "https://battengirls.com/discography", releases: [
+    ["2019-06-19","album","BGM","CD","https://www.jvcmusic.co.jp/-/Discography/A025402/VICL-65217.html",""],
     ["2016-04-20", "single", "おっしょい！", "CD", "https://www.jvcmusic.co.jp/-/Discography/A025402/VICL-37160.html", "メジャーデビュー作。", { catalog: "VICL-37160（聴きんしゃい盤）" }],
     ["2020-10-28", "album", "ふぁん", "CD", "https://battengirls.com/musics/13609", "「OiSa」を収録した3rdアルバム。"],
     ["2022-10-19", "album", "九祭", "CD", "https://battengirls.com/musics/13617", "「祭」「和」「ダンスミュージック」をテーマにした4thアルバム。"]
   ] },
   { id: "tohoku", name: "いぎなり東北産", source: "https://madeintohoku.com/discography/album", releases: [
+    ["2023-08-09","ep","THE 東北産","通常盤 CD","https://madeintohoku.com/musics/13698",""],
     ["2020-04", "album", "東北インバウンド", "CD", "https://tower.jp/article/feature_item/2020/04/23/0701", "1stアルバム。"],
     ["2021-06-06", "album", "東京インベーダー", "CD", "https://madeintohoku.com/musics/11056", "2ndアルバム。豪華限定盤には「いぎなり県民2days」の映像が付属。"],
     ["2024-04-06", "album", "東北産万博", "CD・配信", "https://madeintohoku.com/contents/729971", "3rdアルバム。"],
@@ -95,6 +117,7 @@ const discography = [
     ["2023-11-07", "ep", "LOVE", "CD", "https://tower.jp/article/feature_item/2023/10/17/0706", "MUSIC@NOTEから発売されたミニアルバム。"]
   ] },
   { id: "ukka", name: "ukka（桜エビ〜ず）", source: "https://www.imperialrecords.jp/artist/ukka/discography/", releases: [
+    ["2019-08-21","album","octave","CD","https://lp.p.pia.jp/article/news/61846/index.html",""],
     ["2022-11-16", "ep", "青春小節", "CD", "https://www.imperialrecords.jp/artist/ukka/profile/", "メジャーデビュー作となったミニアルバム。"],
     ["2023-12-20", "album", "青春小節～音楽紀行～", "CD", "https://www.imperialrecords.jp/artist/ukka/discography/TECI-1815.html", "音楽と旅をテーマにしたフルアルバム。", { catalog: "TECI-1815／TECI-1816" }],
     ["2025-11-19", "album", "青春小節～約束と衝動～", "CD", "https://www.imperialrecords.jp/artist/ukka/discography/TECI-1843.html", "10周年記念盤。過去曲のセルフカバーと新曲を収録。", { catalog: "TECI-1843（通常盤）" }]
@@ -104,14 +127,17 @@ const discography = [
     ["2017-11-15", "album", "Magical View", "CD", "https://www.billboard-japan.com/goods/detail/567440", "1stアルバム。「ワールドピース」などを収録。", { catalog: "KICS-93538（掲載商品）" }]
   ] },
   { id: "hachimitsu-rocket", name: "はちみつロケット", source: "https://www.ponycanyon.co.jp/artist/31417700", releases: [
+    ["2018-03-07","single","おかしなわたしとはちみつのきみ","CD","https://www.billboard-japan.com/goods/detail/579615",""],
     ["2018-03-07", "single", "はちみつロケット ～黄金の七人～", "CD", "https://www.youtube.com/watch?v=Ee6rtYfE_2U", "同日に2ndシングルも発売してメジャーデビュー。"],
     ["2018-08-08", "single", "花火と漫画とチョコと雨", "CD", "https://www.billboard-japan.com/goods/detail/591345", "3rdシングル。", { catalog: "PCCA-4695（掲載商品）" }]
   ] },
   { id: "amefurasshi", name: "AMEFURASSHI（アメフラっシ）", releases: [
+    ["2023-05-16","ep","Coffee","CD","https://rockfield.tokyo/girlstokyo/amefurasshi/",""],
     ["2022-05-24", "album", "Drop", "CD", "https://www.billboard-japan.com/goods/detail/693227", "AMEFURASSHIへの表記変更後に発売された2ndアルバム。", { catalog: "QARF-62011（掲載商品）" }],
     ["2024-09-10", "album", "Flora", "CD・配信", "https://www.billboard-japan.com/d_news/detail/140876/2", "4thアルバム。豪華盤は11月3日に発売。", { apple: "1764921757" }]
   ] },
   { id: "bolt", name: "B.O.L.T", releases: [
+    ["2021-09-01","album","Attitude","CD","https://evilamag.com/news/post/3083/",""],
     ["2020-07-15", "album", "POP", "CD", "https://evilamag.com/news/post/5396/", "結成1周年に発売したメジャーデビューアルバム。"],
     ["2021-05-19", "single", "スマイルフラワー", "CD", "https://www.oricon.co.jp/prof/763679/products/1390672/1/", "2ndシングル。"]
   ] },

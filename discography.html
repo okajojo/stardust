@@ -7,10 +7,10 @@
   <title>ディスコグラフィ | STARDUST SUPPORT</title>
   <link rel="stylesheet" href="support.css?v=20261222-type">
   <link rel="stylesheet" href="discography.css?v=20261222-type">
-  <script defer src="discography-data.js?v=20261220e"></script>
-  <script defer src="discography-details.js?v=20261220e"></script>
-  <script defer src="discography-credits.js?v=20261220e"></script>
-  <script defer src="discography.js?v=20261220e"></script>
+  <script defer src="discography-data.js?v=20261222-songs"></script>
+  <script defer src="discography-details.js?v=20261222-songs"></script>
+  <script defer src="discography-credits.js?v=20261222-songs"></script>
+  <script defer src="discography.js?v=20261222-songs"></script>
 </head>
 <body class="support">
   <a class="skip" href="#main">本文へ移動</a>
@@ -18,12 +18,12 @@
     <div class="shell masthead-inner">
       <a class="wordmark" href="./">STARDUST SUPPORT</a>
       <nav aria-label="サイトメニュー">
-        <a href="setlists.html">セットリスト検索</a>
+        <a href="star-planet-groups.html">スタープラネット グループ紹介</a>
+        <a href="ebidan-groups.html">EBiDAN グループ紹介</a>
         <a href="star-planet-timeline.html">スタープラネット年表</a>
         <a href="ebidan-timeline.html">EBiDAN年表</a>
         <a href="discography.html" aria-current="page">ディスコグラフィ</a>
-        <a href="star-planet-groups.html">スタープラネット グループ紹介</a>
-        <a href="ebidan-groups.html">EBiDAN グループ紹介</a>
+        <a id="catalog-search-nav" href="setlists.html">曲一覧・セトリ検索</a>
       </nav>
     </div>
   </header>
@@ -35,6 +35,7 @@
     <nav class="catalog-views" aria-label="ディスコグラフィの表示">
       <a id="catalog-works" href="discography.html" aria-current="page">作品一覧</a>
       <a id="catalog-songs" href="discography.html?view=songs">曲一覧</a>
+      <a href="setlists.html">セトリ検索</a>
     </nav>
     <form id="release-filters" class="release-filters" role="search" aria-label="作品の絞り込み">
       <label>グループ<select id="release-group" name="group"><option value="">すべて</option></select></label>

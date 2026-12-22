@@ -214,7 +214,7 @@ function songCatalog(group) {
     if (!extra.tracks || kind === "video" || extra.performances) continue;
     for (const [, tracks] of extra.tracks) {
       for (const title of tracks) {
-        const normalizedTitle = title.normalize("NFKC");
+        const normalizedTitle = title.normalize("NFKC").replace(/[’‘]/g, "'").replace(/\s+/g, " ").trim();
         if (/^(?:overture\b|interlude\b|TEAM SHACHI RADIO\b)|\b(?:instrumental|off\s*vocal|less\s*vocal)\b|\(\s*inst\b|ダイジェストトラック/i.test(normalizedTitle)) continue;
         if (!songs.has(normalizedTitle)) songs.set(normalizedTitle, {title, releases: new Set()});
         songs.get(normalizedTitle).releases.add(release);
@@ -313,6 +313,8 @@ for (const field of [selectGroup, selectKind, selectYear, selectSort]) {
 search.value = params.get(search.name) ?? "";
 
 if (songView) {
+  document.querySelector('.masthead nav [aria-current="page"]')?.removeAttribute("aria-current");
+  document.getElementById("catalog-search-nav").setAttribute("aria-current", "page");
   workLink.removeAttribute("aria-current");
   songLink.setAttribute("aria-current", "page");
   form.classList.add("song-filters");
@@ -321,7 +323,8 @@ if (songView) {
   selectYear.closest("label").hidden = true;
   document.getElementById("release-query-label").textContent = "曲名・作家名・作品名";
   search.placeholder = "例　HORIZON、浅野尚志";
-  document.getElementById("catalog-heading").textContent = "曲一覧";
+  document.title = "曲一覧・セトリ検索 | STARDUST SUPPORT";
+  document.getElementById("catalog-heading").textContent = "曲一覧・セトリ検索";
   document.getElementById("release-guide").textContent = "登録済みの音楽作品の収録曲を掲載しています。日付は掲載作品の中で最も早い発売日です。";
 }
 
