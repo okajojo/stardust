@@ -30,6 +30,13 @@ if (params.get("group") === "bullettrain" && selectedRelease?.startsWith("2024-0
     selectedRelease = corrected;
   }
 }
+if (params.get("group") === "ebichu") {
+  const correctedDates = {
+    "2014-01-01|ハイタテキ!チュー常盤": "2014-11-05|ハイタテキ!チュー常盤",
+    "2017-01-01|エビクラシー ( Less Vocal )": "2021-09-29|エビクラシー ( Less Vocal )"
+  };
+  selectedRelease = correctedDates[selectedRelease] ?? selectedRelease;
+}
 if (params.get("group") === "milk" && selectedRelease === "2026-02-18|爆裂愛してる／好きすぎて滅！") {
   selectedRelease = "2026-02-18|爆裂愛してる / 好きすぎて滅！【初回限定盤A】";
 }
