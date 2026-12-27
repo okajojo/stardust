@@ -1082,7 +1082,7 @@ const discographyDetails = {
     "2022-02-01|birds (in 2022)": {"tracks":[["配信",["birds (in 2022)"]]]},
     "2022-01-01|猫 (in 2022)": {"tracks":[["配信",["猫 (in 2022)"]]]},
     "2022-01-01|I Can Hear (in 2022)": {"tracks":[["配信",["I Can Hear (in 2022)"]]]},
-    "2021-11-17|沈丁花 -Special Edition-": {"tracks":[["配信",["沈丁花","ありのまんまが愛しい君へ","Shout it out","B-BOY","揺れてゆく"]]],"trackSource":"https://ototoy.jp/_/default/p/1011169"},
+    "2021-11-13|沈丁花 -Special Edition-": {"tracks":[["配信",["沈丁花","ありのまんまが愛しい君へ","Shout it out","B-BOY","揺れてゆく"]]],"trackSource":"https://ototoy.jp/_/default/p/1011169"},
     "2021-11-17|沈丁花 -Instrumentals-": {"tracks":[["配信",["沈丁花 -instrumental-","僕らが強く。 -instrumental-","ありのまんまが愛しい君へ -instrumental-","Shout it out -instrumental-"]]],"trackSource":"https://ototoy.jp/_/default/p/1025219"},
     "2021-10-24|沈丁花": {"tracks":[["配信",["沈丁花"]]]},
     "2021-09-24|ありのまんまが愛しい君へ": {"tracks":[["配信",["ありのまんまが愛しい君へ"]]]},

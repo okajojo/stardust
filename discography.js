@@ -37,6 +37,9 @@ if (params.get("group") === "ebichu") {
   };
   selectedRelease = correctedDates[selectedRelease] ?? selectedRelease;
 }
+if (params.get("group") === "dish" && selectedRelease === "2021-11-17|沈丁花 -Special Edition-") {
+  selectedRelease = "2021-11-13|沈丁花 -Special Edition-";
+}
 if (params.get("group") === "milk" && selectedRelease === "2026-02-18|爆裂愛してる／好きすぎて滅！") {
   selectedRelease = "2026-02-18|爆裂愛してる / 好きすぎて滅！【初回限定盤A】";
 }
