@@ -40,6 +40,12 @@ if (params.get("group") === "ebichu") {
 if (params.get("group") === "dish" && selectedRelease === "2021-11-17|沈丁花 -Special Edition-") {
   selectedRelease = "2021-11-13|沈丁花 -Special Edition-";
 }
+if (params.get("group") === "ebichu" && selectedRelease === "2021-12-22|エビ中 秋声と螻蛄と音楽の輝き 題して「ちゅうおん」2021(Live)") {
+  selectedRelease = "2022-08-31|エビ中 秋声と螻蛄と音楽の輝き 題して「ちゅうおん」2021(Live)";
+}
+if (params.get("group") === "tokisen" && selectedRelease === "2022-06-22|超ときめき♡宣伝部のどきどきクリスマスパーティー2021 in TOKYO(Live at Nakano Sunplaza 2021/12/26)") {
+  selectedRelease = "2022-12-17|超ときめき♡宣伝部のどきどきクリスマスパーティー2021 in TOKYO(Live at Nakano Sunplaza 2021/12/26)";
+}
 if (params.get("group") === "milk" && selectedRelease === "2026-02-18|爆裂愛してる／好きすぎて滅！") {
   selectedRelease = "2026-02-18|爆裂愛してる / 好きすぎて滅！【初回限定盤A】";
 }
