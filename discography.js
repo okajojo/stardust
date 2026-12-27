@@ -49,6 +49,15 @@ if (params.get("group") === "tokisen" && selectedRelease === "2022-06-22|超と�
 if (params.get("group") === "ukka" && selectedRelease === "2018-03-21|sakuraebis") {
   selectedRelease = "2018-11-14|sakuraebis";
 }
+if (params.get("group") === "prizmax" && selectedRelease === "2014-03-12|take me (FTW盤)") {
+  selectedRelease = "2014-09-10|take me (FTW盤)";
+}
+if (params.get("group") === "prizmax" && selectedRelease === "2014-12-10|FANTASISTA") {
+  selectedRelease = "2016-04-27|FANTASISTA";
+}
+if (params.get("group") === "prizmax" && selectedRelease === "2014-09-10|REBORN(黒盤)") {
+  selectedRelease = "2016-04-27|REBORN(黒盤)";
+}
 if (params.get("group") === "milk" && selectedRelease === "2026-02-18|爆裂愛してる／好きすぎて滅！") {
   selectedRelease = "2026-02-18|爆裂愛してる / 好きすぎて滅！【初回限定盤A】";
 }
@@ -347,6 +356,9 @@ function renderSongs() {
       if (releases.filter(release => release[0] === date)
           .every(release => releaseExtra(group.id, release).unconfirmedStreamDate)) {
         song.append(element("p", "release-meta", "ストア掲載日（初回配信日は未確定）"));
+      }
+      if (group.id === "prizmax" && title === "CRYSTAL CHILDREN (合唱ver.)") {
+        song.append(element("p", "release-meta", "YouTube・AWAの配信名義。PrizmaXの歌唱参加は未確認。"));
       }
       appendCredits(song, creditFor(group.id, title));
       const base = versionBase(title);
