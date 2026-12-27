@@ -209,10 +209,13 @@ function renderGroups() {
 }
 
 function versionBase(title) {
+  if (/^Yes! 東京(?: |$)/.test(title)) return "Yes! 東京";
   if (/^サンタさん -(?:Bloody Christmas|DJ Taku)/.test(title)) return "サンタさん";
   if (/^乙女受験戦争\s*The LASTTRA/i.test(title)) return "乙女受験戦争";
   if (/^月色Chainon[（ ]/.test(title)) return "月色Chainon";
   return title
+    .replace(/\s+[-–][^-–]*(?:Remix|TV size|Live ver\.)[-–]$/i, "")
+    .replace(/\s*[\[(（](?:[^()[\]（）]*(?:\blive\b|remix|new mix|album mix)\.?[^()[\]（）]*)[\])）]$/i, "")
     .replace(/\s*[(（](?:live at |「ももいろクローバーZ |「ももクリ|「MomocloMania).*$/i, "")
     .replace(/\s*[(（](?:[^()（）]*(?:ver\.?|remix|remixed by .+)|Emperor Style|TV[- ]SIZE|GAME VERSION|GAB edition|Deep Winter MIX)[)）]$/i, "")
     .replace(/\s*[-ｰー][^-()（）]*?ver\.?\s*-?$/i, "")
@@ -241,12 +244,10 @@ function songCatalog(group) {
         const title = songTitle(group.id, track);
         const normalizedTitle = title.normalize("NFKC").replace(/ー(?=ZZ ver)/gi, "-").replace(/[’‘]/g, "'").replace(/\s+/g, " ").trim();
         if ((extra.performances || group.id === "momoclo") && /^(?:(?:ももクリ2023|QOS) )?(?:OPENING|ENCORE)$/i.test(normalizedTitle)) continue;
-        if (/^(?:overture\b|interlude\b|Downtown Momoclo Band紹介|TEAM SHACHI RADIO\b)|\b(?:instrumental|off\s*vo[cv]al|less\s*vocal)\b|\(\s*inst\b|ダイジェストトラック/i.test(normalizedTitle)) continue;
+        if (/^(?:overture\b|interlude\b|Downtown Momoclo Band紹介|TEAM SHACHI RADIO\b)|\b(?:instrumental|off\s*vo[cv]al|less\s*vocal)\b|[(\[]\s*(?:inst\b|karaoke\b|カラオケ)|ダイジェストトラック/i.test(normalizedTitle)) continue;
         if (group.id === "team-shachi" && (track.includes("カミングフレーバー Only") || track === "JUMP MAN Making Movie")) continue;
         if (group.id === "momoclo" && /^(?:私たちになりたくて \/ 石田|“らしく”いきましょ \/ ANZA|永遠だけが二人を架ける／野島)/.test(track)) continue;
-        const key = group.id === "momoclo" || group.id === "team-shachi"
-          ? normalize(title) || normalizedTitle
-          : normalizedTitle;
+        const key = normalize(title) || normalizedTitle;
         if (!songs.has(key)) songs.set(key, {title, aliases: new Set(), releases: new Set()});
         const song = songs.get(key);
         song.aliases.add(track);
