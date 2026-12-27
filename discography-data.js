@@ -709,13 +709,13 @@ const discography = [
     ["2023-05-08","album","LOVEイヤイヤ期","配信","https://toki-sen.com/contents/638167?tag=all","5月8日に配信開始。CDは5月10日発売。"],
     ["2023-01-30","ep","ゼッタイだよ","配信","https://toki-sen.com/musics/13090",""],
     ["2022-12-17","album","ときめき♡夏の晴れ舞台2022(Live at Yokohama Budokan 2022/5/28)","配信","https://music.apple.com/jp/album/%E3%81%A8%E3%81%8D%E3%82%81%E3%81%8D-%E5%A4%8F%E3%81%AE%E6%99%B4%E3%82%8C%E8%88%9E%E5%8F%B02022-live-at-yokohama-budokan-2022-5-28/1656917851",""],
-    ["2022-11-09","single","Single「STAR」（mu-moショップ限定盤）","CD2枚＋BD2枚","https://toki-sen.com/musics/12576","CD2は横浜武道館公演。曲順は同公演の配信版に準拠。",{"catalog":"AVC1-61261"}],
+    ["2022-11-09","single","Single「STAR」（mu-moショップ限定盤）","CD2枚＋BD2枚","https://toki-sen.com/musics/12576","CD2は2022年5月28日の横浜武道館公演。全17曲。",{"catalog":"AVC1-61261"}],
     ["2022-11-09","single","Single「STAR」（TYPE-A）","CD","https://toki-sen.com/musics/12576","",{"catalog":"AVCD-61263"}],
     ["2022-11-09","single","Single「STAR」（TYPE-B）","CD","https://toki-sen.com/musics/12576","",{"catalog":"AVCD-61264"}],
     ["2022-11-07","ep","STAR","配信","https://music.apple.com/jp/album/star-ep/1651131554",""],
     ["2022-09-28","single","STAR","配信","https://popnroll.tv/articles/28876","表題曲を先行配信。"],
     ["2022-06-22","ep","ハートギュッと！","CD","https://toki-sen.com/musics/11824",""],
-    ["2022-06-22","ep","ミニアルバム 「ハートギュッと！」（ファンクラブ限定豪華盤）","ミニAL2枚組＋BD(スマプラ対応)","https://toki-sen.com/musics/11824","CD2は中野サンプラザ公演。曲順は同公演の配信版に準拠。",{"catalog":"AVC1-96988A"}],
+    ["2022-06-22","ep","ミニアルバム 「ハートギュッと！」（ファンクラブ限定豪華盤）","ミニAL2枚組＋BD(スマプラ対応)","https://toki-sen.com/musics/11824","CD2は2021年12月26日の中野サンプラザ公演。全15曲。",{"catalog":"AVC1-96988A"}],
     ["2022-06-22","ep","ミニアルバム 「ハートギュッと！」（ミニAL2枚組(スマプラ対応)）","ジャケットビジュアルTYPE-A(辻野かなみ・小泉遥香)","https://toki-sen.com/musics/11824","CD2は2021年12月26日の中野サンプラザ公演。全15曲。",{"catalog":"AVCD-96981A"}],
     ["2022-06-22","ep","ミニアルバム 「ハートギュッと！」（ミニAL2枚組(スマプラ対応)）（AVCD-96983A）","ジャケットビジュアルTYPE-B(坂井仁香・吉川ひより)","https://toki-sen.com/musics/11824","CD2は2021年12月26日の中野サンプラザ公演。全15曲。",{"catalog":"AVCD-96983A"}],
     ["2022-06-22","ep","ミニアルバム 「ハートギュッと！」（ミニAL2枚組(スマプラ対応)）（AVCD-96985A）","ジャケットビジュアルTYPE-C(杏ジュリア・菅田愛貴)","https://toki-sen.com/musics/11824","CD2は2021年12月26日の中野サンプラザ公演。全15曲。",{"catalog":"AVCD-96985A"}],
@@ -1096,7 +1096,7 @@ const discography = [
     ["2018-09-05","single","まわるまわるまわる","配信","https://music.apple.com/jp/album/mawaru-mawaru-mawaru-single/1433328866","桜エビ~ず名義。"],
     ["2018-07-25","single","灼熱とアイスクリーム","配信","https://music.apple.com/jp/album/shakunetsu-to-ice-cream-single/1411715226","桜エビ~ず名義。"],
     ["2018-07-11","single","リンドバーグ","配信","https://music.apple.com/jp/album/lindbergh-single/1406802500","桜エビ~ず名義。"],
-    ["2018-03-21","album","sakuraebis","配信","https://music.apple.com/jp/album/sakraebis/1440568929","会場限定CDは3月21日発売。Apple MusicとDeezerは同日、moraとOTOTOYは11月14日付。初回配信日は未確定。"]
+    ["2018-11-14","album","sakuraebis","配信","https://ototoy.jp/_/default/p/178347","桜エビ〜ず名義。3月21日にCDを会場限定で発売。配信日はOTOTOYの配信開始案内とmoraに基づく。Apple MusicとDeezerはCD発売日を掲載。"]
   ] },
   { id: "rock-a-japonica", name: "ロッカジャポニカ", releases: [
     ["2017-11-15","album","Magical View（通常盤）","CD","https://www.billboard-japan.com/goods/detail/567439","",{"catalog":"KICS-3538"}],
@@ -2331,7 +2331,7 @@ const discography = [
   ] },
   { id: "prizmax", name: "PRIZMAX（PrizmaX）", family: "ebidan", releases: [
     ["2013-03-27","single","Mysterious Eyes／GO!（CD）","CD","https://www.oricon.co.jp/prof/589025/products/1019367/1/","DVD付き盤は2013年5月29日発売。",{"catalog":"SDMC-0104"}],
-    ["2008-11-05","single","CRYSTAL CHILDREN ～眩い未来へ～（CD）","CD","https://www.neowing.co.jp/product/IOCD-20263","クリスタルズ feat. PrizmaX名義の4曲のみ掲載。CDの7・8曲目はクリスタル合唱団名義。",{"catalog":"IOCD-20263"}],
+    ["2008-11-05","single","CRYSTAL CHILDREN ～眩い未来へ～（CD）","CD","https://www.neowing.co.jp/product/IOCD-20263","全8曲中、クリスタルズ feat. PrizmaX名義の1・2・4・5曲目を掲載。7曲目はクリスタル合唱団、8曲目はピアノ伴奏。",{"catalog":"IOCD-20263"}],
     ["2014-12-10","single","FANTASISTA（CD）","CD","https://dist.joshinweb.jp/dp/4582465221269.html","",{"catalog":"SDMC-0174"}],
     ["2014-09-10","single","REBORN（黄盤）","CD","https://www.suruga-ya.jp/product/detail/220187421","",{"catalog":"SDMC-0158"}],
     ["2014-09-10","single","REBORN（赤盤）","CD","https://www.netoff.co.jp/detail/0012050004/","",{"catalog":"SDMC-0160"}],
@@ -2368,8 +2368,8 @@ const discography = [
     ["2014-03-12","single","take me (FTW盤)","配信","https://music.apple.com/jp/album/take-me-ftw-ver-single/1105427931","掲載日はCD発売日とApple Musicの表示日。moraとOTOTOYの配信日は2014年9月10日。最初の配信日は未確定。"],
     ["2013-05-29","single","Mysterious Eyes／GO!","CD＋DVD","https://www.oricon.co.jp/prof/589025/products/1019367/1/","DVD付き盤。CD単体は2013年3月27日発売。",{"catalog":"SDMC-0104D"}],
     ["2013-03-27","single","Mysterious Eyes / GO!","配信","https://music.apple.com/jp/album/mysterious-eyes-go-single/1105419374","掲載日はCD発売日とApple Musicの表示日。moraとOTOTOYの配信日は2014年9月10日。最初の配信日は未確定。"],
-    ["2008-11-05","single","HEART OF CRYSTAL (Tim&Win  ピアノバラードver. ) - Single [feat. PrizmaX]","配信","https://music.apple.com/jp/album/heart-of-crystal-tim-win-%E3%83%94%E3%82%A2%E3%83%8E%E3%83%90%E3%83%A9%E3%83%BC%E3%83%89ver-single-feat/294332704","Tim & Winのピアノバラード版。日付はApple Musicの掲載日。CD（IOCD-20263）の合唱用ピアノ伴奏とは区別。"],
-    ["2008-11-05","album","CRYSTAL CHILDREN ~ 眩い未来へ ~ (feat. PrizmaX)","配信","https://s.awa.fm/album/09d397fa2915d2d07b76","PrizmaXの参加4曲を掲載。CDでは合唱版はクリスタル合唱団名義。AWAでは参加表記が異なるため合唱版の歌唱者は未確定。"]
+    ["2008-11-05","single","HEART OF CRYSTAL (Tim&Win  ピアノバラードver. ) - Single [feat. PrizmaX]","配信","https://music.apple.com/jp/album/heart-of-crystal-tim-win-%E3%83%94%E3%82%A2%E3%83%8E%E3%83%90%E3%83%A9%E3%83%BC%E3%83%89ver-single-feat/294332704","クリスタルズ feat. PrizmaXのTim & Winピアノバラード版。日付はApple Musicの掲載日。CD「CRYSTAL CHILDREN」8曲目のピアノ伴奏とは別音源。"],
+    ["2008-11-05","album","CRYSTAL CHILDREN ~ 眩い未来へ ~ (feat. PrizmaX)","配信","https://s.awa.fm/album/09d397fa2915d2d07b76","CD裏面でPrizmaX名義を確認した4曲を掲載。AWAでは合唱版にもPrizmaXの表記があるが、CDはクリスタル合唱団の歌唱とピアノ伴奏を区別。"]
   ] },
   { id: "magic-boyz", name: "MAGiC BOYZ", family: "ebidan", releases: [
     ["2018-02-28","ep","ハッピーエンドマジック (Special Edition)","配信","https://music.apple.com/jp/album/happy-end-magic-special-edition-ep/1350034630",""],

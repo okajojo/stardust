@@ -46,6 +46,9 @@ if (params.get("group") === "ebichu" && selectedRelease === "2021-12-22|エビ�
 if (params.get("group") === "tokisen" && selectedRelease === "2022-06-22|超ときめき♡宣伝部のどきどきクリスマスパーティー2021 in TOKYO(Live at Nakano Sunplaza 2021/12/26)") {
   selectedRelease = "2022-12-17|超ときめき♡宣伝部のどきどきクリスマスパーティー2021 in TOKYO(Live at Nakano Sunplaza 2021/12/26)";
 }
+if (params.get("group") === "ukka" && selectedRelease === "2018-03-21|sakuraebis") {
+  selectedRelease = "2018-11-14|sakuraebis";
+}
 if (params.get("group") === "milk" && selectedRelease === "2026-02-18|爆裂愛してる／好きすぎて滅！") {
   selectedRelease = "2026-02-18|爆裂愛してる / 好きすぎて滅！【初回限定盤A】";
 }
@@ -170,6 +173,11 @@ function renderRelease(group, release) {
     const jacket = element("li");
     jacket.append(sourceLink("ジャケット・商品情報", extra.jacket));
     links.append(jacket);
+  }
+  for (const [label, url] of extra.references ?? []) {
+    const reference = element("li");
+    reference.append(sourceLink(label, url));
+    links.append(reference);
   }
   work.append(links);
   if (extra.tracks?.length) {
@@ -336,6 +344,10 @@ function renderSongs() {
       time.dateTime = date;
       const song = element("div");
       song.append(element("h4", "release-title", title));
+      if (releases.filter(release => release[0] === date)
+          .every(release => releaseExtra(group.id, release).unconfirmedStreamDate)) {
+        song.append(element("p", "release-meta", "ストア掲載日（初回配信日は未確定）"));
+      }
       appendCredits(song, creditFor(group.id, title));
       const base = versionBase(title);
       if (!versionQuery && versions.get(normalize(base)).size > 1) {
