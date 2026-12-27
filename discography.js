@@ -23,6 +23,16 @@ const workLink = document.getElementById("catalog-works");
 const songLink = document.getElementById("catalog-songs");
 let versionQuery = songView && params.get("versions") === "1";
 let selectedRelease = songView ? null : params.get("release");
+// Keep links to releases shared before the date and edition corrections working.
+if (params.get("group") === "bullettrain" && selectedRelease?.startsWith("2024-08-29|")) {
+  const corrected = selectedRelease.replace("2024-08-29|", "2024-08-28|");
+  if (discographyDetails.bullettrain[corrected] && !discographyDetails.bullettrain[selectedRelease]) {
+    selectedRelease = corrected;
+  }
+}
+if (params.get("group") === "milk" && selectedRelease === "2026-02-18|爆裂愛してる／好きすぎて滅！") {
+  selectedRelease = "2026-02-18|爆裂愛してる / 好きすぎて滅！【初回限定盤A】";
+}
 
 function element(tag, className, text) {
   const node = document.createElement(tag);
@@ -40,7 +50,7 @@ function sourceLink(label, href) {
 }
 
 function normalize(text) {
-  return text.normalize("NFKC").replace(/ー(?=ZZ ver)/gi, "-").toLowerCase().replace(/é/g, "e").replace(/birth[ 　]*[0ø][ 　]*birth/g, "birthøbirth").replace(/[\p{P}\p{Z}〜~♡♥☆★\s]/gu, "");
+  return text.normalize("NFKC").replace(/ー(?=ZZ ver)/gi, "-").toLowerCase().replace(/dj\s*domintor/g, "dj dominator").replace(/é/g, "e").replace(/birth[ 　]*[0ø][ 　]*birth/g, "birthøbirth").replace(/[\p{P}\p{Z}〜~♡♥☆★\s]/gu, "");
 }
 
 function releaseKey([date, , title]) {
