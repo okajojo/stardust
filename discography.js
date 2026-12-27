@@ -196,7 +196,7 @@ function renderGroups() {
       return (!selectedRelease || selectedRelease === releaseKey(release)) &&
         (!kind || kind === type || (kind === "video" && extra.performances && /Blu-ray|DVD/.test(format))) &&
         (!year || date.startsWith(year)) &&
-        (!query || [title, format, title + format, detail?.catalog ?? "", ...tracks, ...creators].some(value => normalize(value ?? "").includes(query)));
+        (!query || [title, format, title + format, detail?.catalog ?? "", ...tracks, ...Object.values(extra.trackAliases ?? {}), ...creators].some(value => normalize(value ?? "").includes(query)));
     });
     if (!matches.length) continue;
     matches.sort((a, b) => oldest ? a[0].localeCompare(b[0]) : b[0].localeCompare(a[0]));
@@ -225,7 +225,7 @@ function versionBase(title) {
   if (/^月色Chainon[（ ]/.test(title)) return "月色Chainon";
   return title
     .replace(/\s+[-–][^-–]*(?:Remix|TV size|Live ver\.)[-–]$/i, "")
-    .replace(/\s*[\[(（](?:[^()[\]（）]*(?:\blive\b|remix|new mix|album mix)\.?[^()[\]（）]*)[\])）]$/i, "")
+    .replace(/\s*[\[(（](?:[^()[\]（）]*(?:\blive\b|remix|new mix|album mix|album version)\.?[^()[\]（）]*)[\])）]$/i, "")
     .replace(/\s*[(（](?:live at |「ももいろクローバーZ |「ももクリ|「MomocloMania).*$/i, "")
     .replace(/\s*[(（](?:[^()（）]*(?:ver\.?|remix|remixed by .+)|Emperor Style|TV[- ]SIZE|GAME VERSION|GAB edition|Deep Winter MIX)[)）]$/i, "")
     .replace(/\s*[-ｰー][^-()（）]*?ver\.?\s*-?$/i, "")
@@ -261,6 +261,7 @@ function songCatalog(group) {
         if (!songs.has(key)) songs.set(key, {title, aliases: new Set(), releases: new Set()});
         const song = songs.get(key);
         song.aliases.add(track);
+        if (extra.trackAliases?.[track]) song.aliases.add(extra.trackAliases[track]);
         song.releases.add(release);
       }
     }
