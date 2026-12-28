@@ -371,6 +371,18 @@ const scoreReferences = new Map([
   ["dish|猫", ["230-2142-0", "https://winds-score.com/products/emg3-0268"]]
 ]);
 
+// Continuous full-show tracks remain on the release pages.
+const fullShowTitles = new Set([
+  "BULLET TRAIN ARENA TOUR 2022「新世界-NEW WORLD-」",
+  "BULLET TRAIN 10th Anniversary Super Special Live「DANCE DANCE DANCE」",
+  "BULLET TRAIN 8th Anniversary Special 超フェス 2020",
+  "BULLET TRAIN ARENA TOUR 2019-2020「Revolucion viva ~Shine Bright New Year~」",
+  "BULLET TRAIN ARENA TOUR 2019-2020「Revolucion viva~Pastel Shades Christmas~」",
+  "BULLET TRAIN SPRING/SUMMER TOUR 2019「EUPHORIA ~Breakthrough, The Six Brave Stars~」",
+  "GOLDEN EPOCH AT SAITAMA SUPER ARENA",
+  "Sweetest Battlefield at Musashino Forest Sport Plaza DAY2"
+]);
+
 function songCatalog(group) {
   const songs = new Map();
   for (const release of group.releases) {
@@ -387,6 +399,7 @@ function songCatalog(group) {
         if (group.id === "momoclo" && /^(?:私たちになりたくて \/ 石田|“らしく”いきましょ \/ ANZA|永遠だけが二人を架ける／野島)/.test(track)) continue;
         if (/^(?:Message from |.*\(intsrumental\)$)/i.test(track) || (group.id === "batten-girls" && /inst$/i.test(track))) continue;
         const base = recordingTitle(group.id, title);
+        if (group.id === "bullettrain" && fullShowTitles.has(base)) continue;
         const key = normalize(base) || base;
         if (!songs.has(key)) songs.set(key, {title: base, variants: new Map(), aliases: new Set(), releases: new Set()});
         const song = songs.get(key);
@@ -458,15 +471,20 @@ function renderSongs() {
       if (group.id === "prizmax" && variants.has("CRYSTAL CHILDREN (合唱ver.)")) {
         song.append(element("p", "release-meta", "合唱版はYouTube・AWAの配信名義。PrizmaXの歌唱参加は未確認。"));
       }
-      appendCredits(song, creditFor(group.id, title) ?? creditFor(group.id, variants.keys().next().value));
+      const firstVariant = variants.keys().next().value;
+      const mainCredit = creditFor(group.id, title);
+      if (!mainCredit && firstVariant !== title && creditFor(group.id, firstVariant)) {
+        song.append(element("p", "release-meta", "クレジット対象： " + firstVariant));
+      }
+      appendCredits(song, mainCredit ?? creditFor(group.id, firstVariant));
       if (group.id === "momoclo" && title === "『Z』の誓い") {
         song.append(element("p", "release-meta", "「Pledge of “Z”」は英語歌唱版。上の作詞表記は日本語版です。"));
       }
       const score = scoreReferences.get(group.id + "|" + title);
       if (score) song.append(sourceLink("JASRAC作品コード " + score[0] + "（楽譜出版元）", score[1]));
       if (group.id === "ukka" && title === "We are...") {
-        const note = element("p", "release-meta", "通常版とrepriseは別登録です。テイチクとNexToneは両版とも作詞者を記載していません。");
-        note.append(sourceLink("Qobuz", "https://www.qobuz.com/us-en/album/ukka/nkq0uu7ie8wh6"), "ではタケダナオキ、Lotus Leavesの両名を作詞者としても掲載しています。");
+        const note = element("p", "release-meta", "通常版とrepriseは別登録です。作詞は両版ともインペリアルレコード提供の音源別クレジットに従いました。");
+        note.append(sourceLink("Qobuz", "https://www.qobuz.com/us-en/album/ukka/nkq0uu7ie8wh6"), "ではタケダナオキも作詞者に含めています。");
         song.append(note);
       }
       if (group.id === "ebichu" && title === "ebiture") {
