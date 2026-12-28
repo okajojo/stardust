@@ -304,6 +304,53 @@ function catalogTitle(title) {
   return base;
 }
 
+// Recording labels are scoped to the catalogs where they occur.
+const recordingLabels = {
+  momoclo: /(?: 2021| feat\. 新発田はるいち合唱団| for ももいろクローバーZ|（客演…林家木久扇）)$/,
+  ebichu: /(?: \(SOUND OF EBICHU 2026-Band Edition-\)|\s*\(Prod\..*?\)| -(?:FAMIEN )?20\d\d-|〜MC(?: 自己紹介)?|\(TV size a capella\)|\(Demo\)|\(\d\w+ sg c|\/廣田あいか| \(Live\) \[feat\. SUSHIBOYS\]|\s*\(?feat\.\s*(?:ももいろクローバーZ|Momoiro Clover Z|東雲めぐ|Megu Shinonome|SUSHIBOYS(?: & YASUSHI BOY)?)\)?)$/i,
+  "team-shachi": /(?: with ヒダカトオル| \(しゃちサマ2016 at 日本武道館\)| 〜part [12]〜)$/,
+  "tacoyaki-rainbow": /(?: \(2016 Remaster\)|\(CLUB RAINBOW Mix\)|\s*-KiWi - MAD MAGICAL mix-)$/,
+  "three-b-junior": /\((?:ロッカジャポニカ|リーフシトロン|マジェスティックセブン|はちみつロケット|奥澤村)\)$/,
+  tokisen: /(?:　（.*）|feat\. コレサワ|（辻野かなみ from ときめき♡宣伝部）)$/,
+  "batten-girls": /(?:　ソロバージョン|feat\.Daoko)$/,
+  bolt: /(?: \[ENCORE\]| from .*@\S.*\(\d{4}\.\d+\.\d+\))$/,
+  bullettrain: /(?:\s*\(?feat\.\s*(?:8号車|マーティー?・フリードマン)\)?| \(Re-mix\)|\(TVsize\)|\(ビリビリ\))$/,
+  milk: /(?: \((?:佐野勇斗&吉田仁人|塩﨑太智|曽野舜太&山中柔太朗)\)|\/S\.O\.S！〜sound of smile〜)$/,
+  sakurashimeji: /(?:\(ワンマンライブ2019.*\)|\(テレ東水ドラ25.*\)|\s*[（(]feat\.ひらめ[）)])$/,
+  "super-dragon": /(?: \(Sped Up\)| w\/ Anatomy Rabbit| \[feat\. Anatomy Rabbit\]| \[(?:サンダー|ファイヤー)ドラゴン\]| \/ feat\. UDANJI ICHIKAWA)$/,
+  "one-n-only": /(?:（PR-BR ver\.| \(ONE N' ONLY feat\. (?:K|JUNE)\)| \/ (?:EBiSSH|SBC))$/,
+  dish: / \(in 2022\)$/,
+  prizmax: /(?: \[ティムアンドウィンピアノバラードヴァージョン\]| ~ 眩い未来へ ~ \(feat\. PrizmaX\))$/,
+};
+
+const songSpellings = {
+  ebichu: {"BLUE DIZINESS": "BLUE DIZZINESS"},
+  tohoku: {"気楽にいこうよ": "気楽に行こうよ"},
+  "re-ge": {"青春はじめませんか?": "青春始めませんか？"},
+  ukka: {"We are...（reprise）": "We are...", "We are... (reprise)": "We are..."},
+  genjibu: {"原因は自分にある。【別解】": "原因は自分にある。"},
+  bolt: {"SLEEPY BUSTERS MEGAMAX": "SLEEPY BUSTERS"},
+  "magic-boyz": {"MOTE☆MAGiC 2017": "MOTE☆MAGiC", "ドンマイ〜The Shock Doctorine Mix〜": "ドンマイ ~ The Shock Doctrine Mix ~"},
+  momoclo: {"笑―笑 〜シャオイーシャオ！〜": "笑一笑 ～シャオイーシャオ！～", "津軽半島竜飛崎": "津軽半島龍飛崎"},
+  tokisen: {"超ときめき♡宣伝部のVICTORY STORY": "ときめき♡宣伝部のVICTORY STORY", "SUKI!": "すきっ！", "トウメイ恋心(ハート)": "トウメイ恋心♡", "トウメイ恋心（ハート）": "トウメイ恋心♡"},
+  milk: {"Good Morning Mr.Misstake": "Good Morning Mr.Mistake", "「好きだ！」っていえない": "「好きだ!」って言えない"},
+  "one-n-only": {"YOUNG BLOODM": "YOUNG BLOOD", "Everythig`s Changing": "Everything's Changing"},
+};
+
+function recordingTitle(group, title) {
+  let name = title.replace(/^＜Bonus Track＞/, "").replace(/ - From THE FIRST TAKE(?: \(with 石崎ひゅーい\))?$/, "");
+  if (group === "ebichu" && name.startsWith("仮契約のシンデレラ - ")) return "仮契約のシンデレラ";
+  if (group === "one-n-only" && name.startsWith("CIRCLE M13")) return "CIRCLE";
+  if (group === "bullettrain") name = name.replace(/^Re-(?=TRAIN$|Superstar$|Booster$|ライオンライフ$)/, "");
+  if (group === "prizmax") name = name.replace(/^Find The Way～卒業～$/, "Find The Way").replace(/^yours~For an eternal time~$/, "yours");
+  const label = recordingLabels[group];
+  if (label) name = name.replace(label, "").trim();
+  let base = catalogTitle(name);
+  if (label) base = catalogTitle(base.replace(label, "").trim());
+  const spellings = songSpellings[group];
+  return spellings && Object.hasOwn(spellings, base) ? spellings[base] : base;
+}
+
 function songCatalog(group) {
   const songs = new Map();
   for (const release of group.releases) {
@@ -318,12 +365,14 @@ function songCatalog(group) {
         if (/^(?:overture\b|interlude\b|Downtown Momoclo Band紹介|TEAM SHACHI RADIO\b)|\b(?:instrumental|off\s*vo[cv]al|less\s*vocal)\b|[(\[]\s*(?:inst\b|karaoke\b|カラオケ)|オリジナルカラオケ|ダイジェストトラック/i.test(normalizedTitle)) continue;
         if (group.id === "team-shachi" && (track.includes("カミングフレーバー Only") || track === "JUMP MAN Making Movie")) continue;
         if (group.id === "momoclo" && /^(?:私たちになりたくて \/ 石田|“らしく”いきましょ \/ ANZA|永遠だけが二人を架ける／野島)/.test(track)) continue;
-        const base = catalogTitle(title);
+        if (/^(?:Message from |.*\(intsrumental\)$)/i.test(track) || (group.id === "batten-girls" && /inst$/i.test(track))) continue;
+        const base = recordingTitle(group.id, title);
         const key = normalize(base) || base;
         if (!songs.has(key)) songs.set(key, {title: base, variants: new Map(), aliases: new Set(), releases: new Set()});
         const song = songs.get(key);
-        if (!song.variants.has(title)) song.variants.set(title, new Set());
-        song.variants.get(title).add(release);
+        if (!song.variants.has(track)) song.variants.set(track, new Set());
+        song.variants.get(track).add(release);
+        song.aliases.add(title);
         song.aliases.add(track);
         if (extra.trackAliases?.[track]) song.aliases.add(extra.trackAliases[track]);
         song.releases.add(release);
@@ -385,14 +434,14 @@ function renderSongs() {
         song.append(element("p", "release-meta", "ストア掲載日（初回配信日は未確定）"));
       }
       if (group.id === "prizmax" && variants.has("CRYSTAL CHILDREN (合唱ver.)")) {
-        song.append(element("p", "release-meta", "YouTube・AWAの配信名義。PrizmaXの歌唱参加は未確認。"));
+        song.append(element("p", "release-meta", "合唱版はYouTube・AWAの配信名義。PrizmaXの歌唱参加は未確認。"));
       }
       appendCredits(song, creditFor(group.id, title) ?? creditFor(group.id, variants.keys().next().value));
-      const alternate = [...variants].filter(([name]) => name !== title);
+      const alternate = variants.size > 1 || !variants.has(title) ? [...variants] : [];
       if (alternate.length) {
         const details = element("details", "release-meta");
         details.open = versionQuery;
-        details.append(element("summary", "", "別バージョン・表記違い（" + alternate.length + "）"));
+        details.append(element("summary", "", "バージョン別の収録作品（" + alternate.length + "）"));
         for (const [name, sources] of alternate) {
           details.append(element("strong", "", name));
           if (creditFor(group.id, name)) appendCredits(details, creditFor(group.id, name));
