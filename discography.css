@@ -63,3 +63,5 @@
   .release-sales li + li { margin-top: 0; }
   .song-item { grid-template-columns: minmax(0, 1fr); }
 }
+
+.release-tracks li.selected-track { background: color-mix(in srgb, var(--accent) 12%, transparent); border-inline-start: .22rem solid var(--accent); padding: .5rem .75rem; border-radius: .3rem; scroll-margin-block: 6rem; }

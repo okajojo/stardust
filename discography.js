@@ -85,7 +85,17 @@ function releaseKey([date, , title]) {
   return date + "|" + title;
 }
 
+function versionLabelKey(name) {
+  return name.normalize("NFKC").replace(/〜/g, "~").replace(/\s+/g, " ").trim();
+}
+
+function searchKey(value) {
+  return normalize(value).replace(/[ァ-ヶ]/g, ch => String.fromCharCode(ch.charCodeAt(0) - 96));
+}
+
 function creditFor(group, title) {
+  if (group === "momoclo" && versionLabelKey(title) === "Z伝説 ~終わりなき革命~") title = "Z伝説 ～終わりなき革命～";
+  if (group === "momoclo" && versionLabelKey(title) === "Z伝説 ~ファンファーレは止まらない~") title = "Z伝説 ～ファンファーレは止まらない～";
   return discographyCredits.get(group)?.get(title);
 }
 
@@ -132,6 +142,7 @@ function renderTracks(group, sections, video, source, appleSongs) {
     if (start) trackList.start = start;
     for (const track of tracks) {
       const item = element("li", "", track);
+      if (selectedRelease && params.get("track") === track) item.classList.add("selected-track");
       if (!video) appendCredits(item, creditFor(group, track));
       if (appleSongs?.[track]) {
         const [id, date, artist] = appleSongs[track];
@@ -339,6 +350,8 @@ const songSpellings = {
   "magic-boyz": {"MOTE☆MAGiC 2017": "MOTE☆MAGiC", "ドンマイ〜The Shock Doctorine Mix〜": "ドンマイ ~ The Shock Doctrine Mix ~"},
   momoclo: {
     "SAMURAI SON": "夢の浮世に咲いてみな",
+    "Z伝説 〜ファンファーレは止まらない〜": "Z伝説 〜終わりなき革命〜",
+    "Z伝説 ～ファンファーレは止まらない～": "Z伝説 〜終わりなき革命〜",
     "Pledge of “Z”": "『Z』の誓い",
     "あの素晴らしい愛をもう一度 (w.南こうせつ)": "あの素晴しい愛をもう一度",
     "笑―笑 〜シャオイーシャオ！〜": "笑一笑 ～シャオイーシャオ！～", "津軽半島竜飛崎": "津軽半島龍飛崎"},
@@ -455,6 +468,7 @@ const shukutenInstrumentals = new Map([
 
 function renderSongs() {
   const query = normalize(search.value);
+  const terms = search.value.split(/\s+/).map(searchKey).filter(Boolean);
   const oldest = selectSort.value === "old";
   const fragment = document.createDocumentFragment();
   let visibleCount = 0;
@@ -462,10 +476,20 @@ function renderSongs() {
   for (const group of discography) {
     if (selectGroup.value && selectGroup.value !== group.id) continue;
     const catalog = songsByGroup.get(group.id);
+    // Prefer a version name over incidental matches in album titles (DAY vs DAY1).
+    const matchesName = name => {
+      const key = searchKey(name);
+      return terms.every(term => key.includes(term));
+    };
+    const namedVersion = terms.length > 1 && catalog.some(song => song.aliases.some(matchesName));
     const matches = catalog.filter(({title, aliases, releases, variants}) => {
       if (versionQuery) return normalize(title) === normalize(recordingTitle(group.id, search.value)) || aliases.some(alias => normalize(alias) === query);
+      if (namedVersion) return matchesName(title) || aliases.some(matchesName);
       const names = [title, ...variants.keys()].flatMap(name => creditFor(group.id, name)?.[0] ?? []);
-      return !query || [title, ...aliases, ...names, ...releases.flatMap(release => [release[2], release[2] + release[3], release[6]?.catalog])].some(value => normalize(value ?? "").includes(query));
+      if (!terms.length) return true;
+      const fields = [title, ...aliases, ...names, ...releases.flatMap(r => [r[2], r[2] + r[3], r[6]?.catalog])].map(v => searchKey(v ?? ""));
+      return fields.some(value => value.includes(searchKey(query))) ||
+        terms.every(term => fields.some(value => value.includes(term)));
     });
     if (!matches.length) continue;
     const exact = song => query && [song.title, ...song.aliases].some(name => normalize(name) === query);
@@ -508,6 +532,9 @@ function renderSongs() {
       if (group.id === "momoclo" && shukutenInstrumentals.has(title)) {
         song.append(sourceLink("インスト曲の紹介", shukutenInstrumentals.get(title)));
       }
+      if (group.id === "momoclo" && title === "Z伝説 〜終わりなき革命〜") {
+        song.append(element("p", "release-meta", "「ファンファーレは止まらない」は2018年に歌詞と編曲を変えて再録したバージョンです。"));
+      }
       if (group.id === "momoclo" && title === "『Z』の誓い") {
         song.append(element("p", "release-meta", "日本語版の作詞は森雪之丞、英語版「Pledge of “Z”」の英語詞はEMI K. Lynnが担当。"));
       }
@@ -520,10 +547,10 @@ function renderSongs() {
       }
       if (group.id === "ebichu" && title === "ebiture") {
         song.append(sourceLink("絶盤ベスト版の配信クレジット", "https://www.youtube.com/watch?v=SIA_S-8jylc"));
-        song.append(element("p", "release-meta", "絶盤ベスト版とFAMIEN’18 DAY版は、いずれも前山田健一が作詞・作曲・編曲を担当。同名の登録のうち作家が一致するのは1作品ですが、録音ごとの作品コードは未確認です。"));
+        song.append(element("p", "release-meta", "絶盤ベスト版とFAMIEN’18 DAY版は、いずれも前山田健一が作詞・作曲・編曲を担当。"));
       }
       if (group.id === "ebichu" && title === "ebiture（FAMIEN'18 NIGHT ver.）") {
-        song.append(element("p", "release-meta", "私立恵比寿中学のライブ音源。配信版の作曲者はNexToneの同名2作品のいずれとも一致しません。ナレーション担当者と作品コードは未確認です。"));
+        song.append(element("p", "release-meta", "ファミえん’18のDAY1に収録。NIGHT版はTasuku Maedaが作曲・編曲を担当しています。"));
       }
       if (group.id === "ebichu" && title.startsWith("ebiture")) {
         if (title.includes("NIGHT")) song.append(sourceLink("NIGHT版の配信クレジット", "https://www.youtube.com/watch?v=KtNZ4PZ1ILQ"));
@@ -536,20 +563,38 @@ function renderSongs() {
           song.append(line);
         }
       }
-      const alternate = variants.size > 1 || !variants.has(title) ? [...variants] : [];
-      if (alternate.length) {
+      const labels = new Map();
+      for (const [name, sources] of variants) {
+        const key = versionLabelKey(name);
+        if (!labels.has(key)) labels.set(key, {name, tracks: new Map()});
+        const label = labels.get(key);
+        if (!creditFor(group.id, label.name) && creditFor(group.id, name)) label.name = name;
+        for (const release of sources) {
+          if (!label.tracks.has(release)) label.tracks.set(release, []);
+          label.tracks.get(release).push(name);
+        }
+      }
+      const alternate = [...labels.values()];
+      if (variants.size > 1 || !variants.has(title)) {
         const details = element("details", "release-meta");
-        details.open = versionQuery;
+        const relevant = entry => terms.length && matchesName(entry.name);
+        const specific = terms.length && !relevant({name: title}) && alternate.some(relevant);
+        if (specific) alternate.sort((a, b) => Number(relevant(b)) - Number(relevant(a)));
+        details.open = versionQuery || Boolean(specific && matches.length === 1);
         details.append(element("summary", "", "バージョン別の収録作品（" + alternate.length + "）"));
-        for (const [name, sources] of alternate) {
+        for (const {name, tracks} of alternate) {
           details.append(element("strong", "", name));
           if (creditFor(group.id, name)) appendCredits(details, creditFor(group.id, name));
-          for (const release of releases.filter(r => sources.has(r))) {
-            const line = element("div");
-            const link = element("a", "", release[0] + " " + release[2]);
-            link.href = catalogHref("works", {group: group.id, release: releaseKey(release)});
-            line.append(link);
-            details.append(line);
+          for (const release of releases.filter(r => tracks.has(r))) {
+            const names = tracks.get(release);
+            for (const track of names) {
+              const line = element("div");
+              const section = names.length > 1 && releaseExtra(group.id, release).tracks.find(([, titles]) => titles.includes(track));
+              const link = element("a", "", release[0] + " " + release[2] + (section ? " · " + section[0] : ""));
+              link.href = catalogHref("works", {group: group.id, release: releaseKey(release), track});
+              line.append(link);
+              details.append(line);
+            }
           }
         }
         song.append(details);
@@ -560,7 +605,8 @@ function renderSongs() {
         const duplicate = releases.some(other => other !== release && other[2] === release[2]);
         const label = duplicate ? release[2] + "（" + release[0] + "・" + release[3] + "）" : release[2];
         const link = element("a", "", label);
-        link.href = catalogHref("works", {group: group.id, release: releaseKey(release)});
+        const selected = alternate.find(entry => entry.tracks.has(release));
+        link.href = catalogHref("works", {group: group.id, release: releaseKey(release), track: selected.tracks.get(release)[0]});
         item.append(link);
         works.append(item);
       }
@@ -609,10 +655,10 @@ if (songView) {
   selectKind.closest("label").hidden = true;
   selectYear.closest("label").hidden = true;
   document.getElementById("release-query-label").textContent = "曲名・作家名・作品名";
-  search.placeholder = "例　HORIZON、浅野尚志";
+  search.placeholder = "例　Z伝説 tatsuo";
   document.title = "曲一覧 | STARDUST SUPPORT";
   document.getElementById("catalog-heading").textContent = "曲一覧";
-  document.getElementById("release-guide").textContent = "登録済みの音楽作品の収録曲を掲載しています。日付は掲載作品のうち最も早い発売・配信日です。同じグループの別バージョンは曲ごとにまとめています。";
+  document.getElementById("release-guide").textContent = "登録済みの音楽作品の収録曲を掲載しています。日付は掲載作品のうち最も早い発売・配信日です。曲名と作家名などをスペースで区切って検索できます。作品名を押すと収録曲の該当箇所が開きます。";
 }
 
 function renderCatalog() {
@@ -640,3 +686,7 @@ form.addEventListener("input", update);
 form.addEventListener("submit", event => event.preventDefault());
 form.addEventListener("reset", () => setTimeout(update, 0));
 renderCatalog();
+
+if (!songView && selectedRelease && params.has("track")) {
+  document.querySelector(".selected-track")?.scrollIntoView({block: "center"});
+}

@@ -1707,3 +1707,4 @@ discographyCredits.get("one-n-only").set("恋はタイミング / EBiSSH", [["TA
 discographyCredits.get("icex").set("Crazy Drive (IV-y)", [["Xuon", "MADLEMON", "MADLEMON"], "https://www.youtube.com/watch?v=NC1dJtTVKpE"]);
 discographyCredits.get("bullettrain").set("같이 가자", [["Romance Club、D&H", "Shaun Kim、BXN", "Shaun Kim、BXN"], "https://www.youtube.com/watch?v=0p6db9hTm3o"]);
 discographyCredits.get("bullettrain").set("荣光", [["TON604", "TON604", ""], "https://inspiremusic-web.com/works/index.html"]);
+discographyCredits.get("momoclo").set("Z伝説 ～ファンファーレは止まらない～", [["前山田健一","前山田健一","tatsuo"],"https://www.billboard-japan.com/d_news/detail/63073/2"]);
