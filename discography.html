@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="スタープラネット・EBiDAN各グループの作品を、発売日、種別、グループ名から探す。">
-  <title>ディスコグラフィ | STARDUST SUPPORT</title>
+  <title>ディスコグラフィー | STARDUST SUPPORT</title>
   <link rel="stylesheet" href="support.css?v=20261222-type">
   <link rel="stylesheet" href="discography.css?v=20261222-type">
   <script defer src="discography-data.js?v=20261226-editions-14"></script>
   <script defer src="discography-details.js?v=20261226-editions-14"></script>
   <script defer src="discography-credits.js?v=20261226-editions-14"></script>
-  <script defer src="discography.js?v=20261226-editions-14"></script>
+  <script defer src="discography.js?v=catalog-1"></script>
 </head>
 <body class="support">
   <a class="skip" href="#main">本文へ移動</a>
@@ -22,20 +22,19 @@
         <a href="ebidan-groups.html">EBiDAN グループ紹介</a>
         <a href="star-planet-timeline.html">スタープラネット年表</a>
         <a href="ebidan-timeline.html">EBiDAN年表</a>
-        <a href="discography.html" aria-current="page">ディスコグラフィ</a>
-        <a id="catalog-search-nav" href="setlists.html">曲一覧・セトリ検索</a>
+        <a href="discography.html?view=songs" aria-current="page">ディスコグラフィー</a>
       </nav>
     </div>
   </header>
   <main id="main" class="shell discography">
     <header class="page-heading">
-      <h1>ディスコグラフィ</h1>
-      <p>スタープラネット・EBiDANの作品と曲を探せます。</p>
+      <h1>ディスコグラフィー</h1>
+      <p>スタープラネット・EBiDANの曲・作品・ライブを探せます。</p>
     </header>
-    <nav class="catalog-views" aria-label="ディスコグラフィの表示">
-      <a id="catalog-works" href="discography.html" aria-current="page">作品一覧</a>
+    <nav class="catalog-views" aria-label="ディスコグラフィーの表示">
       <a id="catalog-songs" href="discography.html?view=songs">曲一覧</a>
-      <a href="setlists.html">セトリ検索</a>
+      <a id="catalog-works" href="discography.html" aria-current="page">作品一覧</a>
+      <a href="setlists.html">ライブ一覧</a>
     </nav>
     <form id="release-filters" class="release-filters" role="search" aria-label="作品の絞り込み">
       <label>グループ<select id="release-group" name="group"><option value="">すべて</option></select></label>
@@ -55,7 +54,7 @@
       </select></label>
       <button type="reset">絞り込みを解除</button>
     </form>
-    <p id="release-guide" class="release-guide">確認できた作品・収録曲から掲載しています。曲順や収録内容は盤によって異なります。販売枚数は、出典と集計期間を確認できた場合に表示します。</p>
+    <p id="release-guide" class="release-guide">CD・配信のシングルやアルバム、DVD・Blu-rayなどの映像作品を掲載しています。曲順や収録内容は盤によって異なります。販売枚数は、出典と集計期間を確認できた場合に表示します。</p>
     <div class="catalog-summary">
       <h2 id="catalog-heading">作品一覧</h2>
       <p id="release-count" role="status"></p>

@@ -268,7 +268,7 @@ function versionBase(title) {
     .replace(/\s*[\[(（](?:[^()[\]（）]*(?:\blive\b|remix|new mix|album mix|album version)\.?[^()[\]（）]*)[\])）]$/i, "")
     .replace(/\s*[(（](?:live at |「ももいろクローバーZ |「ももクリ|「MomocloMania).*$/i, "")
     .replace(/\s*[(（](?:[^()（）]*(?:ver\.?|remix|remixed by .+)|Emperor Style|TV[- ]SIZE|GAME VERSION|GAB edition|Deep Winter MIX)[)）]$/i, "")
-    .replace(/\s*[-ｰー][^-()（）]*?ver\.?\s*-?$/i, "")
+    .replace(/\s*[-ｰ][^-()（）]*?ver\.?\s*-?$/i, "")
     .replace(/\s+(?:Movie ver\.|Another War)$/i, "")
     .trim();
 }
@@ -283,6 +283,27 @@ function songTitle(group, title) {
     .replace(/\s*[-ｰー](ZZ?)\s*ver\.-/gi, " -$1 ver.-");
 }
 
+function catalogTitle(title) {
+  let base = title.replace(/[［］]/g, mark => mark === "［" ? "[" : "]")
+    .replace(/\s+([)）\]])/g, "$1")
+    .replace(/(ver\.[)）\]])\s*(?:\[with Here\]|\(ロッカジャポニカ\))$/i, "$1")
+    .replace(/\s*<New Version>$/i, "")
+    .replace(/\s*[-–][^-–]*remix[^-–]*[-–]$/i, "")
+    .replace(/\s+(?:PARKGOLF REMIX|ReMix by pepensow)$/i, "")
+    .replace(/-木もれ陽の中の春風ver\.-\(ワンマンライブ.*$/, "");
+  while (base) {
+    const next = versionBase(base)
+      .replace(/\s*\*bonus track$/i, "")
+      .replace(/\s*[\[（(][^()\]）]*(?:ver\.?|version|remix|ライブ音源|再録)[\]）)]$/i, "")
+      .replace(/\s*[～〜~][^～〜~]*ver\.?[～〜~]$/i, "")
+      .replace(/\s*(?:20\d\d| English| Korean| Japanese| ENCORE)\s*ver\.?$/i, "")
+      .trim();
+    if (!next || next === base) break;
+    base = next;
+  }
+  return base;
+}
+
 function songCatalog(group) {
   const songs = new Map();
   for (const release of group.releases) {
@@ -294,12 +315,15 @@ function songCatalog(group) {
         const title = songTitle(group.id, track);
         const normalizedTitle = title.normalize("NFKC").replace(/ー(?=ZZ ver)/gi, "-").replace(/[’‘]/g, "'").replace(/\s+/g, " ").trim();
         if ((extra.performances || group.id === "momoclo") && /^(?:(?:ももクリ2023|QOS) )?(?:OPENING|ENCORE)$/i.test(normalizedTitle)) continue;
-        if (/^(?:overture\b|interlude\b|Downtown Momoclo Band紹介|TEAM SHACHI RADIO\b)|\b(?:instrumental|off\s*vo[cv]al|less\s*vocal)\b|[(\[]\s*(?:inst\b|karaoke\b|カラオケ)|ダイジェストトラック/i.test(normalizedTitle)) continue;
+        if (/^(?:overture\b|interlude\b|Downtown Momoclo Band紹介|TEAM SHACHI RADIO\b)|\b(?:instrumental|off\s*vo[cv]al|less\s*vocal)\b|[(\[]\s*(?:inst\b|karaoke\b|カラオケ)|オリジナルカラオケ|ダイジェストトラック/i.test(normalizedTitle)) continue;
         if (group.id === "team-shachi" && (track.includes("カミングフレーバー Only") || track === "JUMP MAN Making Movie")) continue;
         if (group.id === "momoclo" && /^(?:私たちになりたくて \/ 石田|“らしく”いきましょ \/ ANZA|永遠だけが二人を架ける／野島)/.test(track)) continue;
-        const key = normalize(title) || normalizedTitle;
-        if (!songs.has(key)) songs.set(key, {title, aliases: new Set(), releases: new Set()});
+        const base = catalogTitle(title);
+        const key = normalize(base) || base;
+        if (!songs.has(key)) songs.set(key, {title: base, variants: new Map(), aliases: new Set(), releases: new Set()});
         const song = songs.get(key);
+        if (!song.variants.has(title)) song.variants.set(title, new Set());
+        song.variants.get(title).add(release);
         song.aliases.add(track);
         if (extra.trackAliases?.[track]) song.aliases.add(extra.trackAliases[track]);
         song.releases.add(release);
@@ -307,7 +331,7 @@ function songCatalog(group) {
     }
   }
   return [...songs.values()].map(song => ({
-    title: song.title,
+    title: song.title, variants: song.variants,
     aliases: [...song.aliases],
     releases: [...song.releases].sort((a, b) => a[0].localeCompare(b[0]))
   }));
@@ -334,26 +358,22 @@ function renderSongs() {
   for (const group of discography) {
     if (selectGroup.value && selectGroup.value !== group.id) continue;
     const catalog = songsByGroup.get(group.id);
-    const versions = new Map();
-    for (const {title} of catalog) {
-      const base = normalize(versionBase(title));
-      if (!versions.has(base)) versions.set(base, new Set());
-      versions.get(base).add(title);
-    }
-    const matches = catalog.filter(({title, aliases, releases}) => {
+    const matches = catalog.filter(({title, aliases, releases, variants}) => {
       if (versionQuery) return normalize(versionBase(title)) === query;
-      const names = creditFor(group.id, title)?.[0] ?? [];
+      const names = [title, ...variants.keys()].flatMap(name => creditFor(group.id, name)?.[0] ?? []);
       return !query || [title, ...aliases, ...names, ...releases.flatMap(release => [release[2], release[2] + release[3], release[6]?.catalog])].some(value => normalize(value ?? "").includes(query));
     });
     if (!matches.length) continue;
-    matches.sort((a, b) => (oldest ? 1 : -1) * a.releases[0][0].localeCompare(b.releases[0][0]));
+    const exact = song => query && [song.title, ...song.aliases].some(name => normalize(name) === query);
+    matches.sort((a, b) => Number(exact(b)) - Number(exact(a)) ||
+      (oldest ? 1 : -1) * a.releases[0][0].localeCompare(b.releases[0][0]));
     visibleGroups++;
     visibleCount += matches.length;
     const section = element("section", "release-group " + (group.family ?? "planet"));
     const header = element("header", "release-group-heading");
     header.append(element("h3", "", group.name), element("span", "release-group-info", matches.length + "曲"));
     const items = element("ul", "song-items");
-    for (const {title, releases} of matches) {
+    for (const {title, releases, variants} of matches) {
       const row = element("li", "song-item");
       const date = releases[0][0];
       const time = element("time", "release-date", date.replaceAll("-", "/"));
@@ -364,15 +384,27 @@ function renderSongs() {
           .every(release => releaseExtra(group.id, release).unconfirmedStreamDate)) {
         song.append(element("p", "release-meta", "ストア掲載日（初回配信日は未確定）"));
       }
-      if (group.id === "prizmax" && title === "CRYSTAL CHILDREN (合唱ver.)") {
+      if (group.id === "prizmax" && variants.has("CRYSTAL CHILDREN (合唱ver.)")) {
         song.append(element("p", "release-meta", "YouTube・AWAの配信名義。PrizmaXの歌唱参加は未確認。"));
       }
-      appendCredits(song, creditFor(group.id, title));
-      const base = versionBase(title);
-      if (!versionQuery && versions.get(normalize(base)).size > 1) {
-        const related = element("a", "release-meta", "別バージョンを見る");
-        related.href = catalogHref("songs", {group: group.id, q: base, versions: "1"});
-        song.append(related);
+      appendCredits(song, creditFor(group.id, title) ?? creditFor(group.id, variants.keys().next().value));
+      const alternate = [...variants].filter(([name]) => name !== title);
+      if (alternate.length) {
+        const details = element("details", "release-meta");
+        details.open = versionQuery;
+        details.append(element("summary", "", "別バージョン・表記違い（" + alternate.length + "）"));
+        for (const [name, sources] of alternate) {
+          details.append(element("strong", "", name));
+          if (creditFor(group.id, name)) appendCredits(details, creditFor(group.id, name));
+          for (const release of releases.filter(r => sources.has(r))) {
+            const line = element("div");
+            const link = element("a", "", release[0] + " " + release[2]);
+            link.href = catalogHref("works", {group: group.id, release: releaseKey(release)});
+            line.append(link);
+            details.append(line);
+          }
+        }
+        song.append(details);
       }
       const works = element("ul", "release-links");
       for (const release of releases) {
@@ -422,8 +454,6 @@ for (const field of [selectGroup, selectKind, selectYear, selectSort]) {
 search.value = params.get(search.name) ?? "";
 
 if (songView) {
-  document.querySelector('.masthead nav [aria-current="page"]')?.removeAttribute("aria-current");
-  document.getElementById("catalog-search-nav").setAttribute("aria-current", "page");
   workLink.removeAttribute("aria-current");
   songLink.setAttribute("aria-current", "page");
   form.classList.add("song-filters");
@@ -432,9 +462,9 @@ if (songView) {
   selectYear.closest("label").hidden = true;
   document.getElementById("release-query-label").textContent = "曲名・作家名・作品名";
   search.placeholder = "例　HORIZON、浅野尚志";
-  document.title = "曲一覧・セトリ検索 | STARDUST SUPPORT";
-  document.getElementById("catalog-heading").textContent = "曲一覧・セトリ検索";
-  document.getElementById("release-guide").textContent = "登録済みの音楽作品の収録曲を掲載しています。日付は掲載作品のうち最も早い発売・配信日です。曲名の下のリンクから別バージョンを検索できます。";
+  document.title = "曲一覧 | STARDUST SUPPORT";
+  document.getElementById("catalog-heading").textContent = "曲一覧";
+  document.getElementById("release-guide").textContent = "登録済みの音楽作品の収録曲を掲載しています。日付は掲載作品のうち最も早い発売・配信日です。同じグループの別バージョンは曲ごとにまとめています。";
 }
 
 function renderCatalog() {

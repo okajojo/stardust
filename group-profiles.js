@@ -56,7 +56,7 @@ function renderProfile(group) {
   nav.append(profileLink("グループ一覧へ", profilePage.path));
   if (group.events.length) {
     nav.append(profileLink("年表", profilePage.timelinePath + "#" + group.id));
-    nav.append(profileLink("ディスコグラフィ", "discography.html?group=" + group.id));
+    nav.append(profileLink("ディスコグラフィー", "discography.html?group=" + group.id));
   }
   if (group.setlist) nav.append(profileLink("セットリスト", "setlists.html#group=" + group.setlist));
   if (official) nav.append(profileLink("公式情報", official));

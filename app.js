@@ -66,7 +66,7 @@ function listedShows() {
     const group = groupById.get(show.group);
     if (state.group && state.group !== group.id) return [];
     if (state.year && !show.date.startsWith(state.year)) return [];
-    if (name && ![group.name, ...group.aliases].some(alias => normalize(alias).includes(name))) return [];
+    if (name && ![group.name, ...group.aliases, show.title, venueLabel(show), show.date].some(alias => normalize(alias).includes(name))) return [];
     const tracks = matchingTracks(show, song);
     if (song && !tracks.length) return [];
     return [{ show, tracks }];
