@@ -464,13 +464,20 @@ function renderSongs() {
       }
       const score = scoreReferences.get(group.id + "|" + title);
       if (score) song.append(sourceLink("JASRAC作品コード " + score[0] + "（楽譜出版元）", score[1]));
+      if (group.id === "ukka" && title === "We are...") {
+        const note = element("p", "release-meta", "通常版とrepriseは別登録です。テイチクとNexToneは両版とも作詞者を記載していません。");
+        note.append(sourceLink("Qobuz", "https://www.qobuz.com/us-en/album/ukka/nkq0uu7ie8wh6"), "ではタケダナオキ、Lotus Leavesの両名を作詞者としても掲載しています。");
+        song.append(note);
+      }
       if (group.id === "ebichu" && title === "ebiture") {
-        song.append(element("p", "release-meta", "絶盤ベスト版とFAMIEN’18 DAY版は、いずれも前山田健一が作詞・作曲・編曲を担当。録音ごとの作品コードは未確認です。"));
+        song.append(sourceLink("絶盤ベスト版の配信クレジット", "https://www.youtube.com/watch?v=SIA_S-8jylc"));
+        song.append(element("p", "release-meta", "絶盤ベスト版とFAMIEN’18 DAY版は、いずれも前山田健一が作詞・作曲・編曲を担当。同名の登録のうち作家が一致するのは1作品ですが、録音ごとの作品コードは未確認です。"));
       }
       if (group.id === "ebichu" && title === "ebiture（FAMIEN'18 NIGHT ver.）") {
         song.append(element("p", "release-meta", "私立恵比寿中学のライブ音源。配信版の作曲者はNexToneの同名2作品のいずれとも一致しません。ナレーション担当者と作品コードは未確認です。"));
       }
       if (group.id === "ebichu" && title.startsWith("ebiture")) {
+        if (title.includes("NIGHT")) song.append(sourceLink("NIGHT版の配信クレジット", "https://www.youtube.com/watch?v=KtNZ4PZ1ILQ"));
         const samples = title === "ebiture"
           ? [["絶盤ベスト版", "1536125100"], ["FAMIEN DAY版", "1537277726"]]
           : [["FAMIEN NIGHT版", "1537277564"]];

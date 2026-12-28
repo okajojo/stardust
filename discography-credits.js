@@ -1568,3 +1568,37 @@ discographyCredits.get("tokisen").set("最上級にかわいいの! (feat. コ�
 discographyCredits.get("prizmax").get("Never").push("https://utaten.com/lyric/ya17032926/");
 
 discographyCredits.get("ebichu").set("ebiture(FAMIEN'18 DAY ver.)(Live)", [["前山田健一","前山田健一","前山田健一"],"https://www.youtube.com/watch?v=52pxtVvOLoM"]);
+
+// Recording-specific sources 35
+discographyCredits.get("ebichu").set("宇宙戦争宣戦布告", [["Naoki Kubo", "Naoki Kubo", "Hideyuki DAICHI Suzuki"], "https://www.youtube.com/watch?v=K0vW6mjhaDc"]);
+discographyCredits.get("ebichu").set("sky is the limit", [["Kazunori Fujimoto", "Kazunori Fujimoto、Takumi Hayama", "Alka-Line"], "https://www.youtube.com/watch?v=VFi0m_ifsOI"]);
+discographyCredits.get("ebichu").set("アパレルダーV", [["Masanori Ouchi", "Masanori Ouchi", "Masanori Ouchi"], "https://www.youtube.com/watch?v=Yd-urH4Ql6Q"]);
+discographyCredits.get("ebichu").set("ぁぃぁぃといく日本全国鉄道の旅", [["Kenichi Maeyamada", "Kenichi Maeyamada", "Kenichi Maeyamada"], "https://www.youtube.com/watch?v=0UXsnP8tiWo"]);
+discographyCredits.get("ebichu").set("ぁぃぁぃといく日本全国鉄道の旅/廣田あいか", [["Kenichi Maeyamada", "Kenichi Maeyamada", "Kenichi Maeyamada"], "https://www.youtube.com/watch?v=0UXsnP8tiWo"]);
+discographyCredits.get("ebichu").set("できるかな？", [["Masanori Ouchi", "Masanori Ouchi", "Masanori Ouchi"], "https://www.youtube.com/watch?v=GHYlFyeMIrA"]);
+discographyCredits.get("ebichu").set("Fantastic Baby Love", [["Akihiko Yamaguchi", "Akihiko Yamaguchi", "Akihiko Yamaguchi"], "https://www.youtube.com/watch?v=M6-2m6Oinno"]);
+discographyCredits.get("ebichu").set("ぐらりぐら想い", [["Manaka Suzuki", "Manaka Suzuki、Hiroki Sagawa", "Hiroki Sagawa"], "https://www.youtube.com/watch?v=jbm042ijyUc"]);
+discographyCredits.get("ebichu").set("for you", [["Masanori Oouchi", "Masanori Oouchi", "Masanori Oouchi"], "https://www.youtube.com/watch?v=F_25Oj6-2pY"]);
+discographyCredits.get("ebichu").set("Kindness", [["Susumu Kawaguchi", "Susumu Kawaguchi", "Susumu Kawaguchi"], "https://www.youtube.com/watch?v=wmftr3LKc1o"]);
+discographyCredits.get("ebichu").set("たそがれシアター", [["Takeshi Kitamura", "Takeshi Kitamura", "Takeshi Kitamura"], "https://www.youtube.com/watch?v=RxtLeK6ajeY"]);
+discographyCredits.get("ebichu").set("老醜ブレイカー", [["Kai Shiono", "Kai Shiono", "Kai Shiono"], "https://www.youtube.com/watch?v=tfrtDLaGV0o"]);
+discographyCredits.get("ebichu").set("いつかのメイドインジャピャ～ン", [["Singo Kubota", "Singo Kubota、Satoru Kurihara", "Singo Kubota、Satoru Kurihara"], "https://www.youtube.com/watch?v=0b9lTZQhL2s"]);
+discographyCredits.get("ebichu").set("キミに39", [["Shingo Asari", "Shingo Asari", "Shingo Asari"], "https://www.youtube.com/watch?v=9ljoQQQbjew"]);
+discographyCredits.get("ebichu").set("アタリメ", [["NA.ZU.NA", "NA.ZU.NA", "NA.ZU.NA"], "https://www.youtube.com/watch?v=CD8YyRNBcEU"]);
+discographyCredits.get("ebichu").set("友情ラブレター", [["KOH", "KOH", "KOH"], "https://www.youtube.com/watch?v=0vEOp9Bp-bE"]);
+discographyCredits.get("ebichu").set("これでいいのだ!", [["Orito", "Orito", "Akiyuki Tateyama"], "https://www.youtube.com/watch?v=_74EshWYGdI"]);
+discographyCredits.get("ebichu").set("一生 一緒 いいっしょ？", [["Kenichi Maeyamada", "Kenichi Maeyamada", "Kenichi Maeyamada"], "https://www.youtube.com/watch?v=4ykWFhhOGOA"]);
+discographyCredits.get("ebichu").set("アンタ", [["Kenichi Maeyamada", "Kenichi Maeyamada", "Kenichi Maeyamada"], "https://www.youtube.com/watch?v=aigew0Nv5PI"]);
+discographyCredits.get("ebichu").set("神さまの言うとおり", [["Junko Tsuji", "Koji Ueda", "Yoshihiro Kusano"], "https://www.youtube.com/watch?v=F4WTb_X79kA"]);
+discographyCredits.get("ebichu").set("またあえるかな", [["Shintaro Kikuchi", "Shintaro Kikuchi", "Shintaro Kikuchi"], "https://www.youtube.com/watch?v=-Q8FrVB1uc0"]);
+discographyCredits.get("ebichu").set("埋めてあげたい(Interlude)", [["Ryoichi Tsuchiya", "Ryoichi Tsuchiya", "Ryoichi Tsuchiya"], "https://www.youtube.com/watch?v=Ivb-Geud1XM"]);
+discographyCredits.get("ebichu").set("あな秋いんざ夕景(Interlude)", [["Hirohisa Maruyama", "Hirohisa Maruyama", "Hirohisa Maruyama"], "https://www.youtube.com/watch?v=7VzgKwToZWc"]);
+discographyCredits.get("ebichu").set("吟遊詩人", [["Koharu", "Koharu", "Koharu"], "https://www.youtube.com/watch?v=x4hW2xWAaZs"]);
+discographyCredits.get("ebichu").set("私立恵比寿中学の日常(Prologue)：二乗の事情", [["Kotobuki Shiriagari", "", ""], "https://www.youtube.com/watch?v=M9YxpAy5xQI"]);
+discographyCredits.get("ebichu").set("私立恵比寿中学の日常(Prologue):二乗の事情", [["Kotobuki Shiriagari", "", ""], "https://www.youtube.com/watch?v=M9YxpAy5xQI"]);
+discographyCredits.get("ebichu").set("蛍の光(Demo)", [["Sekaikan Ozaki", "Sekaikan Ozaki", "Sekaikan Ozaki"], "https://www.youtube.com/watch?v=cgZcxGtMV38"]);
+discographyCredits.get("bullettrain").set("Re-Booster", [["zin、Toru Ishikawa", "zin、Toru Ishikawa", "zin、Catherine"], "https://www.youtube.com/watch?v=8tZI-Ict6N8"]);
+discographyCredits.get("bullettrain").set("Re-ライオンライフ", [["mampuku、inn、Tomoyuki Murayama、NoQ", "mampuku、inn、Tomoyuki Murayama、Mitsunori Ikeda", "Mitsunori Ikeda"], "https://www.youtube.com/watch?v=aTc9unsXERM"]);
+discographyCredits.get("bullettrain").set("Re-Superstar", [["Nobuyoshi Suzuki、Toru Ishikawa", "Nobuyoshi Suzuki、Toru Ishikawa", "Nobuyoshi Suzuki、Catherine、MADLEMON"], "https://www.youtube.com/watch?v=Oo0IBRHpJtU"]);
+discographyCredits.get("super-dragon").set("So Woo", [["KAIKI、ES-PLANT、Chevy Legato、Jean、Tomoya", "Chevy Legato、Taku Goto、ES-PLANT", "ES-PLANT、Taku Goto"], "https://www.youtube.com/watch?v=N5GKo8dl6xQ"]);
+discographyCredits.get("bullettrain").set("Booster", [["zin", "zin", ""], "https://ftp.uta-net.com/song/258718/"]);
