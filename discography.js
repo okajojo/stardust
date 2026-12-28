@@ -338,6 +338,7 @@ const songSpellings = {
   bolt: {"SLEEPY BUSTERS MEGAMAX": "SLEEPY BUSTERS"},
   "magic-boyz": {"MOTE☆MAGiC 2017": "MOTE☆MAGiC", "ドンマイ〜The Shock Doctorine Mix〜": "ドンマイ ~ The Shock Doctrine Mix ~"},
   momoclo: {
+    "SAMURAI SON": "夢の浮世に咲いてみな",
     "Pledge of “Z”": "『Z』の誓い",
     "あの素晴らしい愛をもう一度 (w.南こうせつ)": "あの素晴しい愛をもう一度",
     "笑―笑 〜シャオイーシャオ！〜": "笑一笑 ～シャオイーシャオ！～", "津軽半島竜飛崎": "津軽半島龍飛崎"},
@@ -477,6 +478,14 @@ function renderSongs() {
         song.append(element("p", "release-meta", "クレジット対象： " + firstVariant));
       }
       appendCredits(song, mainCredit ?? creditFor(group.id, firstVariant));
+      if (group.id === "momoclo" && title === "夢の浮世に咲いてみな") {
+        const note = element("p", "release-meta", "「SAMURAI SON」はKISSが英語で歌い、ももいろクローバーZがコーラスで参加したバージョンです。");
+        note.append(sourceLink("制作インタビュー", "https://barks.jp/?p=737794"));
+        song.append(note);
+      }
+      if (group.id === "team-shachi" && title === "Orcinus orca") {
+        song.append(sourceLink("インスト曲の紹介（ワーナーミュージック）", "https://wmg.jp/team-shachi/news/85702"));
+      }
       if (group.id === "momoclo" && title === "『Z』の誓い") {
         song.append(element("p", "release-meta", "「Pledge of “Z”」は英語歌唱版。上の作詞表記は日本語版です。"));
       }
