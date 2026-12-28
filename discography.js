@@ -408,6 +408,10 @@ function songCatalog(group) {
         song.variants.get(track).add(release);
         const score = scoreReferences.get(group.id + "|" + song.title);
         if (score) song.aliases.add(score[0]);
+        if (group.id === "bullettrain" && base === "같이 가자") {
+          song.aliases.add("カチ カジャ");
+        }
+        if (group.id === "bullettrain" && base === "荣光") song.aliases.add("栄光");
         song.aliases.add(title);
         song.aliases.add(track);
         if (extra.trackAliases?.[track]) song.aliases.add(extra.trackAliases[track]);
@@ -433,6 +437,21 @@ function catalogHref(view, fields = {}) {
   const query = state.toString();
   return location.pathname + (query ? "?" + query : "");
 }
+
+const shukutenInstrumentals = new Map([
+  [
+    "Opening Ceremony -阿-",
+    "https://barks.jp/news/942697/"
+  ],
+  [
+    "Intermission -闍-",
+    "https://news.kingrecords.co.jp/2022/04/1987/"
+  ],
+  [
+    "Closing Session -梨-",
+    "https://news.kingrecords.co.jp/2022/04/2101/"
+  ]
+]);
 
 function renderSongs() {
   const query = normalize(search.value);
@@ -486,8 +505,11 @@ function renderSongs() {
       if (group.id === "team-shachi" && title === "Orcinus orca") {
         song.append(sourceLink("インスト曲の紹介（ワーナーミュージック）", "https://wmg.jp/team-shachi/news/85702"));
       }
+      if (group.id === "momoclo" && shukutenInstrumentals.has(title)) {
+        song.append(sourceLink("インスト曲の紹介", shukutenInstrumentals.get(title)));
+      }
       if (group.id === "momoclo" && title === "『Z』の誓い") {
-        song.append(element("p", "release-meta", "「Pledge of “Z”」は英語歌唱版。上の作詞表記は日本語版です。"));
+        song.append(element("p", "release-meta", "日本語版の作詞は森雪之丞、英語版「Pledge of “Z”」の英語詞はEMI K. Lynnが担当。"));
       }
       const score = scoreReferences.get(group.id + "|" + title);
       if (score) song.append(sourceLink("JASRAC作品コード " + score[0] + "（楽譜出版元）", score[1]));

@@ -22,7 +22,7 @@ const creditSources = [
     ["走れ！","INFLAVA","KOJI oba、michitomo","michitomo"],
   ]],
   ["momoclo", "https://www.momoclo.net/archives/discography/%E7%A5%9D%E5%85%B8", [
-    ["Opening Ceremony -阿-","","Chaki Zulu","Chaki Zulu"],
+    ["Opening Ceremony -阿-","なし（インスト）","Chaki Zulu","Chaki Zulu"],
     ["PLAY!","只野菜摘","KOHD","KOHD"],
     ["ダンシングタンク♡","只野菜摘、二牟礼卓巳","二牟礼知巳","GARLICBOYS"],
     ["MYSTERION","invisible manners（平山大介・福山 整）","invisible manners（平山大介・福山 整）","invisible manners（平山大介・福山 整）"],
@@ -30,7 +30,7 @@ const creditSources = [
     ["BUTTOBI!","前山田健一","前山田健一","日比野裕史"],
     ["ショービズ","KOUDAI IWATSUBO","maeshima soshi、KOUDAI IWATSUBO","maeshima soshi"],
     ["HAND","Amon Hayashi","Dirty Orange、Amon Hayashi","Dirty Orange"],
-    ["Intermission -闍-","","Chaki Zulu","Chaki Zulu"],
+    ["Intermission -闍-","なし（インスト）","Chaki Zulu","Chaki Zulu"],
     ["momo","只野菜摘","NARASAKI","NARASAKI"],
     ["なんとなく最低な日々","Mom","Mom","Mom"],
     ["stay gold","zopp","藤田卓也","藤田卓也"],
@@ -38,7 +38,7 @@ const creditSources = [
     ["孤独の中で鳴るBeatっ！","の子","の子","釣 俊輔"],
     ["手紙","眉村ちあき","眉村ちあき","眉村ちあき、Numa"],
     ["また逢う日まで","阿久 悠","筒美京平","宗本康兵"],
-    ["Closing Session -梨-","","Chaki Zulu","Chaki Zulu"],
+    ["Closing Session -梨-","なし（インスト）","Chaki Zulu","Chaki Zulu"],
   ]],
   ["team-shachi", "https://spice.eplus.jp/articles/297178/amp", [
     ["POSITIVE BEAUTIFUL!〜後ろ向きま宣言〜","おかもとえみ","PARKGOLF","PARKGOLF"],
@@ -1675,7 +1675,35 @@ discographyCredits.get("super-dragon").set("WILD BEAT", [["", "Yocke", "Yocke"],
 discographyCredits.get("icex").set("Retro Toy Pop", [["", "MADLEMON", ""], "https://www.youtube.com/watch?v=NRTKxI8VBwg"]);
 discographyCredits.get("tohoku").set("オランジェット", [["Shingo Asari", "Shingo Asari", "Shingo Asari"], "https://www.youtube.com/watch?v=05G0rsiIlmw"]);
 discographyCredits.get("tohoku").set("アイドルは正義♡", [["Takeshi Isozaki", "Takeshi Isozaki", "Takeshi Isozaki"], "https://www.youtube.com/watch?v=QeKd_o6iHYQ"]);
-discographyCredits.get("momoclo").set("Opening Ceremony -阿-", [["", "Chaki Zulu", ""], "https://www.youtube.com/watch?v=Cm3X42EROzg"]);
-discographyCredits.get("momoclo").set("Intermission -闍-", [["", "Chaki Zulu", ""], "https://www.youtube.com/watch?v=qWExi-WPtGg"]);
-discographyCredits.get("momoclo").set("Closing Session -梨-", [["", "Chaki Zulu", ""], "https://www.youtube.com/watch?v=nH5F8q25yls"]);
 discographyCredits.get("momoclo").set("SAMURAI SON", [["Paul Stanley", "Paul Stanley、Greg Collins", ""], "https://www.youtube.com/watch?v=gwBc3rsyuE4"]);
+discographyCredits.get("milk").set("More", [["YU-G", "SHIBU、YU-G", "SHIBU"], "https://www.youtube.com/watch?v=wtTmsszJZ_o"]);
+discographyCredits.get("milk").set("Charge", [["YU-G", "Yiming、YU-G", "Yiming"], "https://www.youtube.com/watch?v=AvNXI-C8Mj4"]);
+discographyCredits.get("milk").set("Don’t look back", [["Satoshi Ikezawa", "Satoshi Ikezawa", "Satoshi Ikezawa"], "https://www.youtube.com/watch?v=OF6lpaXI9ZU"]);
+discographyCredits.get("milk").set("Bye Bye", [["SHIBU", "SHIBU", "SHIBU"], "https://www.youtube.com/watch?v=OCUMdILU5Ps"]);
+discographyCredits.get("one-n-only").set("夏へダイビング / SBC", [["HISASHI KONDO、Diego Shin", "HISASHI KONDO", "THE-ID KAZUYA"], "https://www.youtube.com/watch?v=AFrYiU685b0"]);
+discographyCredits.get("one-n-only").set("夏へダイビング", [["HISASHI KONDO、Diego Shin", "HISASHI KONDO", "THE-ID KAZUYA"], "https://www.youtube.com/watch?v=AFrYiU685b0"]);
+discographyCredits.get("bullettrain").set("<DDD 10th Anniversary Super Special Medley> (DDD Live ver.)", [["SHIBU、KATSUYA KAWAZOE、TAKAFUMI FUJINO、MAYUKO MARUYAMA、MEG.ME、SHIN FURUYA、Tetsuya Komuro、Maeyamada Kenichi、jam、SHINYA TADA、Romance Club、Ryuj Sakai、A-dream、Dr. Swing、Chevy Legato、Sweep、Mizuno Yoshiki、GROUND-LINE、gb、Sonoda Kentaro", "SHIBU、KATSUYA KAWAZOE、TAKAFUMI FUJINO、MAYUKO MARUYAMA、MEG.ME、Harry Karkland、Tetsuya Komuro、Maeyamada Kenichi、Yamazaki Yo、Takuya Watanabe、SHINYA TADA、Romance Club、DogP、KOUGA、A-dream、Dr. Swing、Chevy Legato、Sweep、Mizuno Yoshiki、GROUND-LINE、Sonoda Kentaro", "SHIBU、KATSUYA KAWAZOE、AKIYUKI TATEYAMA、MAYUKO MARUYAMA、YO KEIGO、MEG.ME、Nick Richards、Tetsuya Komuro、Jockie \"MASTA BASS\"Suama、Yamazaki Yo、Takuya Watanabe、Romance Club、DogP、HIROFUMI SASAKI、A-dream、Dr. Swing、Suzuki Daichi Hideyuki、GROUND-LINE、Sonoda Kentaro"], "https://www.youtube.com/watch?v=mJaSFJc7I0k"]);
+discographyCredits.get("bullettrain").set("超フェス2020 Special Medley (超フェス 2020 Live ver.)", [["Asari Shingo、Maeyamada Kenichi、Yuichi Harada、Romance Club、KOUGA", "Asari Shingo、Yuichi Harada、KOUGA、Romance Club、Maeyamada Kenichi", "KOUGA、Romance Club、Jockie MASTA BASS Suama、H wonder、Yuichi Harada"], "https://www.youtube.com/watch?v=HUuyPmuJfxk"]);
+discographyCredits.get("bullettrain").set("超フェス 2020 Special Medley (超フェス 2020 Live ver.)", [["Asari Shingo、Maeyamada Kenichi、Yuichi Harada、Romance Club、KOUGA", "Asari Shingo、Yuichi Harada、KOUGA、Romance Club、Maeyamada Kenichi", "KOUGA、Romance Club、Jockie MASTA BASS Suama、H wonder、Yuichi Harada"], "https://www.youtube.com/watch?v=HUuyPmuJfxk"]);
+discographyCredits.get("sakurashimeji").set("ぎふと", [["Shimazaki Takamitsu", "Minami Naohiro", "Shimazaki Takamitsu"], "https://www.youtube.com/watch?v=8_trROzzR8g"]);
+discographyCredits.get("momoclo").set("Pledge of “Z”", [["EMI K. Lynn（英語詞）", "NARASAKI", ""], "https://lotusong.com/emi-k/"]);
+discographyCredits.get("momoclo").set("More & More feat. ももいろクローバーZ", [["サイプレス上野", "ALI-KICK", ""], "https://www.uta-net.com/song/282822/"]);
+discographyCredits.get("momoclo").set("ヘンな期待しちゃ駄目だよ…?", [["清竜人", "清竜人", ""], "https://www.uta-net.com/song/242676/"]);
+discographyCredits.get("momoclo").set("ヘンな期待しちゃ駄目だよ...？♡／佐々木彩夏 with ももメイツ", [["清竜人", "清竜人", ""], "https://www.uta-net.com/song/242676/"]);
+discographyCredits.get("team-shachi").set("かいじん", [["kazuei", "川口進、兼松衆", "Fred Stenson"], "https://utaten.com/lyric/hw23052317/"]);
+discographyCredits.get("team-shachi").set("きっと神回クライマックス♡", [["山本玲史", "山本玲史", "山本玲史"], "https://www.uta-net.com/song/381114/"]);
+discographyCredits.get("team-shachi").set("秘密のセレナーデ", [["KOSEN", "KOSEN", ""], "https://www.uta-net.com/song/224849/"]);
+discographyCredits.get("team-shachi").set("I’s PRIDE", [["kazuei", "Benny Jansson、Kevin Borg", "Benny Jansson"], "https://www.uta-net.com/song/332782/"]);
+discographyCredits.get("team-shachi").set("I's PRIDE", [["kazuei", "Benny Jansson、Kevin Borg", "Benny Jansson"], "https://www.uta-net.com/song/332782/"]);
+discographyCredits.get("team-shachi").set("超・ワルプルギス", [["永澤和真(agehasprings)", "永澤和真(agehasprings)", "永澤和真(agehasprings)"], "https://www.uta-net.com/song/333250/"]);
+discographyCredits.get("team-shachi").set("逆に絶好調 (feat. TEAM SHACHI)", [["mitsuyuki miyake", "本間昭光、AMI、FishMan", ""], "https://linkco.re/G4uq30CX/songs/2602422/lyrics?lang=ja"]);
+discographyCredits.get("tokisen").set("どきでび", [["Medansy(TRIFRONTIER)", "Medansy(TRIFRONTIER)", ""], "https://www.joysound.com/web/search/song/1256495"]);
+discographyCredits.get("batten-girls").set("ふぁんtasy", [["", "久下真音", ""], "https://battengirls.com/musics/13609"]);
+discographyCredits.get("amefurasshi").set("バカップルになりたい!", [["桑原永江", "松浦雄太", "松浦雄太"], "https://wanibooks-newscrunch.com/article/56265?page=3"]);
+discographyCredits.get("milk").set("君とスクロール", [["sumeshiii a.k.a.バーチャルお寿司", "sumeshiii a.k.a.バーチャルお寿司", ""], "https://www.youtube.com/watch?v=ePRl0hFn81U"]);
+discographyCredits.get("sakurashimeji").set("恋のスタートボタン (feat. さくらしめじ)", [["ひらめ", "ひらめ", ""], "https://www.uta-net.com/song/297835/"]);
+discographyCredits.get("one-n-only").set("恋はタイミング", [["TANTARAS", "TANTARAS", ""], "https://ameblo.jp/onenonly-blog/entry-12805684770.html"]);
+discographyCredits.get("one-n-only").set("恋はタイミング / EBiSSH", [["TANTARAS", "TANTARAS", ""], "https://ameblo.jp/onenonly-blog/entry-12805684770.html"]);
+discographyCredits.get("icex").set("Crazy Drive (IV-y)", [["Xuon", "MADLEMON", "MADLEMON"], "https://www.youtube.com/watch?v=NC1dJtTVKpE"]);
+discographyCredits.get("bullettrain").set("같이 가자", [["Romance Club、D&H", "Shaun Kim、BXN", "Shaun Kim、BXN"], "https://www.youtube.com/watch?v=0p6db9hTm3o"]);
+discographyCredits.get("bullettrain").set("荣光", [["TON604", "TON604", ""], "https://inspiremusic-web.com/works/index.html"]);
