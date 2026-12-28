@@ -1708,3 +1708,5 @@ discographyCredits.get("icex").set("Crazy Drive (IV-y)", [["Xuon", "MADLEMON", "
 discographyCredits.get("bullettrain").set("같이 가자", [["Romance Club、D&H", "Shaun Kim、BXN", "Shaun Kim、BXN"], "https://www.youtube.com/watch?v=0p6db9hTm3o"]);
 discographyCredits.get("bullettrain").set("荣光", [["TON604", "TON604", ""], "https://inspiremusic-web.com/works/index.html"]);
 discographyCredits.get("momoclo").set("Z伝説 ～ファンファーレは止まらない～", [["前山田健一","前山田健一","tatsuo"],"https://www.billboard-japan.com/d_news/detail/63073/2"]);
+discographyCredits.get("ebichu").set("売れたいエモーション!", [["さつき が てんこもり","さつき が てんこもり",""],"https://www.billboard-japan.com/d_news/detail/118066/2"]);
+discographyCredits.get("genjibu").set("原因は君にもある。", [["久下真音","久下真音","久下真音"],"https://www.youtube.com/watch?v=8Az4SQczg8s"]);

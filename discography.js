@@ -94,6 +94,8 @@ function searchKey(value) {
 }
 
 function creditFor(group, title) {
+  if (group === "momoclo" && title === "ももクロの令和ニッポン万歳！") title = "ももクロの令和ニッポン万歳!";
+  if (group === "momoclo" && title === "ももクロのニッポン万歳!") title = "ももクロのニッポン万歳！";
   if (group === "momoclo" && versionLabelKey(title) === "Z伝説 ~終わりなき革命~") title = "Z伝説 ～終わりなき革命～";
   if (group === "momoclo" && versionLabelKey(title) === "Z伝説 ~ファンファーレは止まらない~") title = "Z伝説 ～ファンファーレは止まらない～";
   return discographyCredits.get(group)?.get(title);
@@ -336,9 +338,20 @@ const recordingLabels = {
 };
 
 const songSpellings = {
+  dish: {
+    "横浜VIBRATION": "東京VIBRATION",
+    "No.1 -アニメサイズ-": "No.1",
+    "Starting Over -アニメサイズ-": "Starting Over",
+    "勝手にMY SOUL アニメサイズ": "勝手にMY SOUL",
+    "僕たちがやりました -drama size-": "僕たちがやりました",
+    "SING-A-LONG feat.アイナ・ジ・エンド（BiSH）": "SING-A-LONG (feat. Aina The End)",
+    "かっとび！バリバリ－ゼント": "かっとび!バリバリーゼント",
+    "万年皿組 ～皿組に夏がキタ～": "万年皿組 〜皿組に夏がキタ〜"
+  },
   lumiunion: {"桜梅桃李夢物語・弐": "桜梅桃李夢物語"},
   bullettrain: {"ขอเสียงหน่อย (＊読み: コーシエンノイ)": "コーシエンノイ"},
   ebichu: {
+    "まだX2売れたいエモーション!": "売れたいエモーション!",
     "トーキョーズ・ウェイ!-TV Size-": "トーキョーズ・ウェイ！",
     "私立恵比寿中学の日常(Epilogue)：蛍の光": "蛍の光",
     "BLUE DIZINESS": "BLUE DIZZINESS"},
@@ -349,6 +362,8 @@ const songSpellings = {
   bolt: {"SLEEPY BUSTERS MEGAMAX": "SLEEPY BUSTERS"},
   "magic-boyz": {"MOTE☆MAGiC 2017": "MOTE☆MAGiC", "ドンマイ〜The Shock Doctorine Mix〜": "ドンマイ ~ The Shock Doctrine Mix ~"},
   momoclo: {
+    "ももクロの令和ニッポン万歳!": "ももクロのニッポン万歳！",
+    "ももクロの令和ニッポン万歳！": "ももクロのニッポン万歳！",
     "SAMURAI SON": "夢の浮世に咲いてみな",
     "Z伝説 〜ファンファーレは止まらない〜": "Z伝説 〜終わりなき革命〜",
     "Z伝説 ～ファンファーレは止まらない～": "Z伝説 〜終わりなき革命〜",
@@ -361,6 +376,11 @@ const songSpellings = {
 };
 
 function recordingTitle(group, title) {
+  // The releases use the same generic label for two show openings.
+  if (group === "bolt" && title.startsWith("INTRO from ")) {
+    if (title.includes("Voyage")) return "INTRO（Voyage 2021）";
+    if (title.includes("「POP」")) return "INTRO（POP 2020）";
+  }
   // The NIGHT recording credits a different composer from the 2012 recording.
   if (group === "ebichu" && title === "ebiture(FAMIEN'18 NIGHT ver.)(Live)") {
     return "ebiture（FAMIEN'18 NIGHT ver.）";
@@ -466,6 +486,12 @@ const shukutenInstrumentals = new Map([
   ]
 ]);
 
+const recordingNotes = new Map([
+  ["momoclo|ももクロのニッポン万歳！", ["「ももクロの令和ニッポン万歳！」は令和版です。", "https://news.1242.com/article/179115"]],
+  ["dish|東京VIBRATION", ["「横浜VIBRATION」はtvk用に録り直した横浜版です。", "https://www.tvk-yokohama.com/company/release/170324_2.pdf"]],
+  ["ebichu|売れたいエモーション!", ["「まだX2売れたいエモーション！」は2022年に再録したバージョンです。", "https://www.billboard-japan.com/d_news/detail/118066/2"]]
+]);
+
 function renderSongs() {
   const query = normalize(search.value);
   const terms = search.value.split(/\s+/).map(searchKey).filter(Boolean);
@@ -514,6 +540,12 @@ function renderSongs() {
       }
       if (group.id === "prizmax" && variants.has("CRYSTAL CHILDREN (合唱ver.)")) {
         song.append(element("p", "release-meta", "合唱版はYouTube・AWAの配信名義。PrizmaXの歌唱参加は未確認。"));
+      }
+      const note = recordingNotes.get(group.id + "|" + title);
+      if (note) {
+        const info = element("p", "release-meta", note[0] + " ");
+        info.append(sourceLink("バージョンの解説", note[1]));
+        song.append(info);
       }
       const firstVariant = variants.keys().next().value;
       const mainCredit = creditFor(group.id, title);
