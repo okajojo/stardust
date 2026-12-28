@@ -122,7 +122,7 @@ function renderPlayer(title, provider, albumId, edition = "") {
   return player;
 }
 
-function renderTracks(group, sections, video, source) {
+function renderTracks(group, sections, video, source, appleSongs) {
   const panel = element("details", "release-tracks");
   panel.append(element("summary", "", video ? "収録内容・曲順" : "収録曲"));
   for (const [label, tracks, start] of sections) {
@@ -132,6 +132,13 @@ function renderTracks(group, sections, video, source) {
     for (const track of tracks) {
       const item = element("li", "", track);
       if (!video) appendCredits(item, creditFor(group, track));
+      if (appleSongs?.[track]) {
+        const [id, date, artist] = appleSongs[track];
+        const meta = element("div", "release-meta");
+        const label = "Apple Music表示日 " + date + (artist ? " ／ " + artist : "");
+        meta.append(sourceLink(label, "https://music.apple.com/jp/song/" + id));
+        item.append(meta);
+      }
       trackList.append(item);
     }
     panel.append(trackList);
@@ -190,7 +197,7 @@ function renderRelease(group, release) {
   }
   work.append(links);
   if (extra.tracks?.length) {
-    const tracks = renderTracks(group, extra.tracks, kind === "video", extra.trackSource || source);
+    const tracks = renderTracks(group, extra.tracks, kind === "video", extra.trackSource || source, extra.appleSongs);
     tracks.open = selectedRelease === releaseKey(release);
     work.append(tracks);
   } else if (kind !== "other") work.append(element("p", "release-meta", "収録曲 未掲載"));
