@@ -1158,7 +1158,7 @@ const creditSources = [
     ["REBORN","田村翔、DAIKI","susumu-k","susumu-k"],
     ["my girl","wisy","S.KAY","S.KAY"],
     ["UP＜UPBEAT","wisy","S.KAY","S.KAY"],
-    ["Never","黒川ティム","MORISAKI WIN (森崎ウィン)","山内雄喜"],
+    ["Never","TIM（黒川ティム）、DAIKI、WIN、YUUKI","WIN（森崎ウィン）","山内雄喜"],
     ["Someday","wisy","S.KAY","S.KAY"],
     ["Just Revolution","wisy","S.KAY","S.KAY"],
     ["It’s Love","wisy","S.KAY","S.KAY"],
@@ -1532,3 +1532,39 @@ discographyCredits.get("ukka").set("はっぴースキップ☆ジャンプ", [[
 discographyCredits.get("ukka").set("エビ・バディ・ワナ・ビー", [["オーノカズナリ","多田慎也","島田尚"],"https://ameblo.jp/ukka-official/entry-12805740811.html"]);
 discographyCredits.get("ukka").set("タリルリラ", [["多田慎也","多田慎也","オーノカズナリ"],"https://ameblo.jp/ukka-official/entry-12805740811.html"]);
 discographyCredits.get("ukka").set("Believe", [["イノトモ","大崎隼人","大崎隼人"],"https://ameblo.jp/ukka-official/entry-12805740811.html"]);
+
+// Additional song and recording credits. A blank arranger is intentional for covers.
+discographyCredits.get("momoclo").set("COLOR feat. ももいろクローバーZ", [["田村歩美(たむらぱん)","田村歩美(たむらぱん)","田村歩美"],"https://www.uta-net.com/song/264401/"]);
+discographyCredits.get("momoclo").set("BIRTH Ø BIRTH", [["前田たかひろ","NARASAKI","NARASAKI・ゆよゆっぺ"],"https://www.uta-net.com/song/170953/"]);
+discographyCredits.get("momoclo").set("『Z』の誓い", [["森雪之丞","NARASAKI","NARASAKI・ゆよゆっぺ"],"https://www.uta-net.com/song/184323/"]);
+discographyCredits.get("dish").set("SING-A-LONG (feat. Aina The End)", [["松隈ケンタ・JxSxK","松隈ケンタ","SCRAMBLES"],"https://www.uta-net.com/song/263280/"]);
+discographyCredits.get("momoclo").set("秋桜", [["さだまさし","さだまさし",""],"https://www.uta-net.com/song/1937/"]);
+discographyCredits.get("momoclo").set("襟裳岬", [["岡本おさみ","吉田拓郎",""],"https://www.uta-net.com/song/884/"]);
+discographyCredits.get("momoclo").set("少女人形", [["浅野裕子","南こうせつ",""],"https://www.uta-net.com/song/5871/"]);
+discographyCredits.get("momoclo").set("なごり雪 (w.南こうせつ)", [["伊勢正三","伊勢正三",""],"https://www.uta-net.com/song/3382/"]);
+discographyCredits.get("momoclo").set("神田川 (w.南こうせつ)", [["喜多條忠","南こうせつ",""],"https://www.uta-net.com/song/1427/"]);
+discographyCredits.get("momoclo").set("あの素晴らしい愛をもう一度 (w.南こうせつ)", [["北山修","加藤和彦",""],"https://www.uta-net.com/song/42579/"]);
+discographyCredits.get("momoclo").set("・・・愛ですか?", [["ENA☆","虹音",""],"https://www.uta-net.com/song/171508/"]);
+discographyCredits.get("momoclo").set("もりフだョ！全員集合", [["前山田健一","前山田健一",""],"https://utaten.com/lyric/jb71209033/"]);
+discographyCredits.get("ebichu").set("真夜中のドア～stay with me", [["三浦徳子","林哲司",""],"https://www.uta-net.com/song/6321/"]);
+discographyCredits.get("ebichu").set("ダンデライオン～遅咲きのタンポポ", [["松任谷由実","松任谷由実",""],"https://www.uta-net.com/song/88014/"]);
+discographyCredits.get("ebichu").set("情熱", [["UA","朝本浩文",""],"https://www.uta-net.com/song/9360/"]);
+discographyCredits.get("ebichu").set("愛の才能", [["川本真琴","岡村靖幸",""],"https://www.uta-net.com/song/9258/"]);
+discographyCredits.get("ebichu").set("ペコペコリーヌ", [["YUI","U-re:x","U-re:x"],"https://www.youtube.com/watch?v=dDIDCm0RuqA"]);
+discographyCredits.get("ebichu").set("光年の愛", [["Shinquo Ogura","Shinquo Ogura","Arata Umehara"],"https://www.youtube.com/watch?v=v_xjuJ3Tpqk"]);
+discographyCredits.get("ebichu").set("そろそろくるぞ", [["前山田健一","前山田健一","前山田健一"],"https://www.youtube.com/watch?v=0taFQeh-Fl4"]);
+discographyCredits.get("ebichu").set("トーキョーズ・ウェイ!-TV Size-", [["細井涼介・林武蔵","細井涼介・林武蔵",""],"https://www.uta-net.com/song/348671/"]);
+discographyCredits.get("three-b-junior").set("勇気のシルエット", [["古川貴浩","古川貴浩","古川貴浩"],"https://www.furukawa-takahiro.website/works/"]);
+discographyCredits.get("rock-a-japonica").set("Dreaming Road", [["古川貴浩","古川貴浩","古川貴浩"],"https://www.furukawa-takahiro.website/works/"]);
+discographyCredits.get("bullettrain").set("Fantasy Love Train 〜君の元までつながるRail〜", [["浅利進吾","浅利進吾",""],"https://www.youtube.com/watch?v=BZ1j5fE_m70"]);
+discographyCredits.get("bullettrain").set("Fantasy Love Train 〜君の元までつながるRail〜 (新世界 Live ver.)", [["浅利進吾","浅利進吾","h-wonder"],"https://www.youtube.com/watch?v=BZ1j5fE_m70"]);
+discographyCredits.get("tokisen").set("すきってむずかしい", [["YUUKI SANO","YUUKI SANO","花村智志"],"https://kmn.tokyo/works/chotokisen-sukitte-muzukashii/"]);
+discographyCredits.get("tokisen").set("ときめき♡宣伝部 自己紹介のうた", [["浅利進吾","浅利進吾",""],"https://tokiken.com/songs/ときめき宣伝部%20自己紹介のうた"]);
+discographyCredits.get("tokisen").set("私の道", [["金沢知樹","大塚郁",""],"https://tokiken.com/songs/私の道"]);
+discographyCredits.get("tokisen").set("ツヨクなる", [["浅利進吾、YOKOOK","浅利進吾",""],"https://tokiken.com/songs/ツヨクなる"]);
+discographyCredits.get("tokisen").set("宇宙イチバン!!", [["小田切マーク洋平","小田切マーク洋平","小田切マーク洋平"],"https://www.tokisen-shibu.com/songs/uchuu-ichiban"]);
+discographyCredits.get("tokisen").set("最上級にかわいいの!(feat. コレサワ)", [["Koresawa","Koresawa",""],"https://www.uta-net.com/song/349447/"]);
+discographyCredits.get("tokisen").set("最上級にかわいいの! (feat. コレサワ)", [["Koresawa","Koresawa",""],"https://www.uta-net.com/song/349447/"]);
+discographyCredits.get("prizmax").get("Never").push("https://utaten.com/lyric/ya17032926/");
+
+discographyCredits.get("ebichu").set("ebiture(FAMIEN'18 DAY ver.)(Live)", [["前山田健一","前山田健一","前山田健一"],"https://www.youtube.com/watch?v=52pxtVvOLoM"]);

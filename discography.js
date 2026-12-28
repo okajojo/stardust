@@ -94,10 +94,11 @@ function appendCredits(container, credit) {
   if (!credit) {
     line.textContent = "作詞・作曲・編曲 未確認";
   } else {
-    const [names, source] = credit;
+    const [names, source, writerSource] = credit;
     const parts = ["作詞", "作曲", "編曲"];
     for (const [i, part] of parts.entries()) line.append(element("span", "", part + " " + (names[i] || "未確認")));
-    line.append(sourceLink("クレジット出典", source));
+    line.append(sourceLink(writerSource ? "編曲の出典" : "クレジット出典", source));
+    if (writerSource) line.append(sourceLink("作詞・作曲の出典", writerSource));
   }
   container.append(line);
 }
@@ -336,7 +337,10 @@ const songSpellings = {
   genjibu: {"原因は自分にある。【別解】": "原因は自分にある。"},
   bolt: {"SLEEPY BUSTERS MEGAMAX": "SLEEPY BUSTERS"},
   "magic-boyz": {"MOTE☆MAGiC 2017": "MOTE☆MAGiC", "ドンマイ〜The Shock Doctorine Mix〜": "ドンマイ ~ The Shock Doctrine Mix ~"},
-  momoclo: {"笑―笑 〜シャオイーシャオ！〜": "笑一笑 ～シャオイーシャオ！～", "津軽半島竜飛崎": "津軽半島龍飛崎"},
+  momoclo: {
+    "Pledge of “Z”": "『Z』の誓い",
+    "あの素晴らしい愛をもう一度 (w.南こうせつ)": "あの素晴しい愛をもう一度",
+    "笑―笑 〜シャオイーシャオ！〜": "笑一笑 ～シャオイーシャオ！～", "津軽半島竜飛崎": "津軽半島龍飛崎"},
   tokisen: {"超ときめき♡宣伝部のVICTORY STORY": "ときめき♡宣伝部のVICTORY STORY", "SUKI!": "すきっ！", "トウメイ恋心(ハート)": "トウメイ恋心♡", "トウメイ恋心（ハート）": "トウメイ恋心♡"},
   milk: {"Good Morning Mr.Misstake": "Good Morning Mr.Mistake", "「好きだ！」っていえない": "「好きだ!」って言えない"},
   "one-n-only": {"YOUNG BLOODM": "YOUNG BLOOD", "Everythig`s Changing": "Everything's Changing"},
@@ -455,13 +459,16 @@ function renderSongs() {
         song.append(element("p", "release-meta", "合唱版はYouTube・AWAの配信名義。PrizmaXの歌唱参加は未確認。"));
       }
       appendCredits(song, creditFor(group.id, title) ?? creditFor(group.id, variants.keys().next().value));
+      if (group.id === "momoclo" && title === "『Z』の誓い") {
+        song.append(element("p", "release-meta", "「Pledge of “Z”」は英語歌唱版。上の作詞表記は日本語版です。"));
+      }
       const score = scoreReferences.get(group.id + "|" + title);
       if (score) song.append(sourceLink("JASRAC作品コード " + score[0] + "（楽譜出版元）", score[1]));
       if (group.id === "ebichu" && title === "ebiture") {
-        song.append(element("p", "release-meta", "上の作家情報は「エビ中の絶盤ベスト」収録版。歌は私立恵比寿中学。FAMIEN’18 DAY版は同じ開演アナウンスを含むため暫定的にここに掲載。DAY版の作家と作品コードは未確認です。"));
+        song.append(element("p", "release-meta", "絶盤ベスト版とFAMIEN’18 DAY版は、いずれも前山田健一が作詞・作曲・編曲を担当。録音ごとの作品コードは未確認です。"));
       }
       if (group.id === "ebichu" && title === "ebiture（FAMIEN'18 NIGHT ver.）") {
-        song.append(element("p", "release-meta", "私立恵比寿中学のライブ音源。配信元の曲別作曲表記が絶盤ベスト版と異なるため分けて掲載。ナレーション担当者と作品コードは未確認です。"));
+        song.append(element("p", "release-meta", "私立恵比寿中学のライブ音源。配信版の作曲者はNexToneの同名2作品のいずれとも一致しません。ナレーション担当者と作品コードは未確認です。"));
       }
       if (group.id === "ebichu" && title.startsWith("ebiture")) {
         const samples = title === "ebiture"
