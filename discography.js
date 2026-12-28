@@ -324,7 +324,12 @@ const recordingLabels = {
 };
 
 const songSpellings = {
-  ebichu: {"BLUE DIZINESS": "BLUE DIZZINESS"},
+  lumiunion: {"桜梅桃李夢物語・弐": "桜梅桃李夢物語"},
+  bullettrain: {"ขอเสียงหน่อย (＊読み: コーシエンノイ)": "コーシエンノイ"},
+  ebichu: {
+    "トーキョーズ・ウェイ!-TV Size-": "トーキョーズ・ウェイ！",
+    "私立恵比寿中学の日常(Epilogue)：蛍の光": "蛍の光",
+    "BLUE DIZINESS": "BLUE DIZZINESS"},
   tohoku: {"気楽にいこうよ": "気楽に行こうよ"},
   "re-ge": {"青春はじめませんか?": "青春始めませんか？"},
   ukka: {"We are...（reprise）": "We are...", "We are... (reprise)": "We are..."},
@@ -341,15 +346,22 @@ function recordingTitle(group, title) {
   let name = title.replace(/^＜Bonus Track＞/, "").replace(/ - From THE FIRST TAKE(?: \(with 石崎ひゅーい\))?$/, "");
   if (group === "ebichu" && name.startsWith("仮契約のシンデレラ - ")) return "仮契約のシンデレラ";
   if (group === "one-n-only" && name.startsWith("CIRCLE M13")) return "CIRCLE";
-  if (group === "bullettrain") name = name.replace(/^Re-(?=TRAIN$|Superstar$|Booster$|ライオンライフ$)/, "");
+  if (group === "tokisen") name = name.replace(/^(最上級にかわいいの[!！])\s*\(feat\. コレサワ\)$/, "最上級にかわいいの！");
   if (group === "prizmax") name = name.replace(/^Find The Way～卒業～$/, "Find The Way").replace(/^yours~For an eternal time~$/, "yours");
   const label = recordingLabels[group];
   if (label) name = name.replace(label, "").trim();
   let base = catalogTitle(name);
   if (label) base = catalogTitle(base.replace(label, "").trim());
+  if (group === "bullettrain") base = base.replace(/^Re-(?=TRAIN$|Superstar$|Booster$|ライオンライフ$)/, "");
   const spellings = songSpellings[group];
   return spellings && Object.hasOwn(spellings, base) ? spellings[base] : base;
 }
+
+// Work references from the score publisher, independent of release catalog numbers.
+const scoreReferences = new Map([
+  ["momoclo|行くぜっ！怪盗少女", ["168-1660-9", "https://winds-score.com/products/wsl-17-017"]],
+  ["dish|猫", ["230-2142-0", "https://winds-score.com/products/emg3-0268"]]
+]);
 
 function songCatalog(group) {
   const songs = new Map();
@@ -372,6 +384,8 @@ function songCatalog(group) {
         const song = songs.get(key);
         if (!song.variants.has(track)) song.variants.set(track, new Set());
         song.variants.get(track).add(release);
+        const score = scoreReferences.get(group.id + "|" + song.title);
+        if (score) song.aliases.add(score[0]);
         song.aliases.add(title);
         song.aliases.add(track);
         if (extra.trackAliases?.[track]) song.aliases.add(extra.trackAliases[track]);
@@ -408,7 +422,7 @@ function renderSongs() {
     if (selectGroup.value && selectGroup.value !== group.id) continue;
     const catalog = songsByGroup.get(group.id);
     const matches = catalog.filter(({title, aliases, releases, variants}) => {
-      if (versionQuery) return normalize(versionBase(title)) === query;
+      if (versionQuery) return normalize(title) === normalize(recordingTitle(group.id, search.value)) || aliases.some(alias => normalize(alias) === query);
       const names = [title, ...variants.keys()].flatMap(name => creditFor(group.id, name)?.[0] ?? []);
       return !query || [title, ...aliases, ...names, ...releases.flatMap(release => [release[2], release[2] + release[3], release[6]?.catalog])].some(value => normalize(value ?? "").includes(query));
     });
@@ -437,6 +451,11 @@ function renderSongs() {
         song.append(element("p", "release-meta", "合唱版はYouTube・AWAの配信名義。PrizmaXの歌唱参加は未確認。"));
       }
       appendCredits(song, creditFor(group.id, title) ?? creditFor(group.id, variants.keys().next().value));
+      const score = scoreReferences.get(group.id + "|" + title);
+      if (score) song.append(sourceLink("JASRAC作品コード " + score[0] + "（楽譜出版元）", score[1]));
+      if (group.id === "ebichu" && title === "ebiture") {
+        song.append(element("p", "release-meta", "同名の別作品があります。各音源と作品の対応は未確認です。"));
+      }
       const alternate = variants.size > 1 || !variants.has(title) ? [...variants] : [];
       if (alternate.length) {
         const details = element("details", "release-meta");

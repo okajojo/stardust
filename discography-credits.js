@@ -1350,3 +1350,15 @@ if (!discographyCredits.get("team-shachi").has("勲章")) discographyCredits.get
 if (!discographyCredits.get("team-shachi").has("江戸女")) discographyCredits.get("team-shachi").set("江戸女", [["川谷絵音","川谷絵音","川谷絵音"],"https://lp.p.pia.jp/article/news/311424/index.html"]);
 if (!discographyCredits.get("team-shachi").has("縁爛")) discographyCredits.get("team-shachi").set("縁爛", [["MIMiNARI","本間昭光","本間昭光"],"https://lp.p.pia.jp/article/news/311424/index.html"]);
 if (!discographyCredits.get("team-shachi").has("だれかのために生きる今日を")) discographyCredits.get("team-shachi").set("だれかのために生きる今日を", [["浦小雪","浦小雪","浦小雪、清水哲平"],"https://lp.p.pia.jp/article/news/311424/index.html"]);
+
+// Sources for individual recordings checked during the song identity review.
+discographyCredits.get("momoclo").set("ももクロの令和ニッポン万歳!", [["前山田健一", "前山田健一", "徳田光希"], "https://www.uta-net.com/song/267772/"]);
+discographyCredits.get("momoclo").set("Chai Maxx", [["只野菜摘", "横山克", "横山克"], "https://www.uta-net.com/song/109872/"]);
+discographyCredits.get("momoclo").set("Chai Maxx ZERO", [["只野菜摘", "横山克", "横山克"], "https://www.uta-net.com/song/182920/"]);
+discographyCredits.get("ebichu").set("トーキョーズ・ウェイ！", [["細井涼介・林武蔵", "細井涼介・林武蔵", "林武蔵・細井涼介"], "https://www.uta-net.com/song/348671/"]);
+discographyCredits.get("team-shachi").set("NEO首都移転計画", [["Naoki Takada", "Naoki Takada・Shintaro“Growth”Izutsu", "Shintaro“Growth”Izutsu"], "https://www.uta-net.com/song/350246/"]);
+discographyCredits.get("dish").set("猫", [["あいみょん", "あいみょん", "Tomi Yo"], "https://www.uta-net.com/song/234121/"]);
+discographyCredits.get("dish").set("東京VIBRATION (in 2022)", [["岡部波音", "岡部波音", ""], "https://www.uta-net.com/song/318127/"]);
+discographyCredits.get("dish").set("横浜VIBRATION", [["岡部波音", "岡部波音", "山下洋介"], "https://www.uta-net.com/song/230647/"]);
+discographyCredits.get("bullettrain").set("ライオンライフ", [["mampuku・inn・村山智之・Mitsunori Ikeda", "mampuku・inn・村山智之・Mitsunori Ikeda", "Mitsunori Ikeda"], "https://www.uta-net.com/song/217357/"]);
+discographyCredits.get("ebichu").set("私立恵比寿中学の日常(Epilogue)：蛍の光(Demo)", [["尾崎世界観","尾崎世界観","尾崎世界観"],"https://www.shiritsuebichu.jp/discography/kinpachi/"]);
