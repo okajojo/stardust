@@ -343,6 +343,10 @@ const songSpellings = {
 };
 
 function recordingTitle(group, title) {
+  // The NIGHT recording credits a different composer from the 2012 recording.
+  if (group === "ebichu" && title === "ebiture(FAMIEN'18 NIGHT ver.)(Live)") {
+    return "ebiture（FAMIEN'18 NIGHT ver.）";
+  }
   let name = title.replace(/^＜Bonus Track＞/, "").replace(/ - From THE FIRST TAKE(?: \(with 石崎ひゅーい\))?$/, "");
   if (group === "ebichu" && name.startsWith("仮契約のシンデレラ - ")) return "仮契約のシンデレラ";
   if (group === "one-n-only" && name.startsWith("CIRCLE M13")) return "CIRCLE";
@@ -454,7 +458,20 @@ function renderSongs() {
       const score = scoreReferences.get(group.id + "|" + title);
       if (score) song.append(sourceLink("JASRAC作品コード " + score[0] + "（楽譜出版元）", score[1]));
       if (group.id === "ebichu" && title === "ebiture") {
-        song.append(element("p", "release-meta", "同名の別作品があります。各音源と作品の対応は未確認です。"));
+        song.append(element("p", "release-meta", "上の作家情報は「エビ中の絶盤ベスト」収録版。歌は私立恵比寿中学。FAMIEN’18 DAY版は同じ開演アナウンスを含むため暫定的にここに掲載。DAY版の作家と作品コードは未確認です。"));
+      }
+      if (group.id === "ebichu" && title === "ebiture（FAMIEN'18 NIGHT ver.）") {
+        song.append(element("p", "release-meta", "私立恵比寿中学のライブ音源。配信元の曲別作曲表記が絶盤ベスト版と異なるため分けて掲載。ナレーション担当者と作品コードは未確認です。"));
+      }
+      if (group.id === "ebichu" && title.startsWith("ebiture")) {
+        const samples = title === "ebiture"
+          ? [["絶盤ベスト版", "1536125100"], ["FAMIEN DAY版", "1537277726"]]
+          : [["FAMIEN NIGHT版", "1537277564"]];
+        for (const [label, id] of samples) {
+          const line = element("p", "release-meta");
+          line.append(sourceLink(label + "（Apple Music）", "https://music.apple.com/jp/song/" + id));
+          song.append(line);
+        }
       }
       const alternate = variants.size > 1 || !variants.has(title) ? [...variants] : [];
       if (alternate.length) {
