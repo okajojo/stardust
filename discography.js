@@ -98,7 +98,18 @@ function creditFor(group, title) {
   if (group === "momoclo" && title === "ももクロのニッポン万歳!") title = "ももクロのニッポン万歳！";
   if (group === "momoclo" && versionLabelKey(title) === "Z伝説 ~終わりなき革命~") title = "Z伝説 ～終わりなき革命～";
   if (group === "momoclo" && versionLabelKey(title) === "Z伝説 ~ファンファーレは止まらない~") title = "Z伝説 ～ファンファーレは止まらない～";
-  return discographyCredits.get(group)?.get(title);
+  const credits = discographyCredits.get(group);
+  const direct = credits?.get(title);
+  if (direct || !credits) return direct;
+  // Only show the underlying song's writers for performances and edits.
+  // Translations, medleys and instrumentals need their own credits.
+  if (!/(?:\blive\b|remix|TV[ -]?size|short ver|THE FIRST TAKE|ライブ)/i.test(title) ||
+      /english|korean|chinese|thai|日本語|中国語|英語|韓国語|medley|メドレー|instrumental|off vocal|カラオケ/i.test(title)) return;
+  const base = recordingTitle(group, songTitle(group, title));
+  const original = credits.get(base);
+  if (!original || base === title) return;
+  const [[lyrics, music], source, writers] = original;
+  if (lyrics && music) return [[lyrics, music, ""], writers || source, null, base];
 }
 
 function appendCredits(container, credit) {
@@ -106,10 +117,11 @@ function appendCredits(container, credit) {
   if (!credit) {
     line.textContent = "作詞・作曲・編曲 未確認";
   } else {
-    const [names, source, writerSource] = credit;
+    const [names, source, writerSource, originalTitle] = credit;
+    if (originalTitle) line.append(element("span", "", "原曲「" + originalTitle + "」"));
     const parts = ["作詞", "作曲", "編曲"];
     for (const [i, part] of parts.entries()) line.append(element("span", "", part + " " + (names[i] || "未確認")));
-    line.append(sourceLink(writerSource ? "編曲の出典" : "クレジット出典", source));
+    line.append(sourceLink(originalTitle ? "原曲の出典" : writerSource ? "編曲の出典" : "クレジット出典", source));
     if (writerSource) line.append(sourceLink("作詞・作曲の出典", writerSource));
   }
   container.append(line);
